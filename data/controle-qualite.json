@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T10:10:35.135Z",
- "checked": 12142,
+ "generatedAt": "2026-11-28T19:12:36.498Z",
+ "checked": 12166,
  "rejectedCount": 590,
  "rejected": [
   {
@@ -169,7 +169,7 @@
    "name": "Filets de hareng Vinaigre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Vinaigre/p/F1998060400221700000",
    "reason": "format-incoherent",
-   "detail": "3,69 € pour 0.35 kg = 10,54 €/kg, mais l'enseigne affiche 20,50 €/kg → publié sans format"
+   "detail": "3,29 € pour 0.35 kg = 9,40 €/kg, mais l'enseigne affiche 18,28 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1245,6 +1245,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2022072700104240000",
+   "name": "Olives à l'ail",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104240000",
+   "reason": "format-incoherent",
+   "detail": "3,99 € pour 0.26 kg = 15,35 €/kg, mais l'enseigne affiche 14,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2022080300104550000",
    "name": "Epaules Lapin Parc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Lapin/Epaules-Lapin-Parc/p/F2022080300104550000",
@@ -1893,6 +1901,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024091600147230000",
+   "name": "Chipolata Veau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
+   "reason": "format-incoherent",
+   "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024091600147330000",
    "name": "Osso Bucco Veau",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Osso-Bucco-Veau/p/F2024091600147330000",
@@ -1922,14 +1938,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Medaillon-Veau/p/F2024091600147470000",
    "reason": "format-incoherent",
    "detail": "8,03 € pour 0.247 kg = 32,51 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024091600147520000",
-   "name": "Brunir et servir Veau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Brunir-et-servir-Veau/p/F2024091600147520000",
-   "reason": "format-incoherent",
-   "detail": "9,28 € pour 0.17 kg = 54,59 €/kg, mais l'enseigne affiche 28,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1985,7 +1993,7 @@
    "name": "Burger Ardennais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Burger-Ardennais/p/F2024100700148620000",
    "reason": "format-incoherent",
-   "detail": "3,75 € pour 0.225 kg = 16,67 €/kg, mais l'enseigne affiche 14,99 €/kg → publié sans format"
+   "detail": "3,87 € pour 0.225 kg = 17,20 €/kg, mais l'enseigne affiche 15,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2253,6 +2261,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2026050400284730000",
+   "name": "Poulet Aiguillettes Truffes",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Poulet-Aiguillettes-Truffes/p/F2026050400284730000",
+   "reason": "format-incoherent",
+   "detail": "7,60 € pour 0.4 kg = 19,00 €/kg, mais l'enseigne affiche 14,24 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2026052100335870000",
    "name": "Filet de cuisse Coucou de Malines",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-de-cuisse-Coucou-de-Malines/p/F2026052100335870000",
@@ -2266,14 +2282,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Joues/p/F2026052200335980000",
    "reason": "format-incoherent",
    "detail": "5,67 € pour 0.35 kg = 16,20 €/kg, mais l'enseigne affiche 18,89 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026052700336060000",
-   "name": "Boîte de repas Gratin de chou-fleur",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Boites-repas/Boites-repas-pour-plats/Avec-legumes-pre-coupes/Boite-de-repas-Gratin-de-chou-fleur/p/F2026052700336060000",
-   "reason": "format-incoherent",
-   "detail": "6,89 € pour 0.935 kg = 7,37 €/kg, mais l'enseigne affiche 6,63 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2537,7 +2545,7 @@
    "name": "Thon Huile d'olive",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Thon-en-conserve/Thon-Huile-d-olive/p/S1973120300126860000",
    "reason": "format-incoherent",
-   "detail": "2,29 € pour 0.1 kg = 22,90 €/kg, mais l'enseigne affiche 27,93 €/kg → publié sans format"
+   "detail": "2,25 € pour 0.1 kg = 22,50 €/kg, mais l'enseigne affiche 27,44 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2833,7 +2841,7 @@
    "name": "Cornichons Aigres-doux",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Condiments/Cornichons/Cornichons-Aigres-doux/p/S2003081800012140000",
    "reason": "format-incoherent",
-   "detail": "3,75 € pour 0.67 kg = 5,60 €/kg, mais l'enseigne affiche 10,42 €/kg → publié sans format"
+   "detail": "3,79 € pour 0.67 kg = 5,66 €/kg, mais l'enseigne affiche 10,53 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2841,7 +2849,7 @@
    "name": "Haricots Princess Fins Brisés",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-brises-en-conserve/Haricots-Princess-Fins-Brises/p/S2003092900112550000",
    "reason": "format-incoherent",
-   "detail": "1,85 € pour 0.34 kg = 5,44 €/kg, mais l'enseigne affiche 10,00 €/kg → publié sans format"
+   "detail": "1,89 € pour 0.34 kg = 5,56 €/kg, mais l'enseigne affiche 10,22 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2961,7 +2969,7 @@
    "name": "Haricots Blanc Bocal",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Blanc-Bocal/p/S2008060300112710000",
    "reason": "format-incoherent",
-   "detail": "2,59 € pour 0.36 kg = 7,19 €/kg, mais l'enseigne affiche 10,16 €/kg → publié sans format"
+   "detail": "2,65 € pour 0.36 kg = 7,36 €/kg, mais l'enseigne affiche 10,39 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3729,7 +3737,7 @@
    "name": "Sardines Huile d'olive",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Sardines-en-conserve/Sardines-Huile-d-olive/p/S2020041000419240000",
    "reason": "format-incoherent",
-   "detail": "2,69 € pour 0.125 kg = 21,52 €/kg, mais l'enseigne affiche 28,32 €/kg → publié sans format"
+   "detail": "2,75 € pour 0.125 kg = 22,00 €/kg, mais l'enseigne affiche 28,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3993,7 +4001,7 @@
    "name": "Haricots Rouges Kidney",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Rouges-Kidney/p/S2023113000733540000",
    "reason": "format-incoherent",
-   "detail": "0,51 € pour 0.4 kg = 1,27 €/kg, mais l'enseigne affiche 2,04 €/kg → publié sans format"
+   "detail": "0,53 € pour 0.4 kg = 1,32 €/kg, mais l'enseigne affiche 2,12 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4229,14 +4237,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2026052800968440000",
-   "name": "Nouilles Streetfood Indonesian Style",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Nouilles-Streetfood-Indonesian-Style/p/S2026052800968440000",
-   "reason": "format-incoherent",
-   "detail": "3,49 € pour 0.25 kg = 13,96 €/kg, mais l'enseigne affiche 6,98 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2026062400975480000",
    "name": "Glace aux fruits Orange Passion Stick",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Sticks/Glace-aux-fruits-Orange-Passion-Stick/p/S2026062400975480000",
@@ -4337,7 +4337,7 @@
    "name": "Eau minérale naturelle Pétillante",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-petillante/Eau-minerale-naturelle-Petillante/p/S2024030900757440099",
    "reason": "prix-aberrant",
-   "detail": "4,93 €/l contre une médiane de 1,00 €/l (eau/petillante/l)"
+   "detail": "4,93 €/l contre une médiane de 0,99 €/l (eau/petillante/l)"
   },
   {
    "chainId": "delhaize",
@@ -4561,7 +4561,7 @@
    "name": "Snack Carbonara XXL 92 g",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Snack-Carbonara-XXL-92-g/p/S2020020400355020000",
    "reason": "prix-aberrant",
-   "detail": "32,50 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "33,15 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
