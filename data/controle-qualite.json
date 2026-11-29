@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-29T11:45:33.315Z",
- "checked": 12217,
- "rejectedCount": 589,
+ "generatedAt": "2026-11-29T19:44:53.004Z",
+ "checked": 12235,
+ "rejectedCount": 592,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -177,7 +177,7 @@
    "name": "Filets de hareng Vinaigre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Vinaigre/p/F1998060400221700000",
    "reason": "format-incoherent",
-   "detail": "3,29 € pour 0.35 kg = 9,40 €/kg, mais l'enseigne affiche 18,28 €/kg → publié sans format"
+   "detail": "3,69 € pour 0.35 kg = 10,54 €/kg, mais l'enseigne affiche 20,50 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -385,7 +385,7 @@
    "name": "Filets de hareng Vinaigre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Vinaigre/p/F2009111700299000000",
    "reason": "format-incoherent",
-   "detail": "6,59 € pour 1 kg = 6,59 €/kg, mais l'enseigne affiche 14,64 €/kg → publié sans format"
+   "detail": "8,49 € pour 1 kg = 8,49 €/kg, mais l'enseigne affiche 18,87 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1253,11 +1253,11 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2022072700104240000",
+   "productKey": "F2022072700104250000",
    "name": "Olives à l'ail",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104240000",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104250000",
    "reason": "format-incoherent",
-   "detail": "3,99 € pour 0.26 kg = 15,35 €/kg, mais l'enseigne affiche 14,00 €/kg → publié sans format"
+   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1885,6 +1885,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024082300146080000",
+   "name": "Vieux Brugge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024091600147230000",
    "name": "Chipolata Veau",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
@@ -1930,6 +1938,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Medaillon-Veau/p/F2024091600147470000",
    "reason": "format-incoherent",
    "detail": "8,03 € pour 0.247 kg = 32,51 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024091600147520000",
+   "name": "Brunir et servir Veau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Brunir-et-servir-Veau/p/F2024091600147520000",
+   "reason": "format-incoherent",
+   "detail": "9,28 € pour 0.17 kg = 54,59 €/kg, mais l'enseigne affiche 28,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1985,7 +2001,7 @@
    "name": "Burger Ardennais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Burger-Ardennais/p/F2024100700148620000",
    "reason": "format-incoherent",
-   "detail": "3,87 € pour 0.225 kg = 17,20 €/kg, mais l'enseigne affiche 15,49 €/kg → publié sans format"
+   "detail": "3,75 € pour 0.225 kg = 16,67 €/kg, mais l'enseigne affiche 14,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2237,14 +2253,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2026050400284730000",
-   "name": "Poulet Aiguillettes Truffes",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Poulet-Aiguillettes-Truffes/p/F2026050400284730000",
-   "reason": "format-incoherent",
-   "detail": "7,60 € pour 0.4 kg = 19,00 €/kg, mais l'enseigne affiche 14,24 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2026052100335870000",
    "name": "Filet de cuisse Coucou de Malines",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-de-cuisse-Coucou-de-Malines/p/F2026052100335870000",
@@ -2258,6 +2266,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Joues/p/F2026052200335980000",
    "reason": "format-incoherent",
    "detail": "5,67 € pour 0.35 kg = 16,20 €/kg, mais l'enseigne affiche 18,89 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026052700336060000",
+   "name": "Boîte de repas Gratin de chou-fleur",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Boites-repas/Boites-repas-pour-plats/Avec-legumes-pre-coupes/Boite-de-repas-Gratin-de-chou-fleur/p/F2026052700336060000",
+   "reason": "format-incoherent",
+   "detail": "6,89 € pour 0.935 kg = 7,37 €/kg, mais l'enseigne affiche 6,63 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2529,7 +2545,7 @@
    "name": "Thon Huile d'olive",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Thon-en-conserve/Thon-Huile-d-olive/p/S1973120300126860000",
    "reason": "format-incoherent",
-   "detail": "2,25 € pour 0.1 kg = 22,50 €/kg, mais l'enseigne affiche 27,44 €/kg → publié sans format"
+   "detail": "2,29 € pour 0.1 kg = 22,90 €/kg, mais l'enseigne affiche 27,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3177,7 +3193,7 @@
    "name": "Petits pois-Carottes Très fin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Melange-de-pois-et-carottes-en-conserve/Petits-pois-Carottes-Tres-fin/p/S2013051400111670000",
    "reason": "format-incoherent",
-   "detail": "4,15 € pour 0.61 kg = 6,80 €/kg, mais l'enseigne affiche 7,83 €/kg → publié sans format"
+   "detail": "4,25 € pour 0.61 kg = 6,97 €/kg, mais l'enseigne affiche 8,02 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3194,14 +3210,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-coupes-en-conserve/Haricots-Coupes/p/S2013080900112040000",
    "reason": "format-incoherent",
    "detail": "1,39 € pour 0.34 kg = 4,09 €/kg, mais l'enseigne affiche 8,18 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2014011400370870000",
-   "name": "Fish Stick Façon Fish & Chips 12 pièces",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Viandes-et-poissons/Poissons/Assaissonnes-ou-prepares/Fish-Stick-Facon-Fish-and-Chips-12-pieces/p/S2014011400370870000",
-   "reason": "format-incoherent",
-   "detail": "14,29 € pour 0.336 kg = 42,53 €/kg, mais l'enseigne affiche 35,73 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3773,6 +3781,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2020070300443420000",
+   "name": "Cerises Denoyautées",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Cerises-Denoyautees/p/S2020070300443420000",
+   "reason": "format-incoherent",
+   "detail": "5,49 € pour 0.35 kg = 15,69 €/kg, mais l'enseigne affiche 31,37 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2020071000445960000",
    "name": "Haricots princesses Coupés",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-coupes-en-conserve/Haricots-princesses-Coupes/p/S2020071000445960000",
@@ -3985,7 +4001,7 @@
    "name": "Haricots Rouges Kidney",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Rouges-Kidney/p/S2023113000733540000",
    "reason": "format-incoherent",
-   "detail": "0,53 € pour 0.4 kg = 1,32 €/kg, mais l'enseigne affiche 2,12 €/kg → publié sans format"
+   "detail": "0,51 € pour 0.4 kg = 1,27 €/kg, mais l'enseigne affiche 2,04 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4377,7 +4393,7 @@
    "name": "Huile de sésame Vierge Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Epicerie-salee/Huiles-et-vinaigres/Huile-de-sesame-Vierge-Bio/p/S2001040900005340000",
    "reason": "prix-aberrant",
-   "detail": "24,38 €/l contre une médiane de 5,49 €/l (huiles-sauces/huile/l)"
+   "detail": "24,38 €/l contre une médiane de 5,39 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4385,7 +4401,7 @@
    "name": "Huile Cocos",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Cocos/p/S2024070300777470000",
    "reason": "prix-aberrant",
-   "detail": "27,92 €/l contre une médiane de 5,49 €/l (huiles-sauces/huile/l)"
+   "detail": "27,92 €/l contre une médiane de 5,39 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4393,7 +4409,7 @@
    "name": "Huile Bébé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Bebe/p/S2024090400788620000",
    "reason": "prix-aberrant",
-   "detail": "27,96 €/l contre une médiane de 5,49 €/l (huiles-sauces/huile/l)"
+   "detail": "27,96 €/l contre une médiane de 5,39 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "aldi",
@@ -4410,6 +4426,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Mousse-Chocolat-ancien/p/F2013051600146400000",
    "reason": "prix-aberrant",
    "detail": "31,90 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2025061800158810000",
+   "name": "Dessert Mousse Chocolat noir",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Dessert-Mousse-Chocolat-noir/p/F2025061800158810000",
+   "reason": "prix-aberrant",
+   "detail": "36,27 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "aldi",
@@ -4681,7 +4705,7 @@
    "name": "Thé Matcha Poudre Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Matcha-Poudre-Bio/p/S2025010800816790000",
    "reason": "prix-aberrant",
-   "detail": "499,17 €/kg contre une médiane de 117,91 €/kg (cafe/the/kg)"
+   "detail": "499,17 €/kg contre une médiane de 118,57 €/kg (cafe/the/kg)"
   },
   {
    "chainId": "delhaize",
