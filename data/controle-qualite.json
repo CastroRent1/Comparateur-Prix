@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-28T19:12:36.498Z",
- "checked": 12166,
- "rejectedCount": 590,
+ "generatedAt": "2026-11-29T01:37:00.422Z",
+ "checked": 12195,
+ "rejectedCount": 591,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -213,14 +213,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2001082800227400000",
-   "name": "Calamars Frit",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poisson-panes/Calamars-Frit/p/F2001082800227400000",
-   "reason": "format-incoherent",
-   "detail": "5,39 € pour 0.22 kg = 24,50 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2001121200574300000",
    "name": "Blanquette Veau",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Blanquette-Veau/p/F2001121200574300000",
@@ -333,14 +325,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2009081200271710000",
-   "name": "Filet Poulet Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-Poulet-Bio/p/F2009081200271710000",
-   "reason": "format-incoherent",
-   "detail": "10,32 € pour 0.2 kg = 51,60 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2009082100263710000",
    "name": "Magret Canard",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Canard/Decoupe-de-canard/Magret-Canard/p/F2009082100263710000",
@@ -394,6 +378,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Vinaigre/p/F2009111700299000000",
    "reason": "format-incoherent",
    "detail": "6,59 € pour 1 kg = 6,59 €/kg, mais l'enseigne affiche 14,64 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2009120400393530000",
+   "name": "Poires Conférence Emballé Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Pommes-et-poires/Poires/Poires-Conference-Emballe-Bio/p/F2009120400393530000",
+   "reason": "format-incoherent",
+   "detail": "2,49 € pour 0.6 kg = 4,15 €/kg, mais l'enseigne affiche 4,98 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -642,6 +634,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Secreto-Iberico/p/F2017042800538900000",
    "reason": "format-incoherent",
    "detail": "11,76 € pour 3.36 kg = 3,50 €/kg, mais l'enseigne affiche 41,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2017060600000830000",
+   "name": "Boîte de repas Soupe de tomates",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Boites-repas/Boites-repas-pour-soupes/Boite-de-repas-Soupe-de-tomates/p/F2017060600000830000",
+   "reason": "format-incoherent",
+   "detail": "4,39 € pour 1.092 kg = 4,02 €/kg, mais l'enseigne affiche 3,39 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1461,14 +1461,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024021600131520000",
-   "name": "OUDEND CASSANT BL 250G",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/OUDEND-CASSANT-BL-250G/p/F2024021600131520000",
-   "reason": "format-incoherent",
-   "detail": "7,37 € pour 0.187 kg = 39,41 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024021900131570000",
    "name": "Steak Irlandais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Irlandais/p/F2024021900131570000",
@@ -1837,14 +1829,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024081400145360000",
-   "name": "Cambozola",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-bleus-persilles/Cambozola/p/F2024081400145360000",
-   "reason": "format-incoherent",
-   "detail": "4,05 € pour 0.122 kg = 33,20 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024081600145420000",
    "name": "Picanha",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Barbecue/Picanha/p/F2024081600145420000",
@@ -1906,6 +1890,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
    "reason": "format-incoherent",
    "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024091600147290000",
+   "name": "Rôti Veau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
+   "reason": "format-incoherent",
+   "detail": "11,61 € pour 0.387 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2133,14 +2125,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2025071600160180000",
-   "name": "Dessert Mousse Noix de coco Chocolat",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
-   "reason": "format-incoherent",
-   "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2025071600160270000",
    "name": "Olives vertes",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-vertes/p/F2025071600160270000",
@@ -2282,6 +2266,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Joues/p/F2026052200335980000",
    "reason": "format-incoherent",
    "detail": "5,67 € pour 0.35 kg = 16,20 €/kg, mais l'enseigne affiche 18,89 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026060300336650000",
+   "name": "Smoothie Multivitamines",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Jus-frais-et-smoothies/Smoothies/Smoothie-Multivitamines/p/F2026060300336650000",
+   "reason": "format-incoherent",
+   "detail": "2,09 € pour 0.25 l = 8,36 €/l, mais l'enseigne affiche 4,18 €/l → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2537,7 +2529,7 @@
    "name": "Saucisse Cocktail 210 g",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisse-Cocktail-210-g/p/S1971080100141110000",
    "reason": "format-incoherent",
-   "detail": "3,15 € pour 0.21 kg = 15,00 €/kg, mais l'enseigne affiche 26,25 €/kg → publié sans format"
+   "detail": "3,09 € pour 0.21 kg = 14,71 €/kg, mais l'enseigne affiche 25,75 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3553,7 +3545,7 @@
    "name": "Pois Chiches",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Pois-chiches-en-conserve/Pois-Chiches/p/S2018041600049780000",
    "reason": "format-incoherent",
-   "detail": "2,69 € pour 0.16 kg = 16,81 €/kg, mais l'enseigne affiche 22,42 €/kg → publié sans format"
+   "detail": "2,75 € pour 0.16 kg = 17,19 €/kg, mais l'enseigne affiche 22,92 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4133,6 +4125,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2025050700860770099",
+   "name": "Lentilles Beluga 0% Sel",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Lentilles-en-conserve/Lentilles-Beluga-0-Sel/p/S2025050700860770099",
+   "reason": "format-incoherent",
+   "detail": "2,15 € pour 0.09 kg = 23,89 €/kg, mais l'enseigne affiche 13,44 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2025051900104600000",
    "name": "Thé Noir Yellow Label 25S",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Noir-Yellow-Label-25S/p/S2025051900104600000",
@@ -4341,11 +4341,19 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S1995121200151500000",
+   "name": "Sucre de canne Morceaux Ti'Light",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Sucre-de-canne-Morceaux-Ti-Light/p/S1995121200151500000",
+   "reason": "prix-aberrant",
+   "detail": "19,14 €/kg contre une médiane de 4,78 €/kg (farine-sucre/sucre/kg)"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2006110900099900000",
    "name": "Sucre Vanillé Bourbon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Sucre-Vanille-Bourbon/p/S2006110900099900000",
    "reason": "prix-aberrant",
-   "detail": "84,75 €/kg contre une médiane de 4,85 €/kg (farine-sucre/sucre/kg)"
+   "detail": "84,75 €/kg contre une médiane de 4,78 €/kg (farine-sucre/sucre/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4537,7 +4545,7 @@
    "name": "Lasagne Sans gluten",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Regime-specifique/Sans-gluten/Lasagne-Sans-gluten/p/S2015080400383250000",
    "reason": "prix-aberrant",
-   "detail": "18,36 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "18,36 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4545,7 +4553,7 @@
    "name": "Soba Cup Chili",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Soba-Cup-Chili/p/S2017062004156590000",
    "reason": "prix-aberrant",
-   "detail": "29,89 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "29,89 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4553,7 +4561,7 @@
    "name": "Soba Cup Classic",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Soba-Cup-Classic/p/S2017062004156600000",
    "reason": "prix-aberrant",
-   "detail": "31,00 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "31,00 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4561,7 +4569,7 @@
    "name": "Snack Carbonara XXL 92 g",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Snack-Carbonara-XXL-92-g/p/S2020020400355020000",
    "reason": "prix-aberrant",
-   "detail": "33,15 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "33,15 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4569,7 +4577,7 @@
    "name": "Soba Cup Teriyaki",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Soba-Cup-Teriyaki/p/S2020020400355140000",
    "reason": "prix-aberrant",
-   "detail": "28,33 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "28,33 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4577,7 +4585,7 @@
    "name": "Pasta snack Pot Mac Cheese",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Pasta-snack-Pot-Mac-Cheese/p/S2022021500606340000",
    "reason": "prix-aberrant",
-   "detail": "33,71 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "33,71 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4585,7 +4593,7 @@
    "name": "Pasta snack Pot Tomates Mozzarella",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Pasta-snack-Pot-Tomates-Mozzarella/p/S2025021000822790000",
    "reason": "prix-aberrant",
-   "detail": "31,59 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "31,59 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4593,7 +4601,7 @@
    "name": "Pasta Snack Pot Bolognaise",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Solution-repas/Prets-a-manger/Pasta-Snack-Pot-Bolognaise/p/S2025021000822850000",
    "reason": "prix-aberrant",
-   "detail": "34,83 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "34,83 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4601,7 +4609,7 @@
    "name": "Snack Cup Kimchi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Snack-Cup-Kimchi/p/S2025072300881640000",
    "reason": "prix-aberrant",
-   "detail": "23,98 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "23,98 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4609,7 +4617,7 @@
    "name": "Snack Poulet Cup",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Snack-Poulet-Cup/p/S2025072400539100000",
    "reason": "prix-aberrant",
-   "detail": "23,69 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "23,69 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4617,7 +4625,7 @@
    "name": "Snack Boeuf Cup",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Snack-Boeuf-Cup/p/S2025072400539900000",
    "reason": "prix-aberrant",
-   "detail": "23,98 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "23,98 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4625,7 +4633,7 @@
    "name": "Snack Potato Broccoli Cup",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Solution-repas/Prets-a-manger/Snack-Potato-Broccoli-Cup/p/S2025072800882040000",
    "reason": "prix-aberrant",
-   "detail": "36,20 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "36,20 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4633,7 +4641,7 @@
    "name": "Snack Potato Bacon Cup",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Solution-repas/Prets-a-manger/Snack-Potato-Bacon-Cup/p/S2025072800882370000",
    "reason": "prix-aberrant",
-   "detail": "35,49 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "35,49 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4641,7 +4649,7 @@
    "name": "Purée Patates Douces",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Puree/Puree-Patates-Douces/p/S2026062500976100000",
    "reason": "prix-aberrant",
-   "detail": "27,60 €/kg contre une médiane de 4,58 €/kg (pates-riz/pates/kg)"
+   "detail": "27,60 €/kg contre une médiane de 4,59 €/kg (pates-riz/pates/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4689,7 +4697,7 @@
    "name": "Thé Matcha Poudre Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Matcha-Poudre-Bio/p/S2025010800816790000",
    "reason": "prix-aberrant",
-   "detail": "499,17 €/kg contre une médiane de 117,25 €/kg (cafe/the/kg)"
+   "detail": "499,17 €/kg contre une médiane de 117,91 €/kg (cafe/the/kg)"
   },
   {
    "chainId": "delhaize",
