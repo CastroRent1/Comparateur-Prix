@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-30T10:43:49.763Z",
- "checked": 12251,
- "rejectedCount": 591,
+ "generatedAt": "2026-11-30T22:03:15.107Z",
+ "checked": 12230,
+ "rejectedCount": 589,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -530,14 +530,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Queue-de-cabillaud/p/F2014111000262710000",
    "reason": "format-incoherent",
    "detail": "6,16 € pour 0.2 kg = 30,80 €/kg, mais l'enseigne affiche 27,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2014122200165100000",
-   "name": "Smoothie Yaourt Ananas Citron vert",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Fruits/Yaourt-aux-fruits/Smoothie-Yaourt-Ananas-Citron-vert/p/F2014122200165100000",
-   "reason": "format-incoherent",
-   "detail": "3,65 € pour 0.3 kg = 12,17 €/kg, mais l'enseigne affiche 13,04 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1890,14 +1882,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Maredsous/p/F2024082200145920000",
    "reason": "format-incoherent",
    "detail": "7,20 € pour 0.18 kg = 40,00 €/kg, mais l'enseigne affiche 29,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024082300146080000",
-   "name": "Vieux Brugge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
-   "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",

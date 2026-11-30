@@ -1,17 +1,17 @@
 {
  "chainId": "delhaize",
- "updatedAt": "2026-11-30T10:43:30.921Z",
+ "updatedAt": "2026-11-30T22:02:51.335Z",
  "lastRun": {
   "urlsFound": 9625,
-  "pagesFetched": 3180,
-  "productsFound": 3180,
+  "pagesFetched": 378,
+  "productsFound": 372,
   "pagesWithoutProduct": 0,
   "skippedDisallowed": 0,
-  "errors": 0,
-  "blocked": false,
-  "complete": true,
-  "shard": "0/3",
-  "at": "2026-11-30T10:43:30.921Z"
+  "errors": 6,
+  "blocked": true,
+  "complete": false,
+  "shard": "1/3",
+  "at": "2026-11-30T22:02:51.335Z"
  },
  "offers": [
   {
@@ -687,7 +687,7 @@
     "value": 4.78,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:22.436Z",
+   "observedAt": "2026-11-30T21:44:45.093Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Haricots-et-autres-legumineuses/Haricots-verts/p/F1986053100310700000",
    "category": "Haricots et autres légumineuses"
   },
@@ -1856,7 +1856,7 @@
     "value": 20.2,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:18.501Z",
+   "observedAt": "2026-11-30T21:42:23.437Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Beurres-et-margarines/Beurre-sale/Beurre-frigotartinable-Sale/p/F1993111900105700000",
    "category": "Beurre salé"
   },
@@ -2230,7 +2230,7 @@
     "value": 6.6,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:46.967Z",
+   "observedAt": "2026-11-30T21:49:35.296Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Ricotta-mascarpone-feta-et-mozzarella/Ricotta-et-mascarpone/Mascarpone/p/F1996111200141700000",
    "category": "Ricotta et mascarpone"
   },
@@ -2986,7 +2986,7 @@
     "value": 10.69,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:44.046Z",
+   "observedAt": "2026-11-30T21:46:14.964Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Boudins/Boudins-Blanc-Fines-herbes-Porc/p/F2001041100563000000",
    "category": "Boudins"
   },
@@ -3309,7 +3309,7 @@
     "value": 19.98,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:21.215Z",
+   "observedAt": "2026-11-30T21:53:19.164Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Beurres-et-margarines/Beurre-sale/Beurre-champs-d-Aubel-Demi-sale/p/F2002060500174700000",
    "category": "Beurre salé"
   },
@@ -3328,7 +3328,7 @@
     "value": 19.96,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:05.151Z",
+   "observedAt": "2026-11-30T21:55:52.146Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Beurres-et-margarines/Beurre-doux/Beurre-Frigotartinable-Doux/p/F2002071800101900000",
    "category": "Beurre doux"
   },
@@ -3494,7 +3494,7 @@
    },
    "sizeText": "756g",
    "price": 4.29,
-   "observedAt": "2026-11-29T17:21:39.856Z",
+   "observedAt": "2026-11-30T21:56:40.390Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Oeufs/Oeufs-frais/oeufs-Bruns-Larges/p/F2003032600107800000",
    "category": "Oeufs frais"
   },
@@ -4030,7 +4030,7 @@
     "value": 22.49,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:06.962Z",
+   "observedAt": "2026-11-30T21:52:55.059Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Dinde/Decoupe-de-dinde/Des-de-filets-Dinde/p/F2005021800927200000",
    "category": "Decoupe de dinde"
   },
@@ -4296,7 +4296,7 @@
     "value": 19.16,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:13.944Z",
+   "observedAt": "2026-11-30T21:59:35.684Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Beurres-et-margarines/Beurre-sale/Beurre-sale-La-Motte/p/F2005091300142400000",
    "category": "Beurre salé"
   },
@@ -4367,7 +4367,7 @@
    },
    "sizeText": "3.06kg",
    "price": 2.99,
-   "observedAt": "2026-11-29T17:26:41.560Z",
+   "observedAt": "2026-11-30T22:02:00.211Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pain-frais-baguettes-et-petits-pains/Pain-frais/Pain-gris/Pain-seigle-au-levain-Bio/p/F2005122600802500000",
    "category": "Pain gris"
   },
@@ -4460,7 +4460,7 @@
     "value": 9.13,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:04.726Z",
+   "observedAt": "2026-11-30T21:58:18.838Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Puddings-et-flans/Topping-Le-Viennois-Cafe-9-M-G-/p/F2006051500197700000",
    "category": "Puddings et flans"
   },
@@ -5020,7 +5020,7 @@
     "value": 29,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:05.486Z",
+   "observedAt": "2026-11-30T21:40:39.909Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Regime-specifique/Sans-lactose/Gouda-Tranches/p/F2008011100183600000",
    "category": "Sans lactose"
   },
@@ -6637,7 +6637,7 @@
     "value": 60,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:00.803Z",
+   "observedAt": "2026-11-30T21:45:33.709Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Saucissons-secs/Saucissons-italiens/Salami-rustico/p/F2009070200519210000",
    "category": "Saucissons italiens"
   },
@@ -7219,7 +7219,7 @@
     "value": 17.11,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:28.281Z",
+   "observedAt": "2026-11-30T21:43:42.964Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Viandes-cuites/Porc-cuit/Saucisson-fume-de-Gueldre/p/F2009072900583110000",
    "category": "Porc cuit"
   },
@@ -7312,7 +7312,7 @@
     "value": 10.25,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:32.472Z",
+   "observedAt": "2026-11-30T21:56:31.466Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Poulet-entier/Coucou-de-Malines/p/F2009081200275110000",
    "category": "Poulet entier"
   },
@@ -8313,7 +8313,7 @@
     "value": 26.6,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:17.690Z",
+   "observedAt": "2026-11-30T21:45:46.653Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Anchois/Anchois-Huile-d-olive/p/F2009112000202200000",
    "category": "Anchois"
   },
@@ -9157,7 +9157,7 @@
     "value": 7.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:12.563Z",
+   "observedAt": "2026-11-30T21:54:18.139Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Alternatives-vegetales/Mix-Fruits-Alternative-vegetale-au-yaourt/p/F2010031600144000000",
    "category": "Alternatives végétales"
   },
@@ -9593,7 +9593,7 @@
     "value": 24.36,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:24.553Z",
+   "observedAt": "2026-11-30T21:51:59.308Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Le-cremier/p/F2010081200170400000",
    "category": "Autres fromages de dessert"
   },
@@ -9626,7 +9626,7 @@
    },
    "sizeText": "318g",
    "price": 2.09,
-   "observedAt": "2026-11-29T17:16:47.118Z",
+   "observedAt": "2026-11-30T21:49:37.167Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Oeufs/Oeufs-frais/oeufs-Medium-Plein-air/p/F2010083100116000000",
    "category": "Oeufs frais"
   },
@@ -13598,7 +13598,7 @@
     "value": 47.17,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:22.460Z",
+   "observedAt": "2026-11-30T21:57:33.256Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs/Aperitifs-chauds/9-Mini-Burger-Boeuf/p/F2014080600267400000",
    "category": "Apéritifs chauds"
   },
@@ -13973,11 +13973,7 @@
    },
    "sizeText": "300 g",
    "price": 3.65,
-   "shownUnitPrice": {
-    "value": 13.04,
-    "unit": "kg"
-   },
-   "observedAt": "2026-11-29T17:08:39.408Z",
+   "observedAt": "2026-11-30T21:39:50.590Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Fruits/Yaourt-aux-fruits/Smoothie-Yaourt-Ananas-Citron-vert/p/F2014122200165100000",
    "category": "Yaourt aux fruits"
   },
@@ -14686,7 +14682,7 @@
     "value": 9.67,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:29.533Z",
+   "observedAt": "2026-11-30T21:41:03.702Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-a-tartiner/Fromage-a-tartiner-Nature/p/F2015060100780400000",
    "category": "Fromage à tartiner"
   },
@@ -15641,7 +15637,7 @@
    "name": "Herbes pour thé Bio",
    "brand": "Delhaize",
    "price": 2.49,
-   "observedAt": "2026-11-29T17:24:15.760Z",
+   "observedAt": "2026-11-30T21:59:37.674Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Fruits-et-legumes-frais/Legumes-frais/Herbes-pour-the-Bio/p/F2016030100365320000",
    "category": "Herbes et épices emballées"
   },
@@ -16115,7 +16111,7 @@
     "value": 24.72,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:39.784Z",
+   "observedAt": "2026-11-30T22:01:58.196Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Echte-Loo-Port-frais-emballage/p/F2016062300727700000",
    "category": "Autres fromages de dessert"
   },
@@ -17101,12 +17097,13 @@
     "amount": 0.15,
     "unit": "kg"
    },
+   "sizeText": "150 g",
    "price": 4.15,
    "shownUnitPrice": {
     "value": 27.67,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:27.261Z",
+   "observedAt": "2026-11-30T21:45:52.656Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-a-tartiner/Fromage-frais-Figues-and-3-Noix-150g/p/F2017040600171200000",
    "category": "Fromage à tartiner"
   },
@@ -17634,7 +17631,7 @@
     "value": 19.93,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:48.792Z",
+   "observedAt": "2026-11-30T21:43:07.723Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Pate/Pate-de-gibier/Wild-Boar-Pate/p/F2017072500003850000",
    "category": "Pâté de gibier"
   },
@@ -17709,7 +17706,7 @@
     "value": 27.67,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:10.144Z",
+   "observedAt": "2026-11-30T21:49:10.364Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Camembert-et-brie/Camembert-Bio/p/F2017073100004340000",
    "category": "Camembert et brie"
   },
@@ -18270,7 +18267,7 @@
     "value": 6.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:07.806Z",
+   "observedAt": "2026-11-30T21:59:31.680Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Pour-la-sante/Yaourt-Myrtille-Bifidus-Probiotiques/p/F2017120800370440000",
    "category": "Pour la santé"
   },
@@ -18327,7 +18324,7 @@
     "value": 5.67,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:18.635Z",
+   "observedAt": "2026-11-30T21:58:30.756Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Skyr-kefir-et-yaourt-turc/Skyr-Yaourt-Fraise/p/F2017121300370770000",
    "category": "Skyr, kéfir et yaourt turc"
   },
@@ -18346,7 +18343,7 @@
     "value": 11.45,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:37.331Z",
+   "observedAt": "2026-11-30T21:50:42.844Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Skyr-kefir-et-yaourt-turc/Skyr-Yaourt-Nature/p/F2017121400370800000",
    "category": "Skyr, kéfir et yaourt turc"
   },
@@ -18745,7 +18742,7 @@
     "value": 5.18,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:00.619Z",
+   "observedAt": "2026-11-30T21:58:16.845Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Alternatives-vegetales/Nature-Alternative-vegetale-au-yaourt-Sans-sucres-ajoutes/p/F2018011200371990000",
    "category": "Alternatives végétales"
   },
@@ -19408,7 +19405,7 @@
     "value": 29.66,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:57.701Z",
+   "observedAt": "2026-11-30T22:01:33.079Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Fromage-d-abbaye/Tranches/p/F2018031600014150000",
    "category": "Fromage d'abbaye"
   },
@@ -20119,7 +20116,7 @@
     "value": 16.36,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:45.819Z",
+   "observedAt": "2026-11-30T21:58:03.516Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Viandes-cuites/Porc-cuit/Krakow-poivre-vert/p/F2018072700021100000",
    "category": "Porc cuit"
   },
@@ -20327,7 +20324,7 @@
     "value": 14.85,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:49.806Z",
+   "observedAt": "2026-11-30T21:41:28.388Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Pour-la-sante/Yaourt-Muesli-Probiotiques/p/F2018082900023210000",
    "category": "Pour la santé"
   },
@@ -21055,7 +21052,7 @@
     "value": 5.67,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:31.804Z",
+   "observedAt": "2026-11-30T21:47:19.998Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Skyr-kefir-et-yaourt-turc/Vanille/p/F2018123100028510000",
    "category": "Skyr, kéfir et yaourt turc"
   },
@@ -21184,7 +21181,7 @@
     "value": 1999.67,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:16.333Z",
+   "observedAt": "2026-11-30T21:42:15.222Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Autres-specialites/Caviar-Classic-Belge/p/F2019010700028750000",
    "category": "Autres spécialités"
   },
@@ -21747,7 +21744,7 @@
     "value": 37.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:42.032Z",
+   "observedAt": "2026-11-30T21:59:03.575Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Cotes-Porc-Iberico/p/F2019022500032460000",
    "category": "Porc"
   },
@@ -22124,7 +22121,7 @@
     "value": 14.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:28.776Z",
+   "observedAt": "2026-11-30T21:53:21.440Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Betteraves-navets-et-fenouil/Betteraves/Petit-betterave-rouge-Balsamique-Bio/p/F2019031400033610000",
    "category": "Betteraves"
   },
@@ -22199,7 +22196,7 @@
     "value": 9.44,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:38.399Z",
+   "observedAt": "2026-11-30T21:53:37.763Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Pate/Pate-de-porc/Pate-de-campagne/p/F2019031800033800000",
    "category": "Pâté de porc"
   },
@@ -22841,7 +22838,7 @@
     "value": 29.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:55.980Z",
+   "observedAt": "2026-11-30T21:57:04.585Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Jambon-de-ferme/p/F2019051400037780000",
    "category": "Autre charcuterie"
   },
@@ -23182,7 +23179,7 @@
     "value": 21.96,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:12.617Z",
+   "observedAt": "2026-11-30T21:40:43.879Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fondue-raclette-et-tartiflette/Fromages-a-griller-et-autres/Fromage-a-griller/p/F2019070100039680000",
    "category": "Fromages à griller et autres"
   },
@@ -23201,7 +23198,7 @@
     "value": 12.49,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:08.408Z",
+   "observedAt": "2026-11-30T21:42:01.765Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Boudins/Boudin-blanc-Mandarines/p/F2019070200039770000",
    "category": "Boudins"
   },
@@ -23972,7 +23969,7 @@
     "value": 9.56,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:08.003Z",
+   "observedAt": "2026-11-30T22:00:48.859Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Soupes-fraiches/Soup-tomate-basil-Bio/p/F2019093000045260000",
    "category": "Soupes fraîches"
   },
@@ -24045,7 +24042,7 @@
     "value": 11.18,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:07.022Z",
+   "observedAt": "2026-11-30T21:47:51.099Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Composants-du-repas/Puree-et-gratin/Puree-aux-chicons/p/F2019100100045310000",
    "category": "Purée et gratin"
   },
@@ -24139,7 +24136,7 @@
     "value": 7.27,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:25.090Z",
+   "observedAt": "2026-11-30T21:45:48.629Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-a-la-grecque/Yaourt-Nature-Entier-A-la-grecque/p/F2019102900046240000",
    "category": "Yaourt à la grecque"
   },
@@ -24177,7 +24174,7 @@
     "value": 4.05,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:54.349Z",
+   "observedAt": "2026-11-30T21:55:49.951Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Salades-a-tartiner/Vegetarien-a-tartiner/Salade-de-concombre/p/F2019110500046300000",
    "category": "Végétarien à tartiner"
   },
@@ -24462,7 +24459,7 @@
     "value": 14.6,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:08.185Z",
+   "observedAt": "2026-11-30T21:42:01.536Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Salami/Salami-de-porc/Salami-sans-ail/p/F2019120900048100000",
    "category": "Salami de porc"
   },
@@ -24576,7 +24573,7 @@
     "value": 11.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:13.329Z",
+   "observedAt": "2026-11-30T21:53:01.055Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/A-cuire/Pain-blanc/Mix-Pains-Bio/p/F2019121300048470000",
    "category": "Pain blanc"
   },
@@ -24668,7 +24665,7 @@
     "value": 38.33,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:27.868Z",
+   "observedAt": "2026-11-30T21:54:51.138Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-degraisse-25-de-sel/p/F2019121800048620000",
    "category": "Jambon classique"
   },
@@ -25083,7 +25080,7 @@
     "value": 10.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:58.682Z",
+   "observedAt": "2026-11-30T21:46:33.245Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Cuisine-du-monde/Boubasud-couscous-legumes/p/F2020020600051320000",
    "category": "Cuisine du monde"
   },
@@ -25429,7 +25426,7 @@
    "name": "Poivron Rouge",
    "brand": "Delhaize",
    "price": 0.99,
-   "observedAt": "2026-11-29T17:17:09.982Z",
+   "observedAt": "2026-11-30T21:50:14.089Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Aubergines-courgettes-concombres-et-poivrons/Poivrons/Poivron-Rouge/p/F2020032400055550000",
    "category": "Poivrons"
   },
@@ -25646,7 +25643,7 @@
     "value": 5.4,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:41.515Z",
+   "observedAt": "2026-11-30T21:39:56.849Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Beurres-et-margarines/Margarine-a-tartiner/MArgarine-A-tartiner-25-m-g-/p/F2020040700056440000",
    "category": "Margarine à tartiner"
   },
@@ -25984,7 +25981,7 @@
     "value": 30.75,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:46.457Z",
+   "observedAt": "2026-11-30T21:52:23.022Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-aperitif-et-snacking/Fromages-snacking/Fromage-Snacking-Proteine-6-Portions/p/F2020051800059240000",
    "category": "Fromages snacking"
   },
@@ -26457,7 +26454,7 @@
     "value": 26.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:56.413Z",
+   "observedAt": "2026-11-30T22:02:09.511Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Preparations-de-poisson-frais/Scampi-Diabolique/p/F2020071600063150000",
    "category": "Préparations de poisson frais"
   },
@@ -26514,7 +26511,7 @@
     "value": 9.88,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:31.742Z",
+   "observedAt": "2026-11-30T22:00:12.865Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Puddings-et-flans/Liegeois-Vanille/p/F2020072700063740000",
    "category": "Puddings et flans"
   },
@@ -26646,7 +26643,7 @@
     "value": 15.61,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:47.055Z",
+   "observedAt": "2026-11-30T22:01:28.906Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Plats-classiques/Lapin-Pruneaux/p/F2020080400064570000",
    "category": "Plats classiques"
   },
@@ -26907,7 +26904,7 @@
     "value": 3.99,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:19:38.623Z",
+   "observedAt": "2026-11-30T21:53:37.954Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Jus-frais-et-smoothies/Jus-frais/Jus-d-orange-Kiwi-1l/p/F2020090400067540000",
    "category": "Jus frais"
   },
@@ -27433,7 +27430,7 @@
     "value": 5.69,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:10.576Z",
+   "observedAt": "2026-11-30T21:39:01.755Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Viennoiseries/Viennoiserie-et-autre/Pain-au-chocolat-x8/p/F2020110300070840000",
    "category": "Viennoiserie et autre"
   },
@@ -27661,7 +27658,7 @@
     "value": 6.9,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:26.479Z",
+   "observedAt": "2026-11-30T22:01:03.862Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-a-la-grecque/Yaourt-auth-Grec-10-/p/F2020121600073050000",
    "category": "Yaourt à la grecque"
   },
@@ -27774,7 +27771,7 @@
     "value": 16.73,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:22.258Z",
+   "observedAt": "2026-11-30T21:50:38.586Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Cuisine-du-monde/Canard-Laque-Riz-Blanc/p/F2020123000074130000",
    "category": "Cuisine du monde"
   },
@@ -28619,7 +28616,7 @@
     "value": 18.45,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:02.784Z",
+   "observedAt": "2026-11-30T21:45:34.036Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Ovale/p/F2021021600076810000",
    "category": "Autres fromages de dessert"
   },
@@ -28686,7 +28683,7 @@
     "value": 43.55,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:00.412Z",
+   "observedAt": "2026-11-30T21:54:06.204Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs/Aperitifs-chauds/Yakitori-teriyaki/p/F2021021900077160000",
    "category": "Apéritifs chauds"
   },
@@ -28929,7 +28926,7 @@
     "value": 30.53,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:27.069Z",
+   "observedAt": "2026-11-30T21:50:38.811Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Herbes-et-epices/Herbes-et-epices-emballees/Tiges-de-citronnelle-Emballe/p/F2021022500077580000",
    "category": "Herbes et épices emballées"
   },
@@ -29446,7 +29443,7 @@
     "value": 13.29,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:36.305Z",
+   "observedAt": "2026-11-30T21:47:27.955Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Saucissons-secs/Saucissons-belges/Saucisson-d-Arden-Sans-ail/p/F2021041900079880000",
    "category": "Saucissons belges"
   },
@@ -30003,7 +30000,7 @@
     "value": 7.98,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:44.651Z",
+   "observedAt": "2026-11-30T21:45:08.549Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Choux-et-broccolis/Broccolis-et-autres-choux/Chou-pointue-Bio/p/F2021060700081940000",
    "category": "Broccolis et autres choux"
   },
@@ -32990,7 +32987,7 @@
    },
    "sizeText": "2.7kg",
    "price": 2.99,
-   "observedAt": "2026-11-29T17:17:37.683Z",
+   "observedAt": "2026-11-30T21:50:52.639Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pain-frais-baguettes-et-petits-pains/Pain-frais/Pain-blanc/Pain-d-epeautre-et-graines-de-courge-Bio/p/F2022033100097920000",
    "category": "Pain blanc"
   },
@@ -33237,7 +33234,7 @@
     "value": 16.65,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:29.260Z",
+   "observedAt": "2026-11-30T21:46:00.858Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Plats-prepares/Vol-au-Vent/p/F2022041400098900000",
    "category": "Plats préparés"
   },
@@ -33889,7 +33886,7 @@
     "value": 24.21,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:10.410Z",
+   "observedAt": "2026-11-30T21:42:07.245Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Alternatives-vegetales-et-sans-lactose/Alternatives-vegetales/Saveur-Gouda-Tranches/p/F2022062300102580000",
    "category": "Alternatives végétales"
   },
@@ -34382,7 +34379,7 @@
     "value": 5.58,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:17:49.667Z",
+   "observedAt": "2026-11-30T21:51:01.348Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Jus-frais-et-smoothies/Smoothies/Smoothie-Noix-de-coco-Ananas-Colada/p/F2022080100104360000",
    "category": "Smoothies"
   },
@@ -34591,7 +34588,7 @@
     "value": 23.97,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:20.833Z",
+   "observedAt": "2026-11-30T21:49:18.588Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Quiches-et-focaccias/Quiche-3-fromages/p/F2022080400104640000",
    "category": "Quiches et focaccias"
   },
@@ -35548,7 +35545,7 @@
     "value": 11.85,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:17.625Z",
+   "observedAt": "2026-11-30T21:56:15.233Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Poulet/p/F2022100500108420000",
    "category": "Préparations de poulet"
   },
@@ -35880,7 +35877,7 @@
     "value": 2.58,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:16.862Z",
+   "observedAt": "2026-11-30T21:57:24.986Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Ail-et-oignon/Echalotes/Echalote-oignon-filet/p/F2022102600109220000",
    "category": "Echalotes"
   },
@@ -36597,7 +36594,7 @@
     "value": 9.96,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:43.485Z",
+   "observedAt": "2026-11-30T21:49:33.220Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Beurres-et-margarines/Margarine-a-tartiner/Bertolli-margarine/p/F2023013000115340000",
    "category": "Margarine à tartiner"
   },
@@ -37111,7 +37108,7 @@
     "value": 13.09,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:26.641Z",
+   "observedAt": "2026-11-30T22:01:04.044Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Burgers-hot-dogs-et-snacks/ABB-Beefburger/p/F2023022700117520000",
    "category": "Burgers, hot dogs et snacks"
   },
@@ -37244,7 +37241,7 @@
     "value": 34.08,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:27.399Z",
+   "observedAt": "2026-11-30T21:42:28.934Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Viandes-cuites/Dinde-cuite/Filet-de-dinde/p/F2023030600118190000",
    "category": "Dinde cuite"
   },
@@ -37412,7 +37409,7 @@
     "value": 5.36,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:11:34.731Z",
+   "observedAt": "2026-11-30T21:43:56.274Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Soupes-chaudes-et-froides/Soupes-chaudes/soupe-Minestrone/p/F2023032900119230000",
    "category": "Soupes chaudes"
   },
@@ -38314,7 +38311,7 @@
     "value": 15.92,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:35.426Z",
+   "observedAt": "2026-11-30T21:42:40.654Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/M-dit-rann-en/Italie/Mozza-Fior-Latte/p/F2023063000122490000",
    "category": "Italie"
   },
@@ -39200,7 +39197,7 @@
     "value": 28.38,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:19.643Z",
+   "observedAt": "2026-11-30T21:47:11.914Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Fromage-chevre-Huile-herbes/p/F2023091300126050000",
    "category": "Fromages de brebis et de chèvre"
   },
@@ -39350,7 +39347,7 @@
     "value": 1.49,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:38.343Z",
+   "observedAt": "2026-11-30T21:46:10.771Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Nature/Yaourt-nature/Yaourt-Nature-Maigre-Sucre/p/F2023101200126890000",
    "category": "Yaourt nature"
   },
@@ -39741,7 +39738,7 @@
     "value": 26.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:46.600Z",
+   "observedAt": "2026-11-30T22:00:15.040Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Pie-D-Angloys/p/F2023113000127850000",
    "category": "Autres fromages de dessert"
   },
@@ -40588,7 +40585,7 @@
     "value": 6.98,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:17:43.753Z",
+   "observedAt": "2026-11-30T21:51:01.140Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Jus-frais-et-smoothies/Smoothies/Kids-smoothie-Fraise-framboise-et-pomme-Frais/p/F2024010800129620000",
    "category": "Smoothies"
   },
@@ -41227,7 +41224,7 @@
     "value": 55.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:48.282Z",
+   "observedAt": "2026-11-30T21:53:52.141Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Irlandais/p/F2024020900130960000",
    "category": "Boeuf"
   },
@@ -41889,7 +41886,7 @@
     "value": 7.48,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:37.549Z",
+   "observedAt": "2026-11-30T21:55:02.352Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Skyr-kefir-et-yaourt-turc/Skyr-Citron/p/F2024022700132140000",
    "category": "Skyr, kéfir et yaourt turc"
   },
@@ -42224,7 +42221,7 @@
     "value": 27.17,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:57.954Z",
+   "observedAt": "2026-11-30T21:53:58.820Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Patisserie/Cakes-et-gaufres/Brookies-Mini/p/F2024031900133370000",
    "category": "Cakes et gaufres"
   },
@@ -42840,7 +42837,7 @@
     "value": 7.49,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:44.059Z",
+   "observedAt": "2026-11-30T21:59:09.097Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Spiringue-Porc-2-pieces/p/F2024051300135430000",
    "category": "Porc"
   },
@@ -43295,7 +43292,7 @@
     "value": 27.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:56.482Z",
+   "observedAt": "2026-11-30T21:43:11.714Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/M-dit-rann-en/Italie/Burrata-Fumee/p/F2024060500136760000",
    "category": "Italie"
   },
@@ -43987,7 +43984,7 @@
     "value": 18.83,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:29.832Z",
+   "observedAt": "2026-11-30T21:57:46.817Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Pain-sans-gluten/Pains-blanc-Petit-Bio-Sans-gluten/p/F2024071000140690000",
    "category": "Pain sans gluten"
   },
@@ -44177,7 +44174,7 @@
     "value": 10.98,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:40.489Z",
+   "observedAt": "2026-11-30T21:52:22.740Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Composants-du-repas/Puree-et-gratin/Puree-Ciboulette/p/F2024071700141320000",
    "category": "Purée et gratin"
   },
@@ -44419,7 +44416,7 @@
     "value": 7,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:40.178Z",
+   "observedAt": "2026-11-30T21:48:37.880Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Fruits/Yaourt-aux-fruits/Yaourt-Entier-Myrtilles-Bio/p/F2024072300141920000",
    "category": "Yaourt aux fruits"
   },
@@ -44664,7 +44661,7 @@
     "value": 11.74,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:48.078Z",
+   "observedAt": "2026-11-30T21:59:11.271Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Plats-classiques/Chicons-jambon/p/F2024072500142470000",
    "category": "Plats classiques"
   },
@@ -44683,7 +44680,7 @@
     "value": 5.28,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:51.972Z",
+   "observedAt": "2026-11-30T21:41:42.597Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Fruits/Yaourt-aux-fruits/Yaourt-Melon/p/F2024072500142490000",
    "category": "Yaourt aux fruits"
   },
@@ -44929,7 +44926,7 @@
     "value": 5.75,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:03.455Z",
+   "observedAt": "2026-11-30T21:40:37.870Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Pain-preemballe-en-tranches/Pain-classique-en-tranches/Pain-Integral/p/F2024073000143240000",
    "category": "Pain classique en tranches"
   },
@@ -45547,7 +45544,7 @@
     "value": 20.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:27.693Z",
+   "observedAt": "2026-11-30T22:01:47.106Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Americain-Bio/p/F2024080100144080000",
    "category": "Boeuf"
   },
@@ -45623,7 +45620,7 @@
     "value": 15.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:29.668Z",
+   "observedAt": "2026-11-30T21:57:44.766Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Prepare-Nature-Boeuf-Belge/p/F2024080500144460000",
    "category": "Boeuf"
   },
@@ -45756,7 +45753,7 @@
     "value": 9.14,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:12.015Z",
+   "observedAt": "2026-11-30T21:47:09.683Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Skyr-kefir-et-yaourt-turc/Skyr-noix-de-coco/p/F2024080900145090000",
    "category": "Skyr, kéfir et yaourt turc"
   },
@@ -46181,16 +46178,15 @@
    "name": "Vieux Brugge Bloc",
    "brand": "Delhaize",
    "size": {
-    "amount": 0.18,
+    "amount": 0.2,
     "unit": "kg"
    },
-   "sizeText": "180g",
    "price": 5.4,
    "shownUnitPrice": {
     "value": 26.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:40.688Z",
+   "observedAt": "2026-11-30T21:53:40.007Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
    "category": "Autres fromages de dessert"
   },
@@ -47132,7 +47128,7 @@
     "value": 8.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:32.991Z",
+   "observedAt": "2026-11-30T22:01:49.146Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Composants-du-repas/Proteines/Sauce-bolognaise/p/F2024103000149450000",
    "category": "Protéines"
   },
@@ -47541,7 +47537,7 @@
     "value": 26.63,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:17.417Z",
+   "observedAt": "2026-11-30T21:53:10.646Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Preparations-de-poisson-frais/Scampi-Curry/p/F2024120600150280000",
    "category": "Préparations de poisson frais"
   },
@@ -47655,7 +47651,7 @@
     "value": 4.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:36.497Z",
+   "observedAt": "2026-11-30T21:44:55.081Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Choux-et-broccolis/Broccolis-et-autres-choux/Chou-fleur-Bio/p/F2024120900150440000",
    "category": "Broccolis et autres choux"
   },
@@ -47768,7 +47764,7 @@
     "value": 7.5,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:12:05.912Z",
+   "observedAt": "2026-11-30T21:44:27.405Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Cafe-glace-and-autres/Lait-chocolate-proteine/p/F2024121200150580000",
    "category": "Café glacé & autres"
   },
@@ -48071,7 +48067,7 @@
     "value": 13.45,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:32.636Z",
+   "observedAt": "2026-11-30T21:58:42.743Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Dips-et-tapenades/Houmous/Houmous-Bio/p/F2025010700151710000",
    "category": "Houmous"
   },
@@ -48611,7 +48607,7 @@
     "value": 79.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:25.790Z",
+   "observedAt": "2026-11-30T22:00:08.194Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Crevettes/Crevettes-grises-Pele/p/F2025012000152570000",
    "category": "Crevettes"
   },
@@ -48777,7 +48773,7 @@
     "value": 15.8,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:17.313Z",
+   "observedAt": "2026-11-30T21:40:45.848Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Pates-fraiches-et-sauces/Pates-farcies/Girasoli-Ricotta-Epinard-Bio/p/F2025020500153070000",
    "category": "Pâtes farcies"
   },
@@ -50153,7 +50149,7 @@
     "value": 3.78,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:29.305Z",
+   "observedAt": "2026-11-30T21:41:01.699Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Skyr-kefir-et-yaourt-turc/Skyr-fraise/p/F2025031900155710000",
    "category": "Skyr, kéfir et yaourt turc"
   },
@@ -50191,7 +50187,7 @@
     "value": 5.77,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:50.268Z",
+   "observedAt": "2026-11-30T21:52:31.038Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Skyr-kefir-et-yaourt-turc/Kefir-Nature/p/F2025040200156120000",
    "category": "Skyr, kéfir et yaourt turc"
   },
@@ -50517,7 +50513,7 @@
     "value": 6.65,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:59.810Z",
+   "observedAt": "2026-11-30T21:59:23.673Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Composants-du-repas/Legumes-et-fruits/Frites-de-patates-douces/p/F2025050800157010000",
    "category": "Légumes et fruits"
   },
@@ -50688,7 +50684,7 @@
     "value": 24.42,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:51.631Z",
+   "observedAt": "2026-11-30T21:48:53.161Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Plats-classiques/Saumon-Filet-Vin-blanc/p/F2025051200157130000",
    "category": "Plats classiques"
   },
@@ -50762,7 +50758,7 @@
     "value": 5.36,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:25:00.847Z",
+   "observedAt": "2026-11-30T22:00:38.594Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Soupes-chaudes-et-froides/Soupes-chaudes/Soupe-de-legumes/p/F2025051400157250000",
    "category": "Soupes fraîches"
   },
@@ -51214,7 +51210,7 @@
     "value": 11.23,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:27:00.200Z",
+   "observedAt": "2026-11-30T22:02:11.508Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Pates-et-lasagnes/Lasagne-Bolognaise-Bio/p/F2025052600157970000",
    "category": "Pâtes et lasagnes"
   },
@@ -51271,7 +51267,7 @@
     "value": 8.87,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:36.532Z",
+   "observedAt": "2026-11-30T21:52:09.813Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Pates-et-lasagnes/Tagliatelle-Carbonara/p/F2025052600158060000",
    "category": "Pâtes et lasagnes"
   },
@@ -52518,7 +52514,7 @@
     "value": 11.25,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:35.809Z",
+   "observedAt": "2026-11-30T22:00:13.041Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Wok-pita-et-gyros/Gyros-Porc/p/F2025072200160670000",
    "category": "Wok, pita et gyros"
   },
@@ -52575,7 +52571,7 @@
     "value": 34.77,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:14.760Z",
+   "observedAt": "2026-11-30T21:48:09.522Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Charcuterie/Apero-Fuet-Vieux-fromage/p/F2025072300160740000",
    "category": "Charcuterie"
   },
@@ -52765,7 +52761,7 @@
     "value": 48.17,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:37.710Z",
+   "observedAt": "2026-11-30T21:49:31.178Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Melange/Parmigiano-Reggiano-22M-Rape/p/F2025072900160910000",
    "category": "Mélange"
   },
@@ -53669,7 +53665,7 @@
     "value": 6.1,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:46.879Z",
+   "observedAt": "2026-11-30T21:44:00.458Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Proteine-Pudding-Choco/p/F2025090400162370000",
    "category": "Yaourt protéiné"
   },
@@ -54984,7 +54980,7 @@
     "value": 10.76,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:19:58.238Z",
+   "observedAt": "2026-11-30T21:54:00.812Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Drink-Proteinee-UHT-Cafe/p/F2025121100242950000",
    "category": "Yaourt protéiné"
   },
@@ -55189,7 +55185,7 @@
     "value": 11.45,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:40.039Z",
+   "observedAt": "2026-11-30T21:58:01.479Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Skyr-kefir-et-yaourt-turc/Skyr-Vanille/p/F2025122300243260000",
    "category": "Skyr, kéfir et yaourt turc"
   },
@@ -55341,7 +55337,7 @@
     "value": 24.55,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:36.282Z",
+   "observedAt": "2026-11-30T21:44:53.075Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Preparations-de-poulet/Poulet-Ballotine-Coqardenne/p/F2026010700243470000",
    "category": "Préparations de poulet"
   },
@@ -55771,7 +55767,7 @@
     "value": 23,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:12.660Z",
+   "observedAt": "2026-11-30T21:58:24.302Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-porvencales-Bio/p/F2026011900244480000",
    "category": "Olives"
   },
@@ -57202,7 +57198,7 @@
     "value": 7.78,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:12:28.162Z",
+   "observedAt": "2026-11-30T21:44:47.162Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Jus-frais-et-smoothies/Kombucha/Kombucha-Raw-Kiwi-mate-Bio/p/F2026030500248840000",
    "category": "Kombucha"
   },
@@ -57293,7 +57289,7 @@
     "value": 61.46,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:17.644Z",
+   "observedAt": "2026-11-30T21:51:57.360Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-fumes/Saumon/Saumon-Sesame-citron-and-aneth/p/F2026031000249090000",
    "category": "Saumon"
   },
@@ -57445,7 +57441,7 @@
     "value": 19.93,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:03.783Z",
+   "observedAt": "2026-11-30T22:01:35.083Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Aperitifs-de-legumes/Apero-Fromage-a-la-creme-au-pepperoni/p/F2026031200250590000",
    "category": "Apéritifs de légumes"
   },
@@ -57985,7 +57981,7 @@
     "value": 31.92,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:14.199Z",
+   "observedAt": "2026-11-30T21:56:06.785Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Encas/Onigiri-Thon/p/F2026032600252010000",
    "category": "Encas"
   },
@@ -58060,7 +58056,7 @@
     "value": 8.89,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:57.352Z",
+   "observedAt": "2026-11-30T21:40:29.566Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Pates-fraiches/Pate-fraiche-classique/Pate-feuilletee-Epaisse/p/F2026033000252280000",
    "category": "Pâte fraîche classique"
   },
@@ -58343,7 +58339,7 @@
     "value": 20.69,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:07.844Z",
+   "observedAt": "2026-11-30T21:50:05.195Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Dips-et-tapenades/Dips/Apero-Labneh-zaatar/p/F2026040200253330000",
    "category": "Dips"
   },
@@ -60095,7 +60091,7 @@
     "value": 32.82,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:28.563Z",
+   "observedAt": "2026-11-30T21:56:25.176Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Charcuterie/Apero-Rouleau-serrano-Fromage-a-la-crem/p/F2026060500336910000",
    "category": "Charcuterie"
   },
@@ -60339,7 +60335,7 @@
     "value": 7.96,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:12:53.072Z",
+   "observedAt": "2026-11-30T21:45:10.818Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Jus-frais-et-smoothies/Jus-frais/Apple-juice/p/F2026060800337150000",
    "category": "Jus frais"
   },
@@ -60661,7 +60657,7 @@
     "value": 29.35,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:50.121Z",
+   "observedAt": "2026-11-30T21:55:24.681Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Plats-aperitifs/Apero-Assiette-d-aperitif-espagnol/p/F2026061100337560000",
    "category": "Plats apéritifs"
   },
@@ -61271,7 +61267,7 @@
     "value": 41.79,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:28.306Z",
+   "observedAt": "2026-11-30T21:44:49.202Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Salades-a-tartiner/Poisson-a-tartiner/Duo-Crevettes/p/F2026062500338370000",
    "category": "Poisson à tartiner"
   },
@@ -61852,7 +61848,7 @@
     "value": 26.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:55.354Z",
+   "observedAt": "2026-11-30T21:40:28.522Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Pintade/Preparations-de-pintade/Pintade-Marrons-Raisins/p/F2026070900339220000",
    "category": "Préparations de pintade"
   },
@@ -61964,7 +61960,7 @@
     "value": 26.25,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:49.465Z",
+   "observedAt": "2026-11-30T21:58:07.485Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Autres-pains/Mini-bouchees/p/F2026071300339510000",
    "category": "Autres pains"
   },
@@ -62151,7 +62147,7 @@
     "value": 35.71,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:44.865Z",
+   "observedAt": "2026-11-30T22:01:23.075Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Pate/Autres-pates/Rillettes-Canard/p/F2026071400339680000",
    "category": "Autres patés"
   },
@@ -63085,7 +63081,7 @@
     "value": 36.6,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:53.516Z",
+   "observedAt": "2026-11-30T21:40:23.278Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Autres-entrees/Saumon-Cabillaud-Vin-blanc/p/F2026072700340740000",
    "category": "Autres entrées"
   },
@@ -63218,7 +63214,7 @@
     "value": 1.72,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:11.048Z",
+   "observedAt": "2026-11-30T21:57:16.888Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-prets-a-l-emploi/Legumes-predecoupes/Legumes-predecoupes-pour-la-soupe/Legumes-a-soup/p/F2026072800340870000",
    "category": "Légumes prédécoupés pour la soupe"
   },
@@ -64286,7 +64282,7 @@
     "value": 19.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:26.654Z",
+   "observedAt": "2026-11-30T21:49:20.387Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Poulet-noire-Filet-Cuisses/p/F2026081400342410000",
    "category": "Découpe de poulet"
   },
@@ -64581,7 +64577,7 @@
     "value": 6.28,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:53.867Z",
+   "observedAt": "2026-11-30T21:51:25.776Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-a-la-grecque/Yaourt-fraise-A-la-grecque/p/F2026082600343010000",
    "category": "Yaourt à la grecque"
   },
@@ -64673,7 +64669,7 @@
     "value": 19.79,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:31.040Z",
+   "observedAt": "2026-11-30T21:42:30.831Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/Gouda-Belg-Blok/p/F2026082700343080000",
    "category": "Gouda"
   },
@@ -65166,7 +65162,7 @@
     "value": 17.88,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:06.247Z",
+   "observedAt": "2026-11-30T21:43:24.887Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Pizza-et-pinsa/Pizza/Pizza-Cheesy-crust-Thon/p/F2026100900345850000",
    "category": "Pizza"
   },
@@ -65315,7 +65311,7 @@
     "value": 5.98,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:05.697Z",
+   "observedAt": "2026-11-30T21:44:27.224Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Boissons-chocolatees/Chicoree-Grains/p/S1971080100035180000",
    "category": "Boissons chocolatées"
   },
@@ -66142,7 +66138,7 @@
     "value": 3.32,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:08.715Z",
+   "observedAt": "2026-11-30T21:56:06.611Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Compotes/Pommes-en-compote/Compote-Pommes-Morceaux-Bocal/p/S1978112900093720000",
    "category": "Pommes en compote"
   },
@@ -66161,7 +66157,7 @@
     "value": 8.48,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:48.786Z",
+   "observedAt": "2026-11-30T21:47:40.510Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Compotes/Abricots-en-compote/Compote-Abricots-Bocal/p/S1979020100093580000",
    "category": "Abricots en compote"
   },
@@ -66384,7 +66380,7 @@
     "value": 13.09,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:17.485Z",
+   "observedAt": "2026-11-30T21:40:47.927Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Confitures/Confiture-Myrtilles/p/S1980021900090220000",
    "category": "Confitures"
   },
@@ -66665,7 +66661,7 @@
    },
    "sizeText": "600g",
    "price": 1.09,
-   "observedAt": "2026-11-29T17:12:30.434Z",
+   "observedAt": "2026-11-30T21:44:51.035Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-nature-surgeles/Choux-surgeles/Brocolis/p/S1982012100271240000",
    "category": "Choux surgelés"
   },
@@ -66741,7 +66737,7 @@
     "value": 33.2,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:57.592Z",
+   "observedAt": "2026-11-30T21:41:42.818Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-secs/Chocolat/Batonnets-Chocolat-Noir/p/S1983071100057280000",
    "category": "Chocolat"
   },
@@ -67081,7 +67077,7 @@
     "value": 12.46,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:43.933Z",
+   "observedAt": "2026-11-30T21:56:45.635Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Galettes-de-riz-biscottes-et-pains-grilles/Cracottes-et-pains-grilles/Petits-pains-suedois-Dores/p/S1986070900044800000",
    "category": "Cracottes et pains grillés"
   },
@@ -67496,7 +67492,7 @@
     "value": 9.55,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:46.755Z",
+   "observedAt": "2026-11-30T22:00:20.705Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-secs/Autres/Biscuits-Maria/p/S1988060100053990000",
    "category": "Autres"
   },
@@ -67999,7 +67995,7 @@
     "value": 11.57,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:23.824Z",
+   "observedAt": "2026-11-30T21:42:28.642Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Sel/Epices-Sel-Mineral-Sodium-reduit/p/S1990121000208950000",
    "category": "Sel"
   },
@@ -68035,7 +68031,7 @@
     "value": 0.57,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:14:25.529Z",
+   "observedAt": "2026-11-30T21:47:17.919Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-plate/Eau-minerale-Non-petillante-PET/p/S1991020100194840000",
    "category": "Eau plate"
   },
@@ -69228,7 +69224,7 @@
     "value": 19.25,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:27:09.725Z",
+   "observedAt": "2026-11-30T22:02:29.712Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-Sucres/Bonbons-Arlequin/p/S1995070700086420000",
    "category": "Bonbons Sucrés"
   },
@@ -69258,7 +69254,7 @@
    },
    "sizeText": "4.8kg",
    "price": 1.85,
-   "observedAt": "2026-11-29T17:10:02.893Z",
+   "observedAt": "2026-11-30T21:41:52.642Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pain-frais-baguettes-et-petits-pains/Pain-frais/Pain-gris/Pain-de-campagne-Gris/p/S1995072608184720000",
    "category": "Pain gris"
   },
@@ -69878,7 +69874,7 @@
     "value": 2.77,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:11:58.263Z",
+   "observedAt": "2026-11-30T21:44:21.246Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Autres-sodas-petillants/Gout-citron/Lemon-Canette/p/S1997031200194590000",
    "category": "Goût citron"
   },
@@ -70059,7 +70055,7 @@
     "value": 6.63,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:17:16.004Z",
+   "observedAt": "2026-11-30T21:50:27.512Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Sauce-Belgian-pickles/p/S1997040800010010000",
    "category": "Autres"
   },
@@ -70960,7 +70956,7 @@
     "value": 17.27,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:55.775Z",
+   "observedAt": "2026-11-30T21:56:55.303Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-enfants/Gateaux-Ourson-Chocolat/p/S1999021600051020000",
    "category": "Biscuits enfants"
   },
@@ -71368,7 +71364,7 @@
     "value": 33.2,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:53.245Z",
+   "observedAt": "2026-11-30T21:46:31.055Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Filtres/Cafe-Decafeine-Filtres/p/S1999092300042360001",
    "category": "Filtres"
   },
@@ -72417,7 +72413,7 @@
     "value": 9.97,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:19.168Z",
+   "observedAt": "2026-11-30T21:53:10.901Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Tex-Mex/Tortilla-Soft-Original-8pcs-/p/S2000110600120060000",
    "category": "Tex Mex"
   },
@@ -73189,7 +73185,7 @@
     "value": 35.27,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:32.836Z",
+   "observedAt": "2026-11-30T21:50:40.946Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Biscuits-aperitif-et-toasts/Crackers-et-creppies/Snack-Cheese-crispies-Gouda/p/S2001082700031180000",
    "category": "Crackers et creppies"
   },
@@ -73245,7 +73241,7 @@
     "value": 9.57,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:11.848Z",
+   "observedAt": "2026-11-30T21:46:58.498Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/A-rechauffer/Sauce-Liegeoise/p/S2001092600092510000",
    "category": "A réchauffer"
   },
@@ -73337,7 +73333,7 @@
     "value": 4.59,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:14:41.579Z",
+   "observedAt": "2026-11-30T21:47:35.016Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Soupes-en-conserve/Soupes-en-conserve-grand-format/Liebig/Soupe-Cerfeuil-Boulettes/p/S2001111500146280000",
    "category": "Liebig"
   },
@@ -73411,7 +73407,7 @@
     "value": 3.33,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:35.539Z",
+   "observedAt": "2026-11-30T21:49:24.410Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Aides-culinaires/Liants/Fecule-de-mais/p/S2002011100095490000",
    "category": "Liants"
   },
@@ -74112,7 +74108,7 @@
     "value": 9.97,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:25.067Z",
+   "observedAt": "2026-11-30T21:48:13.751Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-vapeur-surgeles/Melange-de-legumes-italiens/p/S2002100900272970000",
    "category": "Légumes vapeur surgelés"
   },
@@ -74375,7 +74371,7 @@
     "value": 23.9,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:55.480Z",
+   "observedAt": "2026-11-30T21:49:43.190Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Meringues-Blanche/p/S2003051500056170000",
    "category": "Ingrédients desserts"
   },
@@ -74740,7 +74736,7 @@
     "value": 19.75,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:19:15.199Z",
+   "observedAt": "2026-11-30T21:53:06.054Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Arome-Fleur-d-oranger/p/S2004011908020100000",
    "category": "Ingrédients desserts"
   },
@@ -76293,7 +76289,7 @@
     "value": 37.17,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:56.973Z",
+   "observedAt": "2026-11-30T22:00:29.664Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Pralines-et-chocolats-a-offrir/Chocolat-Noir-Intense-70-/p/S2005092100072890000",
    "category": "Pralines et chocolats à offrir"
   },
@@ -76524,7 +76520,7 @@
    },
    "sizeText": "4.2kg",
    "price": 3.59,
-   "observedAt": "2026-11-29T17:16:16.184Z",
+   "observedAt": "2026-11-30T21:49:18.206Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pain-frais-baguettes-et-petits-pains/Pain-frais/Autre-pain-frais/Pain-Cramique/p/S2005102408183660000",
    "category": "Autre pain frais"
   },
@@ -76786,7 +76782,7 @@
     "value": 15.83,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:24.771Z",
+   "observedAt": "2026-11-30T21:56:21.231Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Snacks-chocolates/Barre-chocolatee-Caramel-Multipack/p/S2006032300074420000",
    "category": "Snacks chocolatés"
   },
@@ -77105,7 +77101,7 @@
     "value": 51.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:35.702Z",
+   "observedAt": "2026-11-30T21:49:30.986Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Chewing-gums-and-pastilles/Chewing-gum-White-Sweet-mint/p/S2006082100082360000",
    "category": "Chewing-gums & pastilles"
   },
@@ -78083,7 +78079,7 @@
     "value": 19.73,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:01.863Z",
+   "observedAt": "2026-11-30T21:51:43.116Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Chocolat-Chocolat-Noir-Culinaire/p/S2008010700062730000",
    "category": "Ingrédients desserts"
   },
@@ -78173,7 +78169,7 @@
     "value": 6.48,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:51.466Z",
+   "observedAt": "2026-11-30T21:48:52.985Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Pate-a-tartiner-Speculoos/p/S2008021500021020000",
    "category": "Pâtes à tartiner"
   },
@@ -79424,7 +79420,7 @@
     "value": 13.35,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:08.498Z",
+   "observedAt": "2026-11-30T21:58:24.054Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Aides-culinaires/Bouillons/Bouillon-Viande-8x28-g/p/S2009032500149530000",
    "category": "Bouillons"
   },
@@ -79460,7 +79456,7 @@
     "value": 3.02,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:14:56.493Z",
+   "observedAt": "2026-11-30T21:47:44.634Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Iced-tea/Iced-tea-petillants/Ice-Tea-Petillant-Original/p/S2009032502194400000",
    "category": "Iced tea pétillants"
   },
@@ -80592,7 +80588,7 @@
     "value": 218.57,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:25.438Z",
+   "observedAt": "2026-11-30T21:45:50.627Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Entier/Epices-Baies-de-genievre/p/S2009120408000190000",
    "category": "Entier"
   },
@@ -80611,7 +80607,7 @@
     "value": 245.42,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:06.530Z",
+   "observedAt": "2026-11-30T21:46:56.490Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Entier/Epices-Clous-de-girofle/p/S2009120408000200000",
    "category": "Entier"
   },
@@ -81480,7 +81476,7 @@
     "value": 319.33,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:51.737Z",
+   "observedAt": "2026-11-30T21:56:54.917Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Herbes/Moulues/Epices-Thym-Branches/p/S2010011408000400000",
    "category": "Moulues"
   },
@@ -81647,7 +81643,7 @@
     "value": 14.97,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:23:30.334Z",
+   "observedAt": "2026-11-30T21:58:40.736Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Sauce-Argentina-steak-and-grill-Squeeze/p/S2010031100011800000",
    "category": "Autres"
   },
@@ -82877,7 +82873,7 @@
     "value": 8.95,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:17:53.670Z",
+   "observedAt": "2026-11-30T21:51:25.474Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Mayonnaise/Mayonnaise-Citron-Squeeze/p/S2011031000010540000",
    "category": "Mayonnaise"
   },
@@ -83353,7 +83349,7 @@
     "value": 10.2,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:46.044Z",
+   "observedAt": "2026-11-30T21:41:26.422Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Mix-desserts/Brownies-Preparation/p/S2011060600098140000",
    "category": "Mix desserts"
   },
@@ -83456,7 +83452,7 @@
     "value": 4.15,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:11:10.802Z",
+   "observedAt": "2026-11-30T21:43:25.088Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Soupes-en-conserve/Soupes-en-conserve-grand-format/Knorr/Soupe-Douceur-de-8-legumes/p/S2011071900147730000",
    "category": "Knorr"
   },
@@ -83714,7 +83710,7 @@
     "value": 58.08,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:51.880Z",
+   "observedAt": "2026-11-30T22:02:09.331Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Edulcorants-Stevia-Morceaux/p/S2011091400151640000",
    "category": "Sucres"
   },
@@ -83752,7 +83748,7 @@
     "value": 23.29,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:19.816Z",
+   "observedAt": "2026-11-30T21:47:14.728Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Autres-snacks/Chixfingers/p/S2011091900296460000",
    "category": "Autres snacks"
   },
@@ -85465,7 +85461,7 @@
     "value": 11.94,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:49.420Z",
+   "observedAt": "2026-11-30T21:40:15.687Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Caramel-and-chocolat/Bonbons-Coffee-toffees/p/S2012062000076940000",
    "category": "Caramel & chocolat"
   },
@@ -88990,7 +88986,7 @@
     "value": 5.55,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:11:24.446Z",
+   "observedAt": "2026-11-30T21:43:38.954Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Soupes-en-conserve/Soupes-en-conserve-grand-format/Liebig/Soupe-Supreme-Tomates/p/S2014090100146150000",
    "category": "Liebig"
   },
@@ -89127,7 +89123,7 @@
     "value": 16.26,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:23.205Z",
+   "observedAt": "2026-11-30T22:01:45.123Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Cerises-Light/p/S2014092600106810000",
    "category": "Autres fruits en conserve"
   },
@@ -89171,7 +89167,7 @@
     "value": 14.8,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:00.237Z",
+   "observedAt": "2026-11-30T21:44:21.421Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-enfants/Biscuits-Chocolat-Mini/p/S2014101300054050000",
    "category": "Biscuits enfants"
   },
@@ -89639,7 +89635,7 @@
     "value": 18.11,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:51.996Z",
+   "observedAt": "2026-11-30T21:59:15.271Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Epices-Curry-doux/p/S2015011600013480000",
    "category": "Moulues"
   },
@@ -89922,7 +89918,7 @@
     "value": 22.58,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:57.814Z",
+   "observedAt": "2026-11-30T21:59:23.498Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Grains/Cafe-Italian-Style-Grains/p/S2015012900041770000",
    "category": "Grains"
   },
@@ -90183,7 +90179,7 @@
     "value": 6.07,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:15.313Z",
+   "observedAt": "2026-11-30T21:51:55.373Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Chips/Chips-forme-speciale/Chips-Sticks-Sel/p/S2015021200026080000",
    "category": "Chips forme spéciale"
   },
@@ -91991,7 +91987,7 @@
     "value": 11.63,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:57.641Z",
+   "observedAt": "2026-11-30T21:59:17.352Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisse-Vienne/p/S2015081900387770000",
    "category": "Viandes en conserve"
   },
@@ -93078,7 +93074,7 @@
     "value": 17.48,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:30.338Z",
+   "observedAt": "2026-11-30T21:48:17.763Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Pate-a-tartiner-Choco-fondant-Sans-sucre/p/S2016011803620790000",
    "category": "Pâtes à tartiner"
   },
@@ -93358,7 +93354,7 @@
     "value": 27.63,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:39.848Z",
+   "observedAt": "2026-11-30T21:58:55.305Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/M-dit-rann-en/Italie/Tapenade-Tomates-sechees/p/S2016021203630480000",
    "category": "Italie"
   },
@@ -93447,7 +93443,7 @@
     "value": 6.33,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:27:14.833Z",
+   "observedAt": "2026-11-30T22:02:42.868Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Boissons-bieres-et-alcools/Bieres/Biere-bio-blonde-6-4-Bouteille-Bio/p/S2016022903634780000",
    "category": "Bières Blondes"
   },
@@ -94050,7 +94046,7 @@
     "value": 16.67,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:01.847Z",
+   "observedAt": "2026-11-30T21:59:25.685Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Snacks-chocolates/Barre-chocolatee-Gaufrette/p/S2016041103644260000",
    "category": "Snacks chocolatés"
   },
@@ -94809,7 +94805,7 @@
     "value": 29.95,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:25:00.602Z",
+   "observedAt": "2026-11-30T22:00:34.418Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Vinaigres/Vinaigre-Mangue/p/S2016052403651520000",
    "category": "Vinaigres"
   },
@@ -95045,7 +95041,7 @@
     "value": 35.28,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:54.055Z",
+   "observedAt": "2026-11-30T21:44:02.513Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Snacks-chocolates/Chocolat-Mini-Nougat/p/S2016060903654530000",
    "category": "Snacks chocolatés"
   },
@@ -95212,7 +95208,7 @@
     "value": 13.32,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:13:58.511Z",
+   "observedAt": "2026-11-30T21:46:31.448Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Patisseries-et-desserts-surgeles/Buche-Framboise-Vanille/p/S2016062803657470000",
    "category": "Pâtisseries et desserts surgelés"
   },
@@ -95627,7 +95623,7 @@
    },
    "sizeText": "440 g",
    "price": 11.29,
-   "observedAt": "2026-11-29T17:10:14.416Z",
+   "observedAt": "2026-11-30T21:42:13.162Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Patisserie/Grandes-tartes-et-gateaux/Tarte-Frangipane-6p/p/S2016080508185060000",
    "category": "Grandes tartes et gâteaux"
   },
@@ -95889,7 +95885,7 @@
     "value": 13.16,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:22.448Z",
+   "observedAt": "2026-11-30T21:58:30.967Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-secs-en-conserve/Fruits-et-fruits-secs-a-snacker/Fruits-secs-Melange/p/S2016110903677830000",
    "category": "Fruits et fruits secs à snacker"
   },
@@ -95982,7 +95978,7 @@
     "value": 4.18,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:14.668Z",
+   "observedAt": "2026-11-30T21:57:17.074Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-blanches/Pates-Italien-Tortiglione/p/S2016112903679070000",
    "category": "Pâtes blanches"
   },
@@ -96496,7 +96492,7 @@
     "value": 1.74,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:10:35.620Z",
+   "observedAt": "2026-11-30T21:42:40.835Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Jus-de-fruits/Autres/Jus-Raisin-rouge-100-naturel/p/S2017020603687610000",
    "category": "Autres"
   },
@@ -97008,7 +97004,7 @@
     "value": 13.63,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:05.800Z",
+   "observedAt": "2026-11-30T21:59:29.933Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Chewing-gums-and-pastilles/Pastilles/Dragees-Fruit-Sac/p/S2017040304142180000",
    "category": "Pastilles"
   },
@@ -97175,7 +97171,7 @@
     "value": 2.97,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:20:54.054Z",
+   "observedAt": "2026-11-30T21:55:33.756Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Autres-sodas-petillants/Gout-orange/Orange-Canette/p/S2017042504146310099",
    "category": "Goût orange"
   },
@@ -97661,7 +97657,7 @@
     "value": 7.32,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:53.446Z",
+   "observedAt": "2026-11-30T21:49:41.257Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Soupes-et-boulettes-surgelees/Soupes-surgelees/Potage-au-poulet-thailandaise/p/S2017060604154870000",
    "category": "Soupes surgelées"
   },
@@ -98019,7 +98015,7 @@
     "value": 119.71,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:39.697Z",
+   "observedAt": "2026-11-30T21:41:21.514Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Epicerie-sucree/Petit-dejeuner/Infusion-Zen-Again-Bio/p/S2017070404159190000",
    "category": "Thés"
   },
@@ -98769,7 +98765,7 @@
     "value": 12.15,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:37.423Z",
+   "observedAt": "2026-11-30T21:39:46.002Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Grains/Cafe-Espresso-Grains/p/S2017091904177210000",
    "category": "Grains"
   },
@@ -99122,7 +99118,7 @@
     "value": 52.34,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:12.979Z",
+   "observedAt": "2026-11-30T21:48:00.268Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Asiatique/Inde/Pappadums-Nature/p/S2017112204192210000",
    "category": "Inde"
   },
@@ -99602,7 +99598,7 @@
     "value": 3.78,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:08:31.782Z",
+   "observedAt": "2026-11-30T21:39:29.086Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Autres-sodas-petillants/A-base-de-jus-de-fruits/Boisson-a-base-de-plantes-Pet/p/S2018011500012770000",
    "category": "A base de jus de fruits"
   },
@@ -100107,7 +100103,7 @@
     "value": 19.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:31.507Z",
+   "observedAt": "2026-11-30T21:41:13.363Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Tablettes-de-chocolat/Chocolat-noir/Chocolat-Noir-fourre-vanille-Tablette/p/S2018020600022920000",
    "category": "Chocolat noir"
   },
@@ -100141,7 +100137,7 @@
    },
    "sizeText": "450 g",
    "price": 9.99,
-   "observedAt": "2026-11-29T17:25:21.856Z",
+   "observedAt": "2026-11-30T22:00:56.893Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Patisserie/Cakes-et-gaufres/Moelleux-Chocolat-6P/p/S2018020800023240000",
    "category": "Cakes et gaufres"
   },
@@ -100805,7 +100801,7 @@
     "value": 19,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:07.365Z",
+   "observedAt": "2026-11-30T21:40:41.856Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Mais-en-conserve/Mais-nature-en-conserve/Mais-Crispy/p/S2018033000045360000",
    "category": "Maïs nature en conserve"
   },
@@ -101069,7 +101065,7 @@
     "value": 21.15,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:47.415Z",
+   "observedAt": "2026-11-30T21:56:49.381Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Noirs/p/S2018042400052560000",
    "category": "Haricots en conserve"
   },
@@ -102146,7 +102142,7 @@
     "value": 23.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:12.036Z",
+   "observedAt": "2026-11-30T21:50:20.580Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Batons-de-chocolat/Chocolat-au-lait/Chocolat-Chocolat-Noir-Avocat/p/S2018070200079880000",
    "category": "Chocolat au lait"
   },
@@ -102298,7 +102294,7 @@
     "value": 23.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:36.037Z",
+   "observedAt": "2026-11-30T21:57:57.060Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Batons-de-chocolat/Chocolat-au-lait/Chocolat-Chocolat-Noir-Vanille/p/S2018070400080380000",
    "category": "Chocolat au lait"
   },
@@ -102921,7 +102917,7 @@
     "value": 9.93,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:17.355Z",
+   "observedAt": "2026-11-30T22:01:43.082Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Granola-et-Muesli/Cereales-Country-Store/p/S2018080800097540000",
    "category": "Granola et Muesli"
   },
@@ -103600,7 +103596,7 @@
     "value": 67.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:22.286Z",
+   "observedAt": "2026-11-30T21:57:26.986Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Chewing-gums-and-pastilles/Chewing-gum-Cerise/p/S2018110600128860000",
    "category": "Chewing-gums & pastilles"
   },
@@ -103787,7 +103783,7 @@
     "value": 29,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:48.577Z",
+   "observedAt": "2026-11-30T21:43:07.526Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Tex-Mex/Epices-Poulet/p/S2018120400134940000",
    "category": "Tex Mex"
   },
@@ -105086,7 +105082,7 @@
     "value": 31.56,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:43.783Z",
+   "observedAt": "2026-11-30T21:42:58.304Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Dosettes-compatibles-Senseo/Cafe-Pads-Classico/p/S2019022100173860000",
    "category": "Dosettes compatibles Senseo"
   },
@@ -106368,7 +106364,7 @@
     "value": 26.84,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:30.996Z",
+   "observedAt": "2026-11-30T21:53:31.134Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Thon-en-conserve/Thon-Nature/p/S2019050700248770000",
    "category": "Thon en conserve"
   },
@@ -106534,7 +106530,7 @@
     "value": 5.31,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:27:16.837Z",
+   "observedAt": "2026-11-30T22:02:46.634Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-nature-surgeles/Choux-surgeles/Riz-chou-fleur-Bio/p/S2019051000250970000",
    "category": "Choux surgelés"
   },
@@ -107000,7 +106996,7 @@
     "value": 3.98,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:14.145Z",
+   "observedAt": "2026-11-30T21:50:20.788Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-blanches/Pates-Spaghettoni-n-7/p/S2019060600259340000",
    "category": "Pâtes blanches"
   },
@@ -108412,7 +108408,7 @@
     "value": 5.96,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:05.957Z",
+   "observedAt": "2026-11-30T21:54:17.893Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-riche-en-fibre/Pates-Lasagne-Complet/p/S2019080700288770000",
    "category": "Pâtes riche en fibre"
   },
@@ -108573,7 +108569,7 @@
     "value": 7,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:40.005Z",
+   "observedAt": "2026-11-30T21:59:03.377Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Epicerie-salee/Pates-riz-et-autres-feculents/Pates-En-Forme-d-Animaux-Bio/p/S2019081400292360000",
    "category": "Pâtes bio"
   },
@@ -109139,7 +109135,7 @@
     "value": 35,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:02.606Z",
+   "observedAt": "2026-11-30T21:41:48.329Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Moulus/Cafe-Intense-Moulu/p/S2019100200310850000",
    "category": "Moulus"
   },
@@ -109693,7 +109689,7 @@
     "value": 76.83,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:58.617Z",
+   "observedAt": "2026-11-30T21:45:17.871Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Caps-compatible-Nespresso/Cafe-Espresso-Ristretto-11-Caps/p/S2019111200322570000",
    "category": "Caps compatible Nespresso"
   },
@@ -109891,7 +109887,7 @@
     "value": 2.03,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:36.449Z",
+   "observedAt": "2026-11-30T21:47:28.237Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Chou-rouge-en-conserve/Chou-rouge-Pomme/p/S2019120400332550000",
    "category": "Chou rouge en conserve"
   },
@@ -110340,7 +110336,7 @@
     "value": 8.88,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:24.635Z",
+   "observedAt": "2026-11-30T21:58:36.690Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Bicarbonate/p/S2020011300343180000",
    "category": "Ingrédients desserts"
   },
@@ -111059,7 +111055,7 @@
     "value": 59.09,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:08.112Z",
+   "observedAt": "2026-11-30T22:01:37.087Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Beurre-de-Cacahuete-Barre-Proteinee/p/S2020021800360720000",
    "category": "Epicerie sucrée"
   },
@@ -111268,7 +111264,7 @@
     "value": 34.31,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:12.962Z",
+   "observedAt": "2026-11-30T21:52:55.301Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Asiatique/Japon/Mayonnaise-Style-Japonaise-Wasabi/p/S2020022500363810000",
    "category": "Japon"
   },
@@ -111566,7 +111562,7 @@
     "value": 18.36,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:17.514Z",
+   "observedAt": "2026-11-30T21:45:45.226Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Pralines-et-chocolats-a-offrir/Chocolat-Pralines-Assortiment-Box/p/S2020031200407180000",
    "category": "Pralines et chocolats à offrir"
   },
@@ -111756,7 +111752,7 @@
     "value": 8.79,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:24.524Z",
+   "observedAt": "2026-11-30T21:57:44.591Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Confitures/Confiture-Abricots-30-moins-de-sucre/p/S2020031700408690000",
    "category": "Confitures"
   },
@@ -112188,7 +112184,7 @@
     "value": 24.16,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:53.478Z",
+   "observedAt": "2026-11-30T21:58:14.989Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/M-dit-rann-en/Italie/Tapenade-Olives-Noires/p/S2020032500412960000",
    "category": "Italie"
   },
@@ -112319,7 +112315,7 @@
     "value": 35.6,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:56.922Z",
+   "observedAt": "2026-11-30T21:48:58.799Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Galettes-de-riz-biscottes-et-pains-grilles/Galettes-soufflees/Toast-Pois-chiches-Epices-Marocaines-Bio/p/S2020040200416410000",
    "category": "Galettes soufflées"
   },
@@ -112968,7 +112964,7 @@
     "value": 49.2,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:08.019Z",
+   "observedAt": "2026-11-30T21:50:07.193Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Confitures/Fruits-a-tartiner-Mix-Bio/p/S2020051800429320000",
    "category": "Confitures"
   },
@@ -113061,7 +113057,7 @@
     "value": 6.85,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:50.055Z",
+   "observedAt": "2026-11-30T21:59:13.317Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Loempia/Mini-Loemp-Veggie-10/p/S2020052800431720000",
    "category": "Plats surgelés"
   },
@@ -113345,7 +113341,7 @@
     "value": 7.97,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:34.299Z",
+   "observedAt": "2026-11-30T21:58:44.721Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Biscuits-aperitif-et-toasts/Crackers-et-creppies/Crackers-Original-Toasts-Sel/p/S2020061100435890000",
    "category": "Crackers et creppies"
   },
@@ -113984,7 +113980,7 @@
     "value": 2.74,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:41.596Z",
+   "observedAt": "2026-11-30T21:42:56.346Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Melange-de-pois-et-carottes-en-conserve/Petits-pois-Carottes/p/S2020071000445970000",
    "category": "Mélange de pois et carottes en conserve"
   },
@@ -114041,7 +114037,7 @@
     "value": 190,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:47.401Z",
+   "observedAt": "2026-11-30T21:40:14.893Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Entier/Epices-Anis-etoile/p/S2020071300446370000",
    "category": "Entier"
   },
@@ -114125,7 +114121,7 @@
     "value": 1.45,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:25:28.705Z",
+   "observedAt": "2026-11-30T22:01:10.567Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Colas/Cola-zero/Cola-Zero-Soda-Pet/p/S2020071500447610099",
    "category": "Cola zero"
   },
@@ -114960,7 +114956,7 @@
     "value": 24.51,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:25.882Z",
+   "observedAt": "2026-11-30T21:54:43.365Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Petits-gateaux/Madeleines-Citron/p/S2020101300467990000",
    "category": "Petits gâteaux"
   },
@@ -115017,7 +115013,7 @@
     "value": 34.6,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:06.927Z",
+   "observedAt": "2026-11-30T21:45:42.435Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Grains/Grains-de-cafe-Classico/p/S2020101600468230000",
    "category": "Grains"
   },
@@ -115089,7 +115085,7 @@
     "value": 15.83,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:13.404Z",
+   "observedAt": "2026-11-30T21:51:53.301Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Pate-a-tartiner-Sans-lait-Vegan-Bio/p/S2020110500469980000",
    "category": "Pâtes à tartiner"
   },
@@ -115619,7 +115615,7 @@
     "value": 19,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:47.851Z",
+   "observedAt": "2026-11-30T21:46:22.499Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-secs/Chocolat/Biscuits-Mini-Original/p/S2020121400476280000",
    "category": "Chocolat"
   },
@@ -116414,7 +116410,7 @@
     "value": 19.61,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:33.504Z",
+   "observedAt": "2026-11-30T21:41:17.496Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Edulcorants-Patisserie/p/S2021012200500050000",
    "category": "Sucres"
   },
@@ -116582,7 +116578,7 @@
     "value": 11.31,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:08:08.290Z",
+   "observedAt": "2026-11-30T21:38:50.139Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Sauce-Frites-Squeeze/p/S2021012800502230000",
    "category": "Autres"
   },
@@ -118208,7 +118204,7 @@
     "value": 27.53,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:34.346Z",
+   "observedAt": "2026-11-30T21:48:25.398Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Grains/Cafe-Grains-Dark-Espresso-Roast/p/S2021022500519010000",
    "category": "Grains"
   },
@@ -119098,7 +119094,7 @@
     "value": 13.3,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:42.752Z",
+   "observedAt": "2026-11-30T21:53:46.223Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Regime-specifique/Sans-gluten/Flocons-d-avoine-Chocolat-Noix-de-cajoux/p/S2021040900534950000",
    "category": "Sans gluten"
   },
@@ -119136,7 +119132,7 @@
     "value": 29.94,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:01.526Z",
+   "observedAt": "2026-11-30T21:50:04.974Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Thon-en-conserve/Thon-Nature/p/S2021041200535530000",
    "category": "Thon en conserve"
   },
@@ -119741,7 +119737,7 @@
     "value": 64.14,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:43.602Z",
+   "observedAt": "2026-11-30T21:50:52.911Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Filtres/Filters-Deca/p/S2021051400543050000",
    "category": "Filtres"
   },
@@ -121201,7 +121197,7 @@
     "value": 5.73,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:29.054Z",
+   "observedAt": "2026-11-30T21:53:23.483Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Pate-a-tartiner-Chocolat-Noisettes/p/S2021080600574220000",
    "category": "Pâtes à tartiner"
   },
@@ -121258,7 +121254,7 @@
     "value": 22.27,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:23.444Z",
+   "observedAt": "2026-11-30T21:54:35.597Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-secs/Chocolat/Biscuits-Mini-cookies-Chocolat/p/S2021081100075500097",
    "category": "Chocolat"
   },
@@ -121743,7 +121739,7 @@
     "value": 3.07,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:38.487Z",
+   "observedAt": "2026-11-30T21:52:17.558Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-nature-surgeles/Autres-legumes-nature-surgeles/Salsifis/p/S2021100800539170098",
    "category": "Autres légumes nature surgelés"
   },
@@ -121875,7 +121871,7 @@
     "value": 5.16,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:59.909Z",
+   "observedAt": "2026-11-30T21:51:36.187Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-Sucres/Bonbons-Happy-Cherries/p/S2021102104142670097",
    "category": "Bonbons Sucrés"
   },
@@ -122277,7 +122273,7 @@
     "value": 3.28,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:21:34.521Z",
+   "observedAt": "2026-11-30T21:56:33.379Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Autres-sodas-petillants/Gout-orange/Limonade-Melograno-e-arancia/p/S2021112400589380099",
    "category": "Goût orange"
   },
@@ -124532,7 +124528,7 @@
     "value": 12.33,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:35.859Z",
+   "observedAt": "2026-11-30T21:57:52.338Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Chips/Chips-classiques/Chips-Thai-sweet-chili/p/S2022030700611970000",
    "category": "Chips classiques"
   },
@@ -124551,7 +124547,7 @@
     "value": 4.1,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:03.862Z",
+   "observedAt": "2026-11-30T21:57:08.943Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-blanches/Pates-Maccheroni-N37/p/S2022030700612150000",
    "category": "Pâtes blanches"
   },
@@ -124570,7 +124566,7 @@
     "value": 3.78,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:36.325Z",
+   "observedAt": "2026-11-30T21:52:08.058Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-blanches/Pates-Linguine-N6/p/S2022030700612170000",
    "category": "Pâtes blanches"
   },
@@ -124682,7 +124678,7 @@
     "value": 7,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:23:30.148Z",
+   "observedAt": "2026-11-30T21:58:38.711Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Boissons-energisantes/Energy-Drink-White-Edition-Noix-de-Coco-Myrtille-25-cl/p/S2022030900612790000",
    "category": "Boissons énergisantes"
   },
@@ -124972,7 +124968,7 @@
     "value": 16.73,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:10:58.481Z",
+   "observedAt": "2026-11-30T21:43:13.711Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Huile-d-olive/Huile-d-olive-Classico/p/S2022032300615360000",
    "category": "Huile d'olive"
   },
@@ -125680,7 +125676,7 @@
     "value": 8.76,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:02.098Z",
+   "observedAt": "2026-11-30T21:49:08.069Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-secs/Autres/Biscuits-Cereales-Original/p/S2022042900625150000",
    "category": "Autres"
   },
@@ -126837,7 +126833,7 @@
     "value": 28.59,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:25.061Z",
+   "observedAt": "2026-11-30T21:41:01.441Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Condiments/Cornichons/Cornichon-L-Original/p/S2022062500634090000",
    "category": "Cornichons"
   },
@@ -126874,7 +126870,7 @@
     "value": 30.38,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:14.452Z",
+   "observedAt": "2026-11-30T21:43:31.202Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Regime-specifique/Moins-de-sucre/Cookie-Chocolat-Chips/p/S2022062700634370000",
    "category": "Moins de sucre"
   },
@@ -128334,7 +128330,7 @@
     "value": 14.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:53.063Z",
+   "observedAt": "2026-11-30T21:46:26.691Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/A-rechauffer/Sauce-Chaude-Champignons/p/S2022100700657290000",
    "category": "A réchauffer"
   },
@@ -128747,7 +128743,7 @@
     "value": 14.97,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:16:27.001Z",
+   "observedAt": "2026-11-30T21:49:22.410Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Sauce-Bbq-Spicy-Garlic-Squeeze/p/S2022113000662180000",
    "category": "Autres"
   },
@@ -129450,7 +129446,7 @@
     "value": 2.35,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:01.794Z",
+   "observedAt": "2026-11-30T21:48:58.978Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Gaufres/Gaufres-Sucre/p/S2022122100668080000",
    "category": "Gaufres"
   },
@@ -129468,7 +129464,7 @@
     "value": 4.23,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:56.322Z",
+   "observedAt": "2026-11-30T21:43:09.760Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Gaufres/Gaufres-Sucre-Chocolat/p/S2022122100668120000",
    "category": "Gaufres"
   },
@@ -129487,7 +129483,7 @@
     "value": 5.56,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:01.642Z",
+   "observedAt": "2026-11-30T21:40:36.092Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Levure-chimique/p/S2022122100668240000",
    "category": "Ingrédients desserts"
   },
@@ -129931,7 +129927,7 @@
    },
    "sizeText": "600g",
    "price": 1.79,
-   "observedAt": "2026-11-29T17:25:45.005Z",
+   "observedAt": "2026-11-30T22:01:23.274Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-pour-la-soupe-surgeles/Mix-potage-Tomate-Legumes/p/S2023010500670760000",
    "category": "Légumes pour la soupe surgelés"
   },
@@ -130895,7 +130891,7 @@
     "value": 12.73,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:20.155Z",
+   "observedAt": "2026-11-30T21:44:38.391Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Plats-prepares/Legumes-a-la-creme-surgeles/Brocoli-Sauce-creme/p/S2023021300680840000",
    "category": "Légumes a la crème surgelés"
   },
@@ -131473,7 +131469,7 @@
     "value": 2.3,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:13.105Z",
+   "observedAt": "2026-11-30T21:51:53.051Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Flocons-d-avoine/Flocons-d-Avoine-Grossiers/p/S2023031400606400000",
    "category": "Flocons d'avoine"
   },
@@ -131827,7 +131823,7 @@
     "value": 2.65,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:08:51.378Z",
+   "observedAt": "2026-11-30T21:40:17.614Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Iced-tea/Iced-tea-non-petillants/Ice-Tea-Vert-Non-petillant-PET/p/S2023033100692630099",
    "category": "Iced tea non-pétillants"
   },
@@ -132197,7 +132193,7 @@
     "value": 3.35,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:09:49.973Z",
+   "observedAt": "2026-11-30T21:41:34.312Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Regime-specifique/Sans-lactose/Boissons-vegetales/Aromatise/Boisson-vegetale-This-is-Not-M-lk-Chocolat/p/S2023041700696100000",
    "category": "Aromatisé"
   },
@@ -132800,7 +132796,7 @@
     "value": 9.05,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:13.600Z",
+   "observedAt": "2026-11-30T21:59:33.685Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Solution-repas/Pret-a-rechauffer/Riz-Precuit-Cantonais/p/S2023050900700310000",
    "category": "Prêt à réchauffer"
   },
@@ -133291,7 +133287,7 @@
     "value": 17.17,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:43.582Z",
+   "observedAt": "2026-11-30T22:02:05.677Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Nourriture-du-monde/Gyoza-Korean-style-Bbq-Vegan/p/S2023052503685200098",
    "category": "Plats surgelés"
   },
@@ -133348,7 +133344,7 @@
     "value": 12.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:30.279Z",
+   "observedAt": "2026-11-30T21:43:49.811Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Sauces-pour-pates/Sauce-Quatre-fromages/p/S2023053000704150000",
    "category": "Sauces pour pâtes"
   },
@@ -133890,7 +133886,7 @@
     "value": 19,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:21:32.309Z",
+   "observedAt": "2026-11-30T21:56:31.197Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Patisseries-et-desserts-surgeles/Renne-Creme-glacee/p/S2023063000710520000",
    "category": "Pâtisseries et desserts surgelés"
   },
@@ -134418,7 +134414,7 @@
     "value": 8.2,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:28.586Z",
+   "observedAt": "2026-11-30T21:52:07.615Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Tablettes-de-chocolat/Chocolat-blanc/Chocolat-blanc/p/S2023070700712510000",
    "category": "Chocolat blanc"
   },
@@ -136711,11 +136707,7 @@
    },
    "sizeText": "500g",
    "price": 1.3,
-   "shownUnitPrice": {
-    "value": 2.6,
-    "unit": "kg"
-   },
-   "observedAt": "2026-11-29T17:11:56.221Z",
+   "observedAt": "2026-11-30T21:44:16.520Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Noix-et-biscuits-aperitifs/Noix/Cacahuetes-Salees/p/S2023102400727880000",
    "category": "Cacahuètes et noix enrobées"
   },
@@ -136900,7 +136892,7 @@
     "value": 3.15,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:10:37.651Z",
+   "observedAt": "2026-11-30T21:42:46.450Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Autres-sodas-petillants/Autres-limonades-petillantes/Limonade-Petillante-Grenadine/p/S2023102600728550099",
    "category": "Autres limonades pétillantes"
   },
@@ -137446,7 +137438,7 @@
     "value": 20.45,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:54.198Z",
+   "observedAt": "2026-11-30T21:44:09.746Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Instant/Cafe-Red-Melange-Soluble/p/S2023120100734150000",
    "category": "Instant"
   },
@@ -137521,7 +137513,7 @@
     "value": 23.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:20.357Z",
+   "observedAt": "2026-11-30T21:44:44.847Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Instant/Cafe-Gold-Melange-Soluble/p/S2023120600735230000",
    "category": "Instant"
   },
@@ -138323,7 +138315,7 @@
     "value": 8.16,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:23.788Z",
+   "observedAt": "2026-11-30T21:59:59.926Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Sardines-en-conserve/Sardines-Huile-de-tournesol/p/S2023121900737640000",
    "category": "Sardines en conserve"
   },
@@ -139311,7 +139303,7 @@
     "value": 6.54,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:43.386Z",
+   "observedAt": "2026-11-30T21:40:02.875Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Epicerie-salee/Pates-riz-et-autres-feculents/Coquillettes-Bio/p/S2024011600743840000",
    "category": "Pâtes bio"
   },
@@ -139424,7 +139416,7 @@
     "value": 6.64,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:52.292Z",
+   "observedAt": "2026-11-30T21:52:33.070Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-secs/Petit-dejeuner/Biscuits-Pommes/p/S2024011700744540000",
    "category": "Petit-déjeuner"
   },
@@ -140082,7 +140074,7 @@
     "value": 20.66,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:39.926Z",
+   "observedAt": "2026-11-30T21:41:26.221Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Viandes-et-poissons/Poissons/Assaissonnes-ou-prepares/Filets-d-aiglefin-Panes/p/S2024021400753110000",
    "category": "Assaissonnés ou préparés"
   },
@@ -140101,7 +140093,7 @@
     "value": 84.42,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:04.531Z",
+   "observedAt": "2026-11-30T21:46:56.269Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Caps-compatible-Nespresso/Cafe-Lungo-Deca-10Caps/p/S2024021500753370000",
    "category": "Caps compatible Nespresso"
   },
@@ -140214,7 +140206,7 @@
     "value": 15.73,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:08.475Z",
+   "observedAt": "2026-11-30T21:38:55.891Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-Sucres/Bonbons-Goldbaren/p/S2024022000754220000",
    "category": "Bonbons Sucrés"
   },
@@ -140289,7 +140281,7 @@
     "value": 16.57,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:38.144Z",
+   "observedAt": "2026-11-30T21:46:01.034Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-Sucres/Bonbons-Pinballs/p/S2024022100754510000",
    "category": "Bonbons Sucrés"
   },
@@ -140641,7 +140633,7 @@
     "value": 2.95,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:16:53.295Z",
+   "observedAt": "2026-11-30T21:49:39.204Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Regime-specifique/Sans-lactose/Boissons-vegetales/Aromatise/Drinks-Soja-Proteine/p/S2024022300755180000",
    "category": "Aromatisé"
   },
@@ -140753,7 +140745,7 @@
     "value": 91.05,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:06.795Z",
+   "observedAt": "2026-11-30T21:52:51.152Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Caps-compatible-Nespresso/Cafe-Tales-of-Roma-Capsules/p/S2024022600755470000",
    "category": "Caps compatible Nespresso"
   },
@@ -140798,8 +140790,16 @@
    "productKey": "S2024022800755560000",
    "name": "Ultra Peachy Keen",
    "brand": "Monster Energy",
+   "size": {
+    "amount": 0.5,
+    "unit": "l"
+   },
    "price": 1.79,
-   "observedAt": "2026-11-29T17:19:53.994Z",
+   "shownUnitPrice": {
+    "value": 3.58,
+    "unit": "l"
+   },
+   "observedAt": "2026-11-30T21:53:58.634Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Boissons-energisantes/Ultra-Peachy-Keen/p/S2024022800755560000",
    "category": "Boissons énergisantes"
   },
@@ -141596,7 +141596,7 @@
     "value": 0.97,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:20:59.992Z",
+   "observedAt": "2026-11-30T21:55:50.124Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-plate/Eau-minerale-Non-petillante-PET/p/S2024031400758150099",
    "category": "Eau plate"
   },
@@ -143719,7 +143719,7 @@
     "value": 6.96,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:32.488Z",
+   "observedAt": "2026-11-30T21:48:25.198Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Biscuits-aperitif-et-toasts/Crackers-et-creppies/Crackers-Nature/p/S2024043000307460000",
    "category": "Crackers et creppies"
   },
@@ -143814,7 +143814,7 @@
     "value": 5.65,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:24.376Z",
+   "observedAt": "2026-11-30T21:39:13.041Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Chips-et-popcorn/Chips-avec-une-forme-speciale/Snack-Fromage/p/S2024043000320700000",
    "category": "Chips forme spéciale"
   },
@@ -144966,7 +144966,7 @@
     "value": 1.31,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:54.266Z",
+   "observedAt": "2026-11-30T21:52:40.109Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Plats-prepares/Legumes-a-la-creme-surgeles/Epinard-Et-creme/p/S2024051500768470000",
    "category": "Légumes a la crème surgelés"
   },
@@ -145004,7 +145004,7 @@
     "value": 3.72,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:30.662Z",
+   "observedAt": "2026-11-30T22:01:10.756Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Plats-surgeles/Nasi-Goreng/p/S2024051500768540000",
    "category": "Plats surgelés"
   },
@@ -145382,7 +145382,7 @@
     "value": 7.78,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:05.037Z",
+   "observedAt": "2026-11-30T21:45:35.912Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Sauces-pour-pates/Sauce-Basilico/p/S2024052300770150000",
    "category": "Sauces pour pâtes"
   },
@@ -145533,7 +145533,7 @@
     "value": 3.24,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:48.692Z",
+   "observedAt": "2026-11-30T21:45:08.910Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Chair-et-cubes-de-tomates-en-conserve/Tomates-Pelees-Cubes/p/S2024052700755840096",
    "category": "Chair et cubes de tomates en conserve"
   },
@@ -146403,7 +146403,7 @@
     "value": 27.06,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:37.344Z",
+   "observedAt": "2026-11-30T21:54:55.224Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Entier/Epices-Poivre-blanc-Grains/p/S2024061400774180000",
    "category": "Entier"
   },
@@ -146440,7 +146440,7 @@
     "value": 14.43,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:09:19.489Z",
+   "observedAt": "2026-11-30T21:40:57.880Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Viandes-et-poissons/Poissons/Nature/Filets-Cabillaud/p/S2024061400774260000",
    "category": "Nature"
   },
@@ -147281,7 +147281,7 @@
     "value": 124.64,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:37.203Z",
+   "observedAt": "2026-11-30T21:39:35.200Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Epices-Red-hot-chili/p/S2024070400777760000",
    "category": "Moulues"
   },
@@ -147429,7 +147429,7 @@
     "value": 12.37,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:37.342Z",
+   "observedAt": "2026-11-30T22:01:55.995Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Sauces-pour-pates/Pesto-Genovese-Vegan/p/S2024070800778160000",
    "category": "Sauces pour pâtes"
   },
@@ -147524,7 +147524,7 @@
     "value": 4.76,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:18.164Z",
+   "observedAt": "2026-11-30T22:00:54.865Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Chips-et-popcorn/Chips-paprika/Chips-Paprika-Ribbled/p/S2024071000778470000",
    "category": "Chips paprika"
   },
@@ -147581,7 +147581,7 @@
     "value": 13.06,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:21.755Z",
+   "observedAt": "2026-11-30T21:59:46.830Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Patisseries-et-desserts-surgeles/Moelleux-Au-Chocolat/p/S2024071100778950000",
    "category": "Pâtisseries et desserts surgelés"
   },
@@ -147705,7 +147705,7 @@
     "value": 7.75,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:20:23.691Z",
+   "observedAt": "2026-11-30T21:54:37.583Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Soupes-en-conserve/Soupes-en-conserve-grand-format/Knorr/Soupe-en-boite-Tomates-et-Creme/p/S2024071200779240000",
    "category": "Knorr"
   },
@@ -148009,7 +148009,7 @@
     "value": 20.57,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:20.318Z",
+   "observedAt": "2026-11-30T21:39:08.507Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Snacks-chocolates/Chocolat-Gaufrettes-Crispy-Noisette/p/S2024072500781920000",
    "category": "Snacks chocolatés"
   },
@@ -149406,7 +149406,7 @@
     "value": 16.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:38.093Z",
+   "observedAt": "2026-11-30T21:58:01.299Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Galettes-de-riz-biscottes-et-pains-grilles/Galettes-soufflees/Galettes-de-mais-Mediterrane-Mini/p/S2024092400791120000",
    "category": "Galettes soufflées"
   },
@@ -150156,7 +150156,7 @@
     "value": 0.72,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:08:29.471Z",
+   "observedAt": "2026-11-30T21:39:17.783Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Autres-sodas-petillants/Gout-citron/Limonade-Citron/p/S2024110700722990096",
    "category": "Goût citron"
   },
@@ -150232,7 +150232,7 @@
     "value": 69.9,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:17.153Z",
+   "observedAt": "2026-11-30T22:01:41.179Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Caps-compatible-Nespresso/Cafe-Ethiopia-Capsules/p/S2024110800798580000",
    "category": "Caps compatible Nespresso"
   },
@@ -151078,7 +151078,7 @@
     "value": 10.76,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:59.480Z",
+   "observedAt": "2026-11-30T21:40:35.614Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/A-rechauffer/Sauce-Tomate-Pizza/p/S2024120400808810000",
    "category": "A réchauffer"
   },
@@ -151484,7 +151484,7 @@
     "value": 3.76,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:46.142Z",
+   "observedAt": "2026-11-30T21:48:40.052Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/A-rechauffer/Sauce-Aigre-douce/p/S2024121300812780000",
    "category": "A réchauffer"
   },
@@ -152920,11 +152920,7 @@
    },
    "sizeText": "100 g",
    "price": 4.56,
-   "shownUnitPrice": {
-    "value": 45.6,
-    "unit": "kg"
-   },
-   "observedAt": "2026-11-29T17:14:50.801Z",
+   "observedAt": "2026-11-30T21:47:44.421Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Decoration-Pepites-chocolat-Intens-70-/p/S2025012000819700000",
    "category": "Ingrédients desserts"
   },
@@ -153102,7 +153098,7 @@
     "value": 4.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:43.870Z",
+   "observedAt": "2026-11-30T21:55:19.406Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Tomate-Pulpe-Fine/p/S2025012700821460000",
    "category": "Pulpe et passata de tomates en conserve"
   },
@@ -153801,7 +153797,7 @@
     "value": 34.83,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:08.496Z",
+   "observedAt": "2026-11-30T21:55:59.837Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Solution-repas/Prets-a-manger/Pasta-Snack-Pot-Bolognaise/p/S2025021000822850000",
    "category": "Prêts à manger"
   },
@@ -153820,7 +153816,7 @@
     "value": 16.86,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:09.967Z",
+   "observedAt": "2026-11-30T22:00:50.862Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Solution-repas/Pret-a-rechauffer/Risotto-Champignons/p/S2025021000822970000",
    "category": "Prêt à réchauffer"
   },
@@ -156809,7 +156805,7 @@
     "value": 24.67,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:19.763Z",
+   "observedAt": "2026-11-30T21:59:46.653Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Pralines-et-chocolats-a-offrir/Pralines-Chocolat-Noisette/p/S2025041800851530000",
    "category": "Pralines et chocolats à offrir"
   },
@@ -157386,11 +157382,7 @@
     "unit": "l"
    },
    "price": 1.19,
-   "shownUnitPrice": {
-    "value": 4.76,
-    "unit": "l"
-   },
-   "observedAt": "2026-11-29T17:11:41.803Z",
+   "observedAt": "2026-11-30T21:43:56.536Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Lait/Aromatise/Choco-25Cl/p/S2025050500607300098",
    "category": "Aromatisé"
   },
@@ -157817,7 +157809,7 @@
     "value": 12.83,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:39.917Z",
+   "observedAt": "2026-11-30T21:48:32.600Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Plats-surgeles/Poulet-Sauce-aigre-douce-Riz-jasmin/p/S2025051200862520000",
    "category": "Plats surgelés"
   },
@@ -157922,7 +157914,7 @@
     "value": 5.78,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:57.996Z",
+   "observedAt": "2026-11-30T21:57:04.817Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Autres-snacks/Poulet-Nuggets/p/S2025051400863020000",
    "category": "Autres snacks"
   },
@@ -157941,7 +157933,7 @@
     "value": 19.83,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:22.743Z",
+   "observedAt": "2026-11-30T21:58:36.515Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Granola-et-Muesli/Granola-Cacahuete/p/S2025051400863130000",
    "category": "Granola et Muesli"
   },
@@ -158365,7 +158357,7 @@
     "value": 3.79,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:24:52.044Z",
+   "observedAt": "2026-11-30T22:00:25.624Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Sirop-Menthe/p/S2025052100132240000",
    "category": "Sirops"
   },
@@ -158403,7 +158395,7 @@
     "value": 31.87,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:27:00.382Z",
+   "observedAt": "2026-11-30T22:02:20.178Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Noodles-Peanut-Sate/p/S2025052100863870000",
    "category": "Nouilles, pƒtes et riz instantan‚s"
   },
@@ -158535,7 +158527,7 @@
     "value": 18.71,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:21:17.441Z",
+   "observedAt": "2026-11-30T21:56:08.860Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Nouilles-p%C6%92tes-et-riz-instantan-s/Noodles-Carbonara-Instant-Cup/p/S2025052600865640000",
    "category": "Nouilles, pƒtes et riz instantan‚s"
   },
@@ -158854,7 +158846,7 @@
     "value": 35.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:16.754Z",
+   "observedAt": "2026-11-30T21:54:35.401Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Noix-et-fruits-secs/Noix/Noix/Noix-de-macadamia/p/S2025052800866740000",
    "category": "Noix"
   },
@@ -158873,7 +158865,7 @@
     "value": 18.38,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:11.992Z",
+   "observedAt": "2026-11-30T22:00:52.928Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Pate-a-tartiner-Crunchy-Bio/p/S2025052800867310000",
    "category": "Pâtes à tartiner"
   },
@@ -159550,7 +159542,7 @@
     "value": 2.59,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:45.456Z",
+   "observedAt": "2026-11-30T21:40:08.680Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/M-dit-rann-en/Italie/Farine-Pizza/p/S2025061100869900000",
    "category": "Italie"
   },
@@ -159778,7 +159770,7 @@
     "value": 5.96,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:07.814Z",
+   "observedAt": "2026-11-30T22:00:48.685Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-Sucres/Bonbons-Doux-et-sucre/p/S2025062300874220000",
    "category": "Bonbons Sucrés"
   },
@@ -160701,7 +160693,7 @@
     "value": 19.58,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:14.089Z",
+   "observedAt": "2026-11-30T21:47:10.103Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Aides-culinaires/Bouillons/Bouillon-Boeuf-Degraisse/p/S2025070300877060000",
    "category": "Bouillons"
   },
@@ -161487,7 +161479,7 @@
     "value": 25.27,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:13:13.070Z",
+   "observedAt": "2026-11-30T21:45:42.674Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Decoration-Gouttes-Chocolat-Lait/p/S2025071800880990000",
    "category": "Ingrédients desserts"
   },
@@ -161859,7 +161851,7 @@
     "value": 11.19,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:55.841Z",
+   "observedAt": "2026-11-30T21:51:27.839Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Granola-et-Muesli/Granola-Chocolat-Bio/p/S2025072800881850000",
    "category": "Granola et Muesli"
   },
@@ -161896,14 +161888,14 @@
    "promo": {
     "price": 2.69,
     "label": "Promo",
-    "validFrom": "2026-11-29",
-    "validTo": "2026-11-29"
+    "validFrom": "2026-11-30",
+    "validTo": "2026-11-30"
    },
    "shownUnitPrice": {
     "value": 10.77,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:16:10.340Z",
+   "observedAt": "2026-11-30T21:49:12.290Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-riche-en-fibre/Tagliatelle-de-riz-Curcuma-Bio/p/S2025072800881900000",
    "category": "Pâtes riche en fibre"
   },
@@ -162359,7 +162351,7 @@
     "value": 11,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:43.542Z",
+   "observedAt": "2026-11-30T21:55:07.238Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Autres-snacks/Boulette-au-fromage/p/S2025080600886130000",
    "category": "Autres snacks"
   },
@@ -162892,7 +162884,7 @@
     "value": 25.9,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:22:14.812Z",
+   "observedAt": "2026-11-30T21:57:24.802Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/A-partager/Biscuits-Amandes/p/S2025082100889190000",
    "category": "A partager"
   },
@@ -162968,7 +162960,7 @@
     "value": 11.12,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:20.998Z",
+   "observedAt": "2026-11-30T21:43:38.778Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Biscuits-aperitif-et-toasts/Autres-biscuits-aperitifs-et-toasts/Grissini-Complet/p/S2025082200889360000",
    "category": "Autres biscuits apéritifs et toasts"
   },
@@ -163040,7 +163032,7 @@
    },
    "sizeText": "242g",
    "price": 5.99,
-   "observedAt": "2026-11-29T17:19:02.122Z",
+   "observedAt": "2026-11-30T21:52:40.415Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Patisserie/Tartelettes-et-petits-gateaux/Tartelette-Noix/p/S2025082500889570000",
    "category": "Tartelettes et petits gâteaux"
   },
@@ -163303,7 +163295,7 @@
     "value": 3.35,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:19:23.141Z",
+   "observedAt": "2026-11-30T21:53:19.380Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Boissons-vegetales/Cereales/Boisson-D-Avoine-Barista/p/S2025090900894940000",
    "category": "Céréales"
   },
@@ -163941,7 +163933,7 @@
     "value": 2.75,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:18:50.049Z",
+   "observedAt": "2026-11-30T21:52:30.796Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Boissons-vegetales/Aromatise/Soyadrink-Van-3X20CL/p/S2025101300900860000",
    "category": "Aromatisé"
   },
@@ -164106,7 +164098,7 @@
     "value": 17.93,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:14:25.384Z",
+   "observedAt": "2026-11-30T21:47:15.976Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Poudre-de-noix-de-coco/p/S2025101400901150000",
    "category": "Ingrédients desserts"
   },
@@ -166441,7 +166433,7 @@
     "value": 37.9,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:13.140Z",
+   "observedAt": "2026-11-30T22:01:39.092Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Decoration-Pepites-de-chocolat-Blanc/p/S2025121000912130000",
    "category": "Ingrédients desserts"
   },
@@ -166695,7 +166687,7 @@
     "value": 7.4,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:12.606Z",
+   "observedAt": "2026-11-30T21:47:59.896Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-riche-en-proteines/Spaghetti-Proteine/p/S2025121600913750000",
    "category": "Pâtes riche en protéines"
   },
@@ -167076,11 +167068,7 @@
    },
    "sizeText": "400g",
    "price": 2.79,
-   "shownUnitPrice": {
-    "value": 6.98,
-    "unit": "kg"
-   },
-   "observedAt": "2026-11-29T17:14:48.533Z",
+   "observedAt": "2026-11-30T21:47:35.281Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Solution-repas/Prets-a-manger/Tomate-Orzo-Comfort-Bowl/p/S2025122300914870000",
    "category": "Prêts à manger"
   },
@@ -167250,7 +167238,7 @@
     "value": 320.42,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:26:37.497Z",
+   "observedAt": "2026-11-30T22:01:56.181Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Waterdrop-Lemon-Lime/p/S2025123100918460000",
    "category": "Autres"
   },
@@ -169544,7 +169532,7 @@
     "value": 7.96,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:14:04.275Z",
+   "observedAt": "2026-11-30T21:46:41.878Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Boissons-energisantes/Menthe-Fleur-sureau-Bio/p/S2026020900933230000",
    "category": "Boissons énergisantes"
   },
@@ -169915,7 +169903,7 @@
     "value": 8.73,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:32.271Z",
+   "observedAt": "2026-11-30T21:43:49.992Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pain-frais-baguettes-et-petits-pains/Pain-frais/Pain-gris/Carro-Proteine-Pre-emballe/p/S2026021000934110000",
    "category": "Pain gris"
   },
@@ -170468,7 +170456,7 @@
     "value": 132.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:01.379Z",
+   "observedAt": "2026-11-30T21:49:45.237Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/The-Hojicha-Latte-Sticks-Bio/p/S2026021800937220000",
    "category": "Thés"
   },
@@ -172165,7 +172153,7 @@
     "value": 9.96,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:25:37.281Z",
+   "observedAt": "2026-11-30T22:01:12.742Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Boissons-sportives/Collagene-Yuzu-gingembre/p/S2026030600942720000",
    "category": "Boissons sportives"
   },
@@ -172354,7 +172342,7 @@
     "value": 3.56,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:25:57.504Z",
+   "observedAt": "2026-11-30T22:01:31.279Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Boissons-sportives/Extra-Appel-kiwi/p/S2026031100944380099",
    "category": "Boissons sportives"
   },
@@ -172428,7 +172416,7 @@
     "value": 15.77,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:14.122Z",
+   "observedAt": "2026-11-30T21:44:36.215Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Concentre-de-tomates-en-conserve/Concentre-Tomates-Ail/p/S2026031600945550000",
    "category": "Concentré de tomates en conserve"
   },
@@ -172751,7 +172739,7 @@
     "value": 8.2,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:18.758Z",
+   "observedAt": "2026-11-30T21:48:11.719Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Noix-et-fruits-secs/Fruits-secs/Abricots-raisins-et-pruneaux/Raisins-secs-Sultanine/p/S2026031800947050000",
    "category": "Abricots, raisins et pruneaux"
   },
@@ -173194,7 +173182,7 @@
     "value": 29.16,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:17:58.008Z",
+   "observedAt": "2026-11-30T21:51:35.960Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Moulus/Cafe-Excellent-black-Moulu/p/S2026032300948590000",
    "category": "Moulus"
   },
@@ -173251,7 +173239,7 @@
     "value": 10.91,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:07.428Z",
+   "observedAt": "2026-11-30T21:51:47.474Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Beurre-de-cacahuetes-100-/p/S2026032300948740000",
    "category": "Pâtes à tartiner"
   },
@@ -173359,7 +173347,7 @@
     "value": 23.96,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:14.389Z",
+   "observedAt": "2026-11-30T21:44:36.580Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Nourriture-du-monde/Korean-Frit-Poulet/p/S2026032400948950000",
    "category": "Nourriture du monde"
   },
@@ -174404,7 +174392,7 @@
     "value": 26.6,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:12.477Z",
+   "observedAt": "2026-11-30T21:42:12.987Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Chocolats-saisonniers/Chocolats-de-Noel-and-Nouvel-An/Chocolat-Boule-Noir-Noisette/p/S2026040800954680000",
    "category": "Chocolats de Noël & Nouvel An"
   },
@@ -175030,7 +175018,7 @@
     "value": 5.06,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:22:51.642Z",
+   "observedAt": "2026-11-30T21:58:14.653Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Jus-de-fruits/Oranges/Jus-d-orange/p/S2026041700957770000",
    "category": "Oranges"
   },
@@ -175159,7 +175147,7 @@
     "value": 10.19,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:22:03.707Z",
+   "observedAt": "2026-11-30T21:57:06.971Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Instant/Cafe-Caramel-Instant-Liquide/p/S2026042000958080000",
    "category": "Instant"
   },
@@ -175754,7 +175742,7 @@
     "value": 15.45,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:28.087Z",
+   "observedAt": "2026-11-30T21:43:40.965Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Noix-et-fruits-secs/Noix/Mix/Melange-de-noix-Non-sale/p/S2026042800959760000",
    "category": "Mix"
   },
@@ -176017,7 +176005,7 @@
     "value": 10.73,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:45.808Z",
+   "observedAt": "2026-11-30T21:48:38.093Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Crunchy-Muesli/Granola-Proteines-Chocolat-noir/p/S2026050500961910000",
    "category": "Crunchy Muesli"
   },
@@ -176563,7 +176551,7 @@
     "value": 37.95,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:24:03.794Z",
+   "observedAt": "2026-11-30T21:59:27.706Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Noix-et-fruits-secs/Noix/Noix/Noix-Pecan-Bio/p/S2026052600967170000",
    "category": "Noix"
   },
@@ -176768,7 +176756,7 @@
     "value": 7.93,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:25:39.455Z",
+   "observedAt": "2026-11-30T22:01:16.748Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Noix-et-fruits-secs/Fruits-secs-en-ingredients/Ingredients-pour-patiserie/Coco-Rape/p/S2026052800968100000",
    "category": "Ingrédients pour pâtiserie"
   },
@@ -177147,7 +177135,7 @@
     "value": 16.9,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:11:00.557Z",
+   "observedAt": "2026-11-30T21:43:15.735Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Popcorn-et-mais-en-grains/Popcorn/Popcorn-Classic-Sweet/p/S2026052900968770000",
    "category": "Popcorn"
   },
@@ -178745,7 +178733,7 @@
     "value": 9.97,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:23:46.065Z",
+   "observedAt": "2026-11-30T21:59:09.288Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Beurre-de-cacahuetes-100-Squeeze/p/S2026060500971680000",
    "category": "Pâtes à tartiner"
   },
@@ -178821,7 +178809,7 @@
     "value": 23.99,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:27:05.764Z",
+   "observedAt": "2026-11-30T22:02:24.411Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Patisseries-et-desserts-surgeles/Glace-Tartufi-Chocolat/p/S2026060900972110000",
    "category": "Pâtisseries et desserts surgelés"
   },
@@ -179563,7 +179551,7 @@
     "value": 4.74,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:11:46.730Z",
+   "observedAt": "2026-11-30T21:43:58.460Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Jus-de-fruits/Pommes/Pommes-Nectar/p/S2026061700974180099",
    "category": "Pommes"
   },
@@ -179923,7 +179911,7 @@
     "value": 6.73,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:08:29.671Z",
+   "observedAt": "2026-11-30T21:39:22.909Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Pate-a-tartiner-Speculoos-Duo-Lait/p/S2026062200974970000",
    "category": "Pâtes à tartiner"
   },
@@ -179942,7 +179930,7 @@
     "value": 6.23,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:02.820Z",
+   "observedAt": "2026-11-30T21:47:50.895Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Galettes-de-riz-biscottes-et-pains-grilles/Galettes-soufflees/Galette-de-Mais-avec-sel-marin-Bio/p/S2026062200974980000",
    "category": "Galettes soufflées"
   },
@@ -180944,7 +180932,7 @@
     "value": 9.24,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:22:49.312Z",
+   "observedAt": "2026-11-30T21:58:05.498Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Iced-tea/Iced-tea-petillants/Kombucha-Citron-Vert-and-Gimgembre-Bio/p/S2026071300978800000",
    "category": "Iced tea pétillants"
   },
@@ -181578,7 +181566,7 @@
     "value": 3.15,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:20:05.738Z",
+   "observedAt": "2026-11-30T21:54:06.385Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Autres-sodas-non-petillants/FSP-Pomme-Cerise/p/S2026072900981770099",
    "category": "Autres sodas non-pétillants"
   },
@@ -181615,7 +181603,7 @@
     "value": 39.5,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:12:58.763Z",
+   "observedAt": "2026-11-30T21:45:18.056Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Patisseries-et-desserts-surgeles/Gateau-glacee-Vanille-Amandes/p/S2026073000982200000",
    "category": "Pâtisseries et desserts surgelés"
   },
@@ -181747,7 +181735,7 @@
     "value": 15.93,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:19:33.055Z",
+   "observedAt": "2026-11-30T21:53:31.373Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Chips/Chips-classiques/Chips-Ail/p/S2026080400982670000",
    "category": "Chips cuites au four"
   },
@@ -182658,7 +182646,7 @@
     "value": 15.89,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:24:17.799Z",
+   "observedAt": "2026-11-30T21:59:39.675Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "category": "Autres"
   },
@@ -183060,7 +183048,7 @@
     "value": 16.45,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:18:07.258Z",
+   "observedAt": "2026-11-30T21:51:47.217Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Plats-prepares/Traditionnel/Poulet-Teriyaki-Riz/p/S2026082500988740000",
    "category": "Traditionnel"
   },
@@ -183174,7 +183162,7 @@
     "value": 2.79,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:27:14.613Z",
+   "observedAt": "2026-11-30T22:02:29.941Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Frites-et-produits-a-base-de-pomme-de-terre/Purees-surgelees/Puree-Carottes/p/S2026083100989630000",
    "category": "Purées surgelées"
   },
@@ -183324,7 +183312,7 @@
     "value": 22.27,
     "unit": "l"
    },
-   "observedAt": "2026-11-29T17:16:03.993Z",
+   "observedAt": "2026-11-30T21:49:08.306Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Sticks/Glace-Stick-Chocolate-Brown/p/S2026090300990530000",
    "category": "Sticks"
   },
@@ -183418,7 +183406,7 @@
     "value": 31.47,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:20:16.483Z",
+   "observedAt": "2026-11-30T21:54:26.678Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Tablettes-de-chocolat/Chocolat-au-lait/Chocolat-Lait-Pistache-Tablette/p/S2026090400990740000",
    "category": "Chocolat au lait"
   },
@@ -183532,7 +183520,7 @@
     "value": 10.82,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:10:39.577Z",
+   "observedAt": "2026-11-30T21:42:56.107Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-secs/Chocolat/Biscuits-Fourrage-aux-noisettes/p/S2026090800991290000",
    "category": "Chocolat"
   },
@@ -183934,7 +183922,7 @@
     "value": 20.32,
     "unit": "kg"
    },
-   "observedAt": "2026-11-29T17:15:30.114Z",
+   "observedAt": "2026-11-30T21:48:16.036Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Snacks-chocolates/Biscuits-Cha-Cha-Chocolat-Caramel/p/S2026092400994290000",
    "category": "Snacks chocolatés"
   },
