@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-30T01:52:09.990Z",
- "checked": 12255,
- "rejectedCount": 592,
+ "generatedAt": "2026-11-30T10:43:49.763Z",
+ "checked": 12251,
+ "rejectedCount": 591,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -3069,14 +3069,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2010100400116760000",
-   "name": "Haricots cannellini",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-cannellini/p/S2010100400116760000",
-   "reason": "format-incoherent",
-   "detail": "1,39 € pour 0.4 kg = 3,47 €/kg, mais l'enseigne affiche 5,79 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2010100400116770000",
    "name": "Pois chiches",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Pois-chiches-en-conserve/Pois-chiches/p/S2010100400116770000",
@@ -4305,7 +4297,7 @@
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
    "reason": "prix-aberrant",
-   "detail": "11,08 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "11,08 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4313,7 +4305,7 @@
    "name": "Sirop Pepsi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi/p/S2026081800986780000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4321,7 +4313,7 @@
    "name": "Sirop Pepsi Lime Zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4329,7 +4321,7 @@
    "name": "Sirop Pepsi zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-zero/p/S2026081900987320000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
