@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T10:04:17.694Z",
- "checked": 12193,
+ "generatedAt": "2026-12-01T18:44:42.316Z",
+ "checked": 12210,
  "rejectedCount": 588,
  "rejected": [
   {
@@ -386,14 +386,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Oignons/p/F2009102800207710000",
    "reason": "format-incoherent",
    "detail": "5,79 € pour 0.4 kg = 14,47 €/kg, mais l'enseigne affiche 11,58 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2009102800215810000",
-   "name": "Filet de hareng Sauce tartare",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filet-de-hareng-Sauce-tartare/p/F2009102800215810000",
-   "reason": "format-incoherent",
-   "detail": "6,59 € pour 0.4 kg = 16,47 €/kg, mais l'enseigne affiche 14,64 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1177,7 +1169,7 @@
    "name": "Filet de saumon Peau Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Saumon/Filet-de-saumon-Peau-Bio/p/F2022012700094430000",
    "reason": "format-incoherent",
-   "detail": "9,99 € pour 0.16 kg = 62,44 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+   "detail": "9,99 € pour 0.2 kg = 49,95 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1858,6 +1850,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
    "reason": "format-incoherent",
    "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024082200145820000",
+   "name": "Fromage Corsendonk Belge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3173,6 +3173,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2013051400111680000",
+   "name": "Petits pois Extra fins",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Pois-en-conserve/Petits-pois-Extra-fins/p/S2013051400111680000",
+   "reason": "format-incoherent",
+   "detail": "2,19 € pour 0.32 kg = 6,84 €/kg, mais l'enseigne affiche 7,82 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2013051400111690000",
    "name": "Petits pois-Carottes Très fins",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Melange-de-pois-et-carottes-en-conserve/Petits-pois-Carottes-Tres-fins/p/S2013051400111690000",
@@ -3997,14 +4005,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2024010300740590000",
-   "name": "Penne Riz Brun Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-riche-en-fibre/Penne-Riz-Brun-Bio/p/S2024010300740590000",
-   "reason": "format-incoherent",
-   "detail": "1,99 € pour 0.25 kg = 7,96 €/kg, mais l'enseigne affiche 6,65 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2024020200750420000",
    "name": "Lentilles",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Lentilles-en-conserve/Lentilles/p/S2024020200750420000",
@@ -4633,7 +4633,7 @@
    "name": "Risotto Truffe",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Truffe/p/S2026022300938670000",
    "reason": "prix-aberrant",
-   "detail": "36,95 €/kg contre une médiane de 6,79 €/kg (pates-riz/riz/kg)"
+   "detail": "36,95 €/kg contre une médiane de 6,98 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4641,7 +4641,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,79 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,98 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
