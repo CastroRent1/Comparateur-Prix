@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-02T08:48:58.829Z",
- "checked": 12211,
- "rejectedCount": 587,
+ "generatedAt": "2026-12-02T16:02:25.454Z",
+ "checked": 12210,
+ "rejectedCount": 582,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -329,7 +329,7 @@
    "name": "Jambonneau cuit",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambonneau-cuit/p/F2009071000572610000",
    "reason": "format-incoherent",
-   "detail": "5,49 € pour 0.35 kg = 15,69 €/kg, mais l'enseigne affiche 9,99 €/kg → publié sans format"
+   "detail": "5,49 € pour 0.6 kg = 9,15 €/kg, mais l'enseigne affiche 9,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -338,14 +338,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Poulet-entier/Poulet-Bio/p/F2009081000270010000",
    "reason": "format-incoherent",
    "detail": "18,84 € pour 1.15 kg = 16,38 €/kg, mais l'enseigne affiche 12,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2009081200271710000",
-   "name": "Filet Poulet Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-Poulet-Bio/p/F2009081200271710000",
-   "reason": "format-incoherent",
-   "detail": "10,32 € pour 0.2 kg = 51,60 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1453,14 +1445,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024021600131520000",
-   "name": "OUDEND CASSANT BL 250G",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/OUDEND-CASSANT-BL-250G/p/F2024021600131520000",
-   "reason": "format-incoherent",
-   "detail": "7,37 € pour 0.187 kg = 39,41 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024021900131570000",
    "name": "Steak Irlandais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Irlandais/p/F2024021900131570000",
@@ -1773,14 +1757,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024080100143950000",
-   "name": "Steak Maître d'hotel Boeuf",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Maitre-d-hotel-Boeuf/p/F2024080100143950000",
-   "reason": "format-incoherent",
-   "detail": "5,35 € pour 0.18 kg = 29,72 €/kg, mais l'enseigne affiche 25,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024080100144070000",
    "name": "Burger Boeuf Epicé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Burger-Boeuf-Epice/p/F2024080100144070000",
@@ -1826,14 +1802,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Prepare-Nature-Boeuf-Belge/p/F2024080500144460000",
    "reason": "format-incoherent",
    "detail": "6,40 € pour 0.36 kg = 17,78 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024081400145360000",
-   "name": "Cambozola",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-bleus-persilles/Cambozola/p/F2024081400145360000",
-   "reason": "format-incoherent",
-   "detail": "4,05 € pour 0.122 kg = 33,20 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1906,14 +1874,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
    "reason": "format-incoherent",
    "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024091600147290000",
-   "name": "Rôti Veau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
-   "reason": "format-incoherent",
-   "detail": "11,61 € pour 0.387 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4265,7 +4225,7 @@
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
    "reason": "prix-aberrant",
-   "detail": "11,08 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "11,08 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4273,7 +4233,7 @@
    "name": "Sirop Pepsi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi/p/S2026081800986780000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4281,7 +4241,7 @@
    "name": "Sirop Pepsi Lime Zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4289,7 +4249,7 @@
    "name": "Sirop Pepsi zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-zero/p/S2026081900987320000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
