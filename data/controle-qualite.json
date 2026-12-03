@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-02T16:02:25.454Z",
- "checked": 12210,
- "rejectedCount": 582,
+ "generatedAt": "2026-12-03T00:46:08.024Z",
+ "checked": 12189,
+ "rejectedCount": 580,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -170,14 +170,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Ricotta-mascarpone-feta-et-mozzarella/Feta-et-mozzarella/Mozzarella-Rouleau-Maxi/p/F1997043000114400000",
    "reason": "format-incoherent",
    "detail": "2,85 € pour 0.385 kg = 7,40 €/kg, mais l'enseigne affiche 11,40 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F1998060400221700000",
-   "name": "Filets de hareng Vinaigre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Vinaigre/p/F1998060400221700000",
-   "reason": "format-incoherent",
-   "detail": "3,69 € pour 0.35 kg = 10,54 €/kg, mais l'enseigne affiche 20,50 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1133,6 +1125,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2021080900085310000",
+   "name": "Fuet de Vic",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Saucissons-secs/Saucissons-espagnols/Fuet-de-Vic/p/F2021080900085310000",
+   "reason": "format-incoherent",
+   "detail": "2,49 € pour 0.2 kg = 12,45 €/kg, mais l'enseigne affiche 15,56 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2021102100089360000",
    "name": "Poires Conference Emballé 4PC",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Pommes-et-poires/Poires/Poires-Conference-Emballe-4PC/p/F2021102100089360000",
@@ -1821,22 +1821,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024081900145530000",
-   "name": "Manchego",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
-   "reason": "format-incoherent",
-   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024082200145820000",
-   "name": "Fromage Corsendonk Belge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
-   "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024082200145880000",
    "name": "Reblochon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Reblochon/p/F2024082200145880000",
@@ -2101,6 +2085,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2025071600160270000",
+   "name": "Olives vertes",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-vertes/p/F2025071600160270000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2025072200160660000",
    "name": "Pita Porc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Wok-pita-et-gyros/Pita-Porc/p/F2025072200160660000",
@@ -2202,6 +2194,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Joues/p/F2026052200335980000",
    "reason": "format-incoherent",
    "detail": "5,67 € pour 0.35 kg = 16,20 €/kg, mais l'enseigne affiche 18,89 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026052700336070000",
+   "name": "Boîte de repas Carbonara aux champignons",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Boites-repas/Boites-repas-pour-plats/Avec-legumes-pre-coupes/Boite-de-repas-Carbonara-aux-champignons/p/F2026052700336070000",
+   "reason": "format-incoherent",
+   "detail": "6,89 € pour 0.565 kg = 12,19 €/kg, mais l'enseigne affiche 6,09 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4069,14 +4069,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025062500874890000",
-   "name": "Café Café au lait Neo DG Caps",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Caps-Nescafe-Dolce-Gusto-et-compatibles-/Cafe-Cafe-au-lait-Neo-DG-Caps/p/S2025062500874890000",
-   "reason": "format-incoherent",
-   "detail": "4,89 € pour 0.108 kg = 45,28 €/kg, mais l'enseigne affiche 74,09 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025062700875590000",
    "name": "Moambe Praise Palm Cream",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Africain/Moambe-Praise-Palm-Cream/p/S2025062700875590000",
@@ -4265,15 +4257,7 @@
    "name": "Sucre Vanillé Bourbon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Sucre-Vanille-Bourbon/p/S2006110900099900000",
    "reason": "prix-aberrant",
-   "detail": "84,75 €/kg contre une médiane de 4,92 €/kg (farine-sucre/sucre/kg)"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2015120803616390000",
-   "name": "Sucre Vanilliné",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Sucre-Vanilline/p/S2015120803616390000",
-   "reason": "prix-aberrant",
-   "detail": "50,00 €/kg contre une médiane de 4,92 €/kg (farine-sucre/sucre/kg)"
+   "detail": "84,75 €/kg contre une médiane de 4,85 €/kg (farine-sucre/sucre/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4337,7 +4321,7 @@
    "name": "Bombe dessert, 2 pcs",
    "sourceUrl": "https://www.aldi.be/fr/product/bombe-dessert-2-pcs-3015210.html",
    "reason": "prix-aberrant",
-   "detail": "37,42 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "37,42 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4345,7 +4329,7 @@
    "name": "Mousse Chocolat ancien",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Mousse-Chocolat-ancien/p/F2013051600146400000",
    "reason": "prix-aberrant",
-   "detail": "31,90 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "31,90 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4353,7 +4337,7 @@
    "name": "Dessert Mousse Chocolat noir",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Dessert-Mousse-Chocolat-noir/p/F2025061800158810000",
    "reason": "prix-aberrant",
-   "detail": "36,27 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "36,27 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "aldi",
@@ -4361,7 +4345,7 @@
    "name": "Minipâtisseries, 6 pcs",
    "sourceUrl": "https://www.aldi.be/fr/product/minipatisseries-6-pcs-1062.html",
    "reason": "prix-aberrant",
-   "detail": "24,95 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "24,95 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "aldi",
@@ -4369,7 +4353,7 @@
    "name": "Macarons, 12 pcs",
    "sourceUrl": "https://www.aldi.be/fr/product/macarons-12-pcs-3008425.html",
    "reason": "prix-aberrant",
-   "detail": "27,71 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "27,71 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4377,7 +4361,7 @@
    "name": "Bouchée Chocolat Lait Noisette",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Bouchee-Chocolat-Lait-Noisette/p/F2004090600132600000",
    "reason": "prix-aberrant",
-   "detail": "36,10 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "36,10 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4385,7 +4369,7 @@
    "name": "Gâteau au cacao crème de lait",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Gateau-au-cacao-creme-de-lait/p/F2022012700094420000",
    "reason": "prix-aberrant",
-   "detail": "32,21 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "32,21 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4393,7 +4377,7 @@
    "name": "Protein snack Chocolat",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Protein-snack-Chocolat/p/F2024022600132050000",
    "reason": "prix-aberrant",
-   "detail": "41,25 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "41,25 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4401,7 +4385,7 @@
    "name": "Protein snack Caramel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Protein-snack-Caramel/p/F2024122300151240000",
    "reason": "prix-aberrant",
-   "detail": "50,89 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "50,89 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4409,7 +4393,7 @@
    "name": "Protein snack Banana peanut",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Protein-snack-Banana-peanut/p/F2024122300151250000",
    "reason": "prix-aberrant",
-   "detail": "50,89 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "50,89 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4417,7 +4401,7 @@
    "name": "Cheesecake New York Style",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Cheesecake-New-York-Style/p/F2025022500154650000",
    "reason": "prix-aberrant",
-   "detail": "27,44 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "27,44 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4425,7 +4409,7 @@
    "name": "Cheesecake Chocolat Caramel salé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Cheesecake-Chocolat-Caramel-sale/p/F2025030300154840000",
    "reason": "prix-aberrant",
-   "detail": "25,98 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "25,98 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4433,7 +4417,7 @@
    "name": "Gateau Lait 4 pcs",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-pour-enfants/Gateau-Lait-4-pcs/p/F2025040300156180000",
    "reason": "prix-aberrant",
-   "detail": "26,64 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "26,64 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4441,7 +4425,7 @@
    "name": "Protéine snack Chocolat Brownie",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Proteine-snack-Chocolat-Brownie/p/F2025090900162720000",
    "reason": "prix-aberrant",
-   "detail": "42,92 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "42,92 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4449,7 +4433,7 @@
    "name": "Snack protéine Cacahuète Beurre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Snack-proteine-Cacahuete-Beurre/p/F2025091200163010000",
    "reason": "prix-aberrant",
-   "detail": "42,92 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "42,92 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4457,7 +4441,7 @@
    "name": "Snack protéiné Chocolat",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Snack-proteine-Chocolat/p/F2026071400339670000",
    "reason": "prix-aberrant",
-   "detail": "50,89 €/kg contre une médiane de 5,97 €/kg (yaourts/fruits/kg)"
+   "detail": "50,89 €/kg contre une médiane de 5,98 €/kg (yaourts/fruits/kg)"
   },
   {
    "chainId": "aldi",
