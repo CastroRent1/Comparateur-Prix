@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-04T05:23:28.858Z",
- "checked": 12211,
- "rejectedCount": 586,
+ "generatedAt": "2026-12-04T19:17:17.836Z",
+ "checked": 12185,
+ "rejectedCount": 589,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -386,14 +386,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Oignons/p/F2009102800207710000",
    "reason": "format-incoherent",
    "detail": "5,79 € pour 0.4 kg = 14,47 €/kg, mais l'enseigne affiche 11,58 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2009102800215810000",
-   "name": "Filet de hareng Sauce tartare",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filet-de-hareng-Sauce-tartare/p/F2009102800215810000",
-   "reason": "format-incoherent",
-   "detail": "6,99 € pour 0.4 kg = 17,47 €/kg, mais l'enseigne affiche 15,53 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1261,6 +1253,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2022072700104240000",
+   "name": "Olives à l'ail",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104240000",
+   "reason": "format-incoherent",
+   "detail": "3,99 € pour 0.26 kg = 15,35 €/kg, mais l'enseigne affiche 14,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2022072700104250000",
    "name": "Olives à l'ail",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104250000",
@@ -1669,14 +1669,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024070800140530000",
-   "name": "Pomme Cox",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Pommes-et-poires/Pommes/Pomme-Cox/p/F2024070800140530000",
-   "reason": "format-incoherent",
-   "detail": "2,09 € pour 1 kg = 2,09 €/kg, mais l'enseigne affiche 3,48 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024071900141830000",
    "name": "Gratin de poisson Beurre blanc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Preparations-de-poisson-frais/Gratin-de-poisson-Beurre-blanc/p/F2024071900141830000",
@@ -1698,6 +1690,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rosbif-Boeuf-Belge/p/F2024072500142140000",
    "reason": "format-incoherent",
    "detail": "19,49 € pour 0.675 kg = 28,87 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024072500142170000",
+   "name": "Steak Pelé Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Pele-Boeuf-Belge/p/F2024072500142170000",
+   "reason": "format-incoherent",
+   "detail": "6,05 € pour 0.2475 kg = 24,44 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1882,6 +1882,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Maredsous/p/F2024082200145920000",
    "reason": "format-incoherent",
    "detail": "7,20 € pour 0.18 kg = 40,00 €/kg, mais l'enseigne affiche 29,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024082300146080000",
+   "name": "Vieux Brugge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2553,7 +2561,7 @@
    "name": "Thon Naturel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Thon-en-conserve/Thon-Naturel/p/S1979020500126890000",
    "reason": "format-incoherent",
-   "detail": "2,45 € pour 0.1 kg = 24,50 €/kg, mais l'enseigne affiche 29,88 €/kg → publié sans format"
+   "detail": "2,39 € pour 0.1 kg = 23,90 €/kg, mais l'enseigne affiche 29,15 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2658,6 +2666,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Poires-Demi-Jus-Boite/p/S1993060700104080000",
    "reason": "format-incoherent",
    "detail": "1,88 € pour 0.412 kg = 4,56 €/kg, mais l'enseigne affiche 8,36 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S1994070500106220000",
+   "name": "Raisins Sans pépins Sirop léger Boîte",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Raisins-Sans-pepins-Sirop-leger-Boite/p/S1994070500106220000",
+   "reason": "format-incoherent",
+   "detail": "3,49 € pour 0.411 kg = 8,49 €/kg, mais l'enseigne affiche 15,86 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3789,6 +3805,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2020071000445970000",
+   "name": "Petits pois-Carottes",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Melange-de-pois-et-carottes-en-conserve/Petits-pois-Carottes/p/S2020071000445970000",
+   "reason": "format-incoherent",
+   "detail": "1,15 € pour 0.66 kg = 1,74 €/kg, mais l'enseigne affiche 2,74 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2020100500467220000",
    "name": "Naan Naturel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Asiatique/Inde/Naan-Naturel/p/S2020100500467220000",
@@ -4297,7 +4321,7 @@
    "name": "Eau minérale naturelle Pétillante",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-petillante/Eau-minerale-naturelle-Petillante/p/S2024030900757440099",
    "reason": "prix-aberrant",
-   "detail": "4,93 €/l contre une médiane de 0,98 €/l (eau/petillante/l)"
+   "detail": "4,93 €/l contre une médiane de 0,99 €/l (eau/petillante/l)"
   },
   {
    "chainId": "delhaize",
