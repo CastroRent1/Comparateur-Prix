@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-03T20:28:12.909Z",
- "checked": 12191,
- "rejectedCount": 584,
+ "generatedAt": "2026-12-04T05:17:02.102Z",
+ "checked": 12211,
+ "rejectedCount": 586,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1169,7 +1169,7 @@
    "name": "Fuet de Vic",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Saucissons-secs/Saucissons-espagnols/Fuet-de-Vic/p/F2021080900085310000",
    "reason": "format-incoherent",
-   "detail": "2,49 € pour 0.2 kg = 12,45 €/kg, mais l'enseigne affiche 15,56 €/kg → publié sans format"
+   "detail": "4,55 € pour 0.2 kg = 22,75 €/kg, mais l'enseigne affiche 25,28 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1845,6 +1845,22 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024081900145530000",
+   "name": "Manchego",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
+   "reason": "format-incoherent",
+   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024082200145820000",
+   "name": "Fromage Corsendonk Belge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024082200145880000",
    "name": "Reblochon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Reblochon/p/F2024082200145880000",
@@ -2061,6 +2077,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2025041000156510000",
+   "name": "Plateau Français",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Mix-de-charcuterie/Plateau-Francais/p/F2025041000156510000",
+   "reason": "format-incoherent",
+   "detail": "3,09 € pour 0.1 kg = 30,90 €/kg, mais l'enseigne affiche 15,45 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2025050800156970000",
    "name": "Salami au poivre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Salami-au-poivre/p/F2025050800156970000",
@@ -2114,14 +2138,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
    "reason": "format-incoherent",
    "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2025071600160270000",
-   "name": "Olives vertes",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-vertes/p/F2025071600160270000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2226,14 +2242,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Joues/p/F2026052200335980000",
    "reason": "format-incoherent",
    "detail": "5,67 € pour 0.35 kg = 16,20 €/kg, mais l'enseigne affiche 18,89 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026052700336070000",
-   "name": "Boîte de repas Carbonara aux champignons",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Boites-repas/Boites-repas-pour-plats/Avec-legumes-pre-coupes/Boite-de-repas-Carbonara-aux-champignons/p/F2026052700336070000",
-   "reason": "format-incoherent",
-   "detail": "6,89 € pour 0.565 kg = 12,19 €/kg, mais l'enseigne affiche 6,09 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2365,14 +2373,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2026071500339880000",
-   "name": "Plateau apero kefta",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-apero-kefta/p/F2026071500339880000",
-   "reason": "format-incoherent",
-   "detail": "8,55 € pour 0.5 kg = 17,10 €/kg, mais l'enseigne affiche 18,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2026071500340080000",
    "name": "Mini Médaillon de filet porc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Mini-Medaillon-de-filet-porc/p/F2026071500340080000",
@@ -2418,6 +2418,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Entrecote-Vache/p/F2026072400340720000",
    "reason": "format-incoherent",
    "detail": "14,40 € pour 0.42 kg = 34,29 €/kg, mais l'enseigne affiche 31,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026072700340750000",
+   "name": "Carbonade Extra Maigre Vache",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonade-Extra-Maigre-Vache/p/F2026072700340750000",
+   "reason": "format-incoherent",
+   "detail": "10,25 € pour 0.47 kg = 21,81 €/kg, mais l'enseigne affiche 20,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3170,6 +3178,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-coupes-en-conserve/Haricots-Coupes/p/S2013080900112040000",
    "reason": "format-incoherent",
    "detail": "1,39 € pour 0.34 kg = 4,09 €/kg, mais l'enseigne affiche 8,18 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2014042900127340000",
+   "name": "Maquereaux grillés Nature",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Maquereau-en-conserve/Maquereaux-grilles-Nature/p/S2014042900127340000",
+   "reason": "format-incoherent",
+   "detail": "4,75 € pour 0.12 kg = 39,58 €/kg, mais l'enseigne affiche 28,11 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4285,11 +4301,19 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S1995121200151500000",
+   "name": "Sucre de canne Morceaux Ti'Light",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Sucre-de-canne-Morceaux-Ti-Light/p/S1995121200151500000",
+   "reason": "prix-aberrant",
+   "detail": "19,14 €/kg contre une médiane de 4,78 €/kg (farine-sucre/sucre/kg)"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2006110900099900000",
    "name": "Sucre Vanillé Bourbon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Sucre-Vanille-Bourbon/p/S2006110900099900000",
    "reason": "prix-aberrant",
-   "detail": "84,75 €/kg contre une médiane de 4,85 €/kg (farine-sucre/sucre/kg)"
+   "detail": "84,75 €/kg contre une médiane de 4,78 €/kg (farine-sucre/sucre/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4626,14 +4650,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Protein-snack-Noix-de-coco/p/F2024022600131970000",
    "reason": "prix-aberrant",
    "detail": "41,25 €/kg contre une médiane de 6,30 €/kg (yaourts/vegetal/kg)"
-  },
-  {
-   "chainId": "aldi",
-   "productKey": "3006545",
-   "name": "Capsules de café lungo dessert, 20 pcs",
-   "sourceUrl": "https://www.aldi.be/fr/product/capsules-de-cafe-lungo-dessert-20-pcs-3006545.html",
-   "reason": "prix-aberrant",
-   "detail": "1,10 €/piece contre une médiane de 0,21 €/piece (cafe/capsules/piece)"
   },
   {
    "chainId": "delhaize",
