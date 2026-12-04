@@ -1,13 +1,13 @@
 {
  "source": "OpenStreetMap",
  "attribution": "© contributeurs OpenStreetMap (ODbL)",
- "generatedAt": "2026-11-17T18:47:12.902Z",
+ "generatedAt": "2026-12-04T05:23:26.030Z",
  "counts": {
   "ah": 87,
   "aldi": 438,
   "carrefour": 412,
-  "colruyt": 268,
-  "delhaize": 462,
+  "colruyt": 269,
+  "delhaize": 461,
   "lidl": 302
  },
  "stores": [
@@ -46,7 +46,7 @@
    "id": "osm-n11158554750",
    "chainId": "ah",
    "name": "Albert Heijn",
-   "city": "Herman Teirlinckstraat 4b",
+   "city": "Herman Teirlinckstraat 4B",
    "lat": 51.0787,
    "lon": 3.787594
   },
@@ -1312,13 +1312,6 @@
    "lon": 5.591705
   },
   {
-   "id": "osm-n1984586526",
-   "chainId": "aldi",
-   "name": "Aldi",
-   "lat": 50.407306,
-   "lon": 3.887817
-  },
-  {
    "id": "osm-n1990831151",
    "chainId": "aldi",
    "name": "Aldi Halen",
@@ -1662,8 +1655,8 @@
    "id": "osm-n525657302",
    "chainId": "aldi",
    "name": "Aldi",
-   "lat": 50.747705,
-   "lon": 3.228865
+   "lat": 50.747856,
+   "lon": 3.228934
   },
   {
    "id": "osm-n528603999",
@@ -2415,6 +2408,13 @@
    "lon": 5.063013
   },
   {
+   "id": "osm-w1363456808",
+   "chainId": "aldi",
+   "name": "Aldi",
+   "lat": 50.407323,
+   "lon": 3.88778
+  },
+  {
    "id": "osm-w136458053",
    "chainId": "aldi",
    "name": "Aldi Holsbeek",
@@ -2686,10 +2686,10 @@
   {
    "id": "osm-w188182767",
    "chainId": "aldi",
-   "name": "Aldi",
-   "city": "Rue Hermanmont 3",
-   "lat": 50.286318,
-   "lon": 5.921468
+   "name": "Aldi Vielsalm",
+   "city": "Rue Hermanmont 3, 6690, Vielsalm",
+   "lat": 50.286312,
+   "lon": 5.921458
   },
   {
    "id": "osm-w188611149",
@@ -3622,10 +3622,9 @@
   {
    "id": "osm-w633508430",
    "chainId": "aldi",
-   "name": "Aldi Waregem",
-   "city": "Noorderlaan 56, 8790, Waregem",
-   "lat": 50.891042,
-   "lon": 3.42515
+   "name": "Aldi",
+   "lat": 50.890994,
+   "lon": 3.425273
   },
   {
    "id": "osm-w638294236",
@@ -4818,15 +4817,6 @@
    "name": "Carrefour",
    "lat": 50.830084,
    "lon": 4.391603,
-   "priceRef": "market",
-   "format": "market"
-  },
-  {
-   "id": "osm-n2384701758",
-   "chainId": "carrefour",
-   "name": "Carrefour",
-   "lat": 50.414504,
-   "lon": 3.782997,
    "priceRef": "market",
    "format": "market"
   },
@@ -6313,6 +6303,16 @@
    "format": "market"
   },
   {
+   "id": "osm-w1362318429",
+   "chainId": "carrefour",
+   "name": "Carrefour Boussu",
+   "city": "Rue de Dour 330, 7300, Boussu",
+   "lat": 50.41449,
+   "lon": 3.782933,
+   "priceRef": "market",
+   "format": "market"
+  },
+  {
    "id": "osm-w136506863",
    "chainId": "carrefour",
    "name": "Carrefour Mol",
@@ -6397,7 +6397,7 @@
    "name": "Carrefour",
    "city": "Les Grands Champs 38",
    "lat": 50.283385,
-   "lon": 5.918844,
+   "lon": 5.918841,
    "priceRef": "market",
    "format": "market"
   },
@@ -6886,7 +6886,8 @@
   {
    "id": "osm-w249789246",
    "chainId": "carrefour",
-   "name": "Carrefour",
+   "name": "Carrefour Jumet",
+   "city": "Rue de Dampremy 22, 6040, Jumet",
    "lat": 50.431452,
    "lon": 4.417039,
    "priceRef": "market",
@@ -7712,8 +7713,8 @@
   {
    "id": "osm-w585229807",
    "chainId": "carrefour",
-   "name": "Carrefour Sint-Eloois-Vijve",
-   "city": "Gentseweg 524, 8793, Sint-Eloois-Vijve",
+   "name": "Carrefour Waregem",
+   "city": "Gentseweg 524, 8793, Waregem",
    "lat": 50.898009,
    "lon": 3.401727,
    "priceRef": "market",
@@ -7722,8 +7723,8 @@
   {
    "id": "osm-w585476963",
    "chainId": "carrefour",
-   "name": "Carrefour Desselgem",
-   "city": "Gentseweg 134, 8792, Desselgem",
+   "name": "Carrefour Waregem",
+   "city": "Gentseweg 134, 8792, Waregem",
    "lat": 50.884438,
    "lon": 3.369892,
    "priceRef": "market",
@@ -8251,6 +8252,14 @@
    "name": "Colruyt",
    "lat": 50.915688,
    "lon": 4.429368
+  },
+  {
+   "id": "osm-n14442727009",
+   "chainId": "colruyt",
+   "name": "Colruyt",
+   "city": "Mazoutweg 7",
+   "lat": 51.194406,
+   "lon": 4.359341
   },
   {
    "id": "osm-n1611901315",
@@ -10227,8 +10236,8 @@
   {
    "id": "osm-n10304976065",
    "chainId": "delhaize",
-   "name": "AD Delhaize Sint-Eloois-Vijve",
-   "city": "Gentseweg 602, 8793, Sint-Eloois-Vijve",
+   "name": "AD Delhaize Waregem",
+   "city": "Gentseweg 602, 8793, Waregem",
    "lat": 50.902803,
    "lon": 3.410072,
    "format": "ad"
@@ -10782,6 +10791,14 @@
    "format": "delhaize"
   },
   {
+   "id": "osm-n14429478953",
+   "chainId": "delhaize",
+   "name": "AD Delhaize",
+   "lat": 51.34861,
+   "lon": 4.399729,
+   "format": "ad"
+  },
+  {
    "id": "osm-n146687304",
    "chainId": "delhaize",
    "name": "AD Delhaize",
@@ -10883,15 +10900,6 @@
    "format": "delhaize"
   },
   {
-   "id": "osm-n1833866895",
-   "chainId": "delhaize",
-   "name": "AD Delhaize",
-   "city": "Vierhekkensstraat 16",
-   "lat": 51.05134,
-   "lon": 3.663146,
-   "format": "ad"
-  },
-  {
    "id": "osm-n1861628277",
    "chainId": "delhaize",
    "name": "AD Delhaize",
@@ -10939,14 +10947,6 @@
    "city": "Abdijstraat 40, 3930",
    "lat": 51.254008,
    "lon": 5.547274,
-   "format": "delhaize"
-  },
-  {
-   "id": "osm-n2162906651",
-   "chainId": "delhaize",
-   "name": "Delhaize",
-   "lat": 51.392259,
-   "lon": 4.595062,
    "format": "delhaize"
   },
   {
@@ -11671,6 +11671,15 @@
    "name": "Delhaize",
    "lat": 51.219841,
    "lon": 4.420862,
+   "format": "delhaize"
+  },
+  {
+   "id": "osm-n727343565",
+   "chainId": "delhaize",
+   "name": "Delhaize",
+   "city": "Wilgenlaan 50",
+   "lat": 50.952749,
+   "lon": 4.31462,
    "format": "delhaize"
   },
   {
@@ -13252,15 +13261,6 @@
    "format": "ad"
   },
   {
-   "id": "osm-w368748564",
-   "chainId": "delhaize",
-   "name": "AD Delhaize",
-   "city": "Ertbrandstraat 207,209,211,213,215, 2950",
-   "lat": 51.349059,
-   "lon": 4.39852,
-   "format": "ad"
-  },
-  {
    "id": "osm-w369739885",
    "chainId": "delhaize",
    "name": "Delhaize",
@@ -14825,8 +14825,8 @@
   {
    "id": "osm-n6402303709",
    "chainId": "lidl",
-   "name": "Lidl Sint-Eloois-Vijve",
-   "city": "Gentseweg 494, 8793, Sint-Eloois-Vijve",
+   "name": "Lidl Waregem",
+   "city": "Gentseweg 494, 8793, Waregem",
    "lat": 50.89478,
    "lon": 3.393119
   },
@@ -15027,7 +15027,7 @@
    "id": "osm-n987625424",
    "chainId": "lidl",
    "name": "Lidl",
-   "city": "Avenue des Métallurgistes 8",
+   "city": "Avenue des Métallurgistes 1C",
    "lat": 50.652936,
    "lon": 4.564693
   },
