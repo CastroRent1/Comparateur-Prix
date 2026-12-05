@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-04T19:17:17.836Z",
- "checked": 12185,
- "rejectedCount": 589,
+ "generatedAt": "2026-12-05T03:02:04.912Z",
+ "checked": 12194,
+ "rejectedCount": 592,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1245,6 +1245,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2022072000103960000",
+   "name": "Margarine Cuire et rôtir Végétal",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Beurres-et-margarines/Margarine-a-cuisiner/Margarine-Cuire-et-rotir-Vegetal/p/F2022072000103960000",
+   "reason": "format-incoherent",
+   "detail": "2,35 € pour 0.2 kg = 11,75 €/kg, mais l'enseigne affiche 10,44 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2022072500104040000",
    "name": "Queso Iberico Mini portion",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Queso-Iberico-Mini-portion/p/F2022072500104040000",
@@ -1701,14 +1709,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072500142220000",
-   "name": "Carbonnade Extra maigre Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonnade-Extra-maigre-Boeuf-Belge/p/F2024072500142220000",
-   "reason": "format-incoherent",
-   "detail": "6,40 € pour 0.45 kg = 14,22 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
@@ -1826,6 +1826,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Prepare-Nature-Boeuf-Belge/p/F2024080500144460000",
    "reason": "format-incoherent",
    "detail": "6,40 € pour 0.36 kg = 17,78 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024081400145360000",
+   "name": "Cambozola",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-bleus-persilles/Cambozola/p/F2024081400145360000",
+   "reason": "format-incoherent",
+   "detail": "4,05 € pour 0.122 kg = 33,20 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2146,6 +2154,22 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
    "reason": "format-incoherent",
    "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2025071800160460000",
+   "name": "Olives Kalamata",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-Kalamata/p/F2025071800160460000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2025072200160610000",
+   "name": "Apero Olves vertes avec pesto",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Apero-Olves-vertes-avec-pesto/p/F2025072200160610000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 0.12 kg = 24,92 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3333,14 +3357,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2015072200380720000",
-   "name": "Thé Vert Gingembre Sachets",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Gingembre-Sachets/p/S2015072200380720000",
-   "reason": "format-incoherent",
-   "detail": "0,56 € pour 0.03 kg = 18,67 €/kg, mais l'enseigne affiche 16,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2015081000384620000",
    "name": "Haricots verts Extra fin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fin/p/S2015081000384620000",
@@ -3701,14 +3717,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2019080700288850000",
-   "name": "Schar Pate Feuilletée",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Regime-specifique/Sans-gluten/Produits-surgeles/Schar-Pate-Feuilletee/p/S2019080700288850000",
-   "reason": "format-incoherent",
-   "detail": "5,49 € pour 0.25 kg = 21,96 €/kg, mais l'enseigne affiche 15,25 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2019100100310480000",
    "name": "Haricots verts Extra fins Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fins-Bio/p/S2019100100310480000",
@@ -4037,6 +4045,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024022100754520000",
+   "name": "Bonbons Grenouilles",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-Sucres/Bonbons-Grenouilles/p/S2024022100754520000",
+   "reason": "format-incoherent",
+   "detail": "1,18 € pour 0.075 kg = 15,73 €/kg, mais l'enseigne affiche 7,86 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2024050200344300000",
    "name": "Pâte à tartiner Duo Blanc & noisettes",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Pate-a-tartiner-Duo-Blanc-and-noisettes/p/S2024050200344300000",
@@ -4109,6 +4125,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2025020700822750000",
+   "name": "Haricots Borlotti",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Borlotti/p/S2025020700822750000",
+   "reason": "format-incoherent",
+   "detail": "0,90 € pour 0.4 kg = 2,25 €/kg, mais l'enseigne affiche 3,75 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2025021900824730000",
    "name": "Thé Vert Jasmin Sachets",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Jasmin-Sachets/p/S2025021900824730000",
@@ -4121,7 +4145,7 @@
    "name": "Tomates Concentré",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Concentre-de-tomates-en-conserve/Tomates-Concentre/p/S2025030400828410099",
    "reason": "format-incoherent",
-   "detail": "1,19 € pour 0.28 kg = 4,25 €/kg, mais l'enseigne affiche 5,67 €/kg → publié sans format"
+   "detail": "0,99 € pour 0.28 kg = 3,54 €/kg, mais l'enseigne affiche 4,71 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4265,7 +4289,7 @@
    "name": "Lipton Ice tea Citron",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Lipton-Ice-tea-Citron/p/S2026083100989670000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 2,18 €/l (sodas/the-glace/l)"
+   "detail": "15,89 €/l contre une médiane de 2,13 €/l (sodas/the-glace/l)"
   },
   {
    "chainId": "delhaize",
@@ -4289,7 +4313,7 @@
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
    "reason": "prix-aberrant",
-   "detail": "11,08 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
+   "detail": "11,08 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4297,7 +4321,7 @@
    "name": "Sirop Pepsi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi/p/S2026081800986780000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4305,7 +4329,7 @@
    "name": "Sirop Pepsi Lime Zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4313,7 +4337,7 @@
    "name": "Sirop Pepsi zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-zero/p/S2026081900987320000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
