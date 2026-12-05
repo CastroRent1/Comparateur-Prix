@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-05T03:02:04.912Z",
- "checked": 12194,
- "rejectedCount": 592,
+ "generatedAt": "2026-12-05T10:45:57.088Z",
+ "checked": 12195,
+ "rejectedCount": 591,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1149,6 +1149,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2021042800080350000",
+   "name": "Pastèque Mini",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Melons-et-pasteques/Pasteques/Pasteque-Mini/p/F2021042800080350000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 2.3 kg = 1,30 €/kg, mais l'enseigne affiche 4,98 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2021043000080550000",
    "name": "4XPLATEAU FROMAGE BELGES",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Plateaux-de-fromages/4XPLATEAU-FROMAGE-BELGES/p/F2021043000080550000",
@@ -1853,14 +1861,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024081900145530000",
-   "name": "Manchego",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
-   "reason": "format-incoherent",
-   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024082200145820000",
    "name": "Fromage Corsendonk Belge Bloc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
@@ -2093,14 +2093,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2025041000156510000",
-   "name": "Plateau Français",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Mix-de-charcuterie/Plateau-Francais/p/F2025041000156510000",
-   "reason": "format-incoherent",
-   "detail": "3,09 € pour 0.1 kg = 30,90 €/kg, mais l'enseigne affiche 15,45 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2025050800156970000",
    "name": "Salami au poivre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Salami-au-poivre/p/F2025050800156970000",
@@ -2154,6 +2146,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
    "reason": "format-incoherent",
    "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2025071600160270000",
+   "name": "Olives vertes",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-vertes/p/F2025071600160270000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3218,14 +3218,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-coupes-en-conserve/Haricots-Coupes/p/S2013080900112040000",
    "reason": "format-incoherent",
    "detail": "1,39 € pour 0.34 kg = 4,09 €/kg, mais l'enseigne affiche 8,18 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2014042900127340000",
-   "name": "Maquereaux grillés Nature",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Maquereau-en-conserve/Maquereaux-grilles-Nature/p/S2014042900127340000",
-   "reason": "format-incoherent",
-   "detail": "4,75 € pour 0.12 kg = 39,58 €/kg, mais l'enseigne affiche 28,11 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
