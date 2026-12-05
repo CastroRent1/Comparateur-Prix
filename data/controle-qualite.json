@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-05T10:45:57.088Z",
- "checked": 12195,
- "rejectedCount": 591,
+ "generatedAt": "2026-12-05T20:03:01.005Z",
+ "checked": 12187,
+ "rejectedCount": 590,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -386,6 +386,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Oignons/p/F2009102800207710000",
    "reason": "format-incoherent",
    "detail": "5,79 € pour 0.4 kg = 14,47 €/kg, mais l'enseigne affiche 11,58 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2009102800215810000",
+   "name": "Filet de hareng Sauce tartare",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filet-de-hareng-Sauce-tartare/p/F2009102800215810000",
+   "reason": "format-incoherent",
+   "detail": "6,99 € pour 0.4 kg = 17,47 €/kg, mais l'enseigne affiche 15,53 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1081,7 +1089,7 @@
    "name": "Ribs Big Miel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Barbecue/Ribs-Big-Miel/p/F2020081600065510000",
    "reason": "format-incoherent",
-   "detail": "10,88 € pour 0.675 kg = 16,12 €/kg, mais l'enseigne affiche 13,95 €/kg → publié sans format"
+   "detail": "10,46 € pour 0.675 kg = 15,50 €/kg, mais l'enseigne affiche 13,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1378,14 +1386,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-Abbaye-Bio/p/F2024013000130230000",
    "reason": "format-incoherent",
    "detail": "4,04 € pour 0.144 kg = 28,06 €/kg, mais l'enseigne affiche 22,45 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024013100130320000",
-   "name": "MOUTARDE TR FE",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/MOUTARDE-TR-FE/p/F2024013100130320000",
-   "reason": "format-incoherent",
-   "detail": "3,11 € pour 0.112 kg = 27,77 €/kg, mais l'enseigne affiche 22,19 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1741,6 +1741,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024072600142860000",
+   "name": "Rumsteak Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rumsteak-Boeuf-Belge/p/F2024072600142860000",
+   "reason": "format-incoherent",
+   "detail": "5,00 € pour 0.18 kg = 27,78 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024073000143540000",
    "name": "Carbonnade de boeuf Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonnade-de-boeuf-Bio/p/F2024073000143540000",
@@ -1893,19 +1901,11 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024082300146080000",
-   "name": "Vieux Brugge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
+   "productKey": "F2024082600146280000",
+   "name": "APO Macaroni Fromage Jambon Breydel",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Plats-classiques/APO-Macaroni-Fromage-Jambon-Breydel/p/F2024082600146280000",
    "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024091600147230000",
-   "name": "Chipolata Veau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
-   "reason": "format-incoherent",
-   "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
+   "detail": "9,99 € pour 0.5 kg = 19,98 €/kg, mais l'enseigne affiche 18,16 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1937,7 +1937,7 @@
    "name": "Medaillon Veau",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Medaillon-Veau/p/F2024091600147470000",
    "reason": "format-incoherent",
-   "detail": "8,03 € pour 0.247 kg = 32,51 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
+   "detail": "8,03 € pour 0.24 kg = 33,46 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2585,7 +2585,7 @@
    "name": "Thon Naturel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Thon-en-conserve/Thon-Naturel/p/S1979020500126890000",
    "reason": "format-incoherent",
-   "detail": "2,39 € pour 0.1 kg = 23,90 €/kg, mais l'enseigne affiche 29,15 €/kg → publié sans format"
+   "detail": "2,45 € pour 0.1 kg = 24,50 €/kg, mais l'enseigne affiche 29,88 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3805,14 +3805,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2020071000445970000",
-   "name": "Petits pois-Carottes",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Melange-de-pois-et-carottes-en-conserve/Petits-pois-Carottes/p/S2020071000445970000",
-   "reason": "format-incoherent",
-   "detail": "1,15 € pour 0.66 kg = 1,74 €/kg, mais l'enseigne affiche 2,74 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2020100500467220000",
    "name": "Naan Naturel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Asiatique/Inde/Naan-Naturel/p/S2020100500467220000",
@@ -3938,14 +3930,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Autres-legumes-en-conserve/Salsifi-en-conserve/Salsifis-Coupes/p/S2022120500663510000",
    "reason": "format-incoherent",
    "detail": "1,89 € pour 0.34 kg = 5,56 €/kg, mais l'enseigne affiche 9,22 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2023040400693370000",
-   "name": "Speculoos St Nicolas Chocolat",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-saisonniers/Speculoos-St-Nicolas-Chocolat/p/S2023040400693370000",
-   "reason": "format-incoherent",
-   "detail": "4,49 € pour 4.08 kg = 1,10 €/kg, mais l'enseigne affiche 13,21 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4274,6 +4258,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Champignons-en-conserve/Champignons-entiers-en-conserve/Champignons-Eminces/p/S2026072200980520099",
    "reason": "format-incoherent",
    "detail": "2,25 € pour 0.585 kg = 3,85 €/kg, mais l'enseigne affiche 6,52 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2026112401323530000",
+   "name": "300G KZD PENNE RIZ BR BIO",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-riche-en-fibre/300G-KZD-PENNE-RIZ-BR-BIO/p/S2026112401323530000",
+   "reason": "format-incoherent",
+   "detail": "3,99 € pour 0.25 kg = 15,96 €/kg, mais l'enseigne affiche 13,30 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4665,7 +4657,7 @@
    "name": "Risotto Truffe",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Truffe/p/S2026022300938670000",
    "reason": "prix-aberrant",
-   "detail": "36,95 €/kg contre une médiane de 6,98 €/kg (pates-riz/riz/kg)"
+   "detail": "36,95 €/kg contre une médiane de 6,79 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4673,7 +4665,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,98 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,79 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
