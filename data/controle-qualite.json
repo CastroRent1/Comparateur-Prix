@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-06T00:49:25.934Z",
- "checked": 12164,
- "rejectedCount": 587,
+ "generatedAt": "2026-12-06T09:55:25.674Z",
+ "checked": 12207,
+ "rejectedCount": 582,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1149,14 +1149,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2021042800080350000",
-   "name": "Pastèque Mini",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Melons-et-pasteques/Pasteques/Pasteque-Mini/p/F2021042800080350000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 2.3 kg = 1,30 €/kg, mais l'enseigne affiche 4,98 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2021043000080550000",
    "name": "4XPLATEAU FROMAGE BELGES",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Plateaux-de-fromages/4XPLATEAU-FROMAGE-BELGES/p/F2021043000080550000",
@@ -1169,7 +1161,7 @@
    "name": "Fuet de Vic",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Saucissons-secs/Saucissons-espagnols/Fuet-de-Vic/p/F2021080900085310000",
    "reason": "format-incoherent",
-   "detail": "4,55 € pour 0.2 kg = 22,75 €/kg, mais l'enseigne affiche 25,28 €/kg → publié sans format"
+   "detail": "2,49 € pour 0.2 kg = 12,45 €/kg, mais l'enseigne affiche 15,56 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1201,7 +1193,7 @@
    "name": "Filet de saumon Peau Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Saumon/Filet-de-saumon-Peau-Bio/p/F2022012700094430000",
    "reason": "format-incoherent",
-   "detail": "9,99 € pour 0.2 kg = 49,95 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+   "detail": "9,99 € pour 0.16 kg = 62,44 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1338,14 +1330,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Saumon/Filet-de-Saumon-Ecopack/p/F2023031500118470000",
    "reason": "format-incoherent",
    "detail": "15,99 € pour 0.42 kg = 38,07 €/kg, mais l'enseigne affiche 26,65 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2023051000120640000",
-   "name": "Chimay Fromage Trappiste",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Chimay-Fromage-Trappiste/p/F2023051000120640000",
-   "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.15 kg = 36,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1861,14 +1845,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024082200145820000",
-   "name": "Fromage Corsendonk Belge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
-   "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024082200145880000",
    "name": "Reblochon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Reblochon/p/F2024082200145880000",
@@ -2138,14 +2114,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
    "reason": "format-incoherent",
    "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2025071600160270000",
-   "name": "Olives vertes",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-vertes/p/F2025071600160270000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2434,14 +2402,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Entrecote-Vache/p/F2026072400340720000",
    "reason": "format-incoherent",
    "detail": "14,40 € pour 0.42 kg = 34,29 €/kg, mais l'enseigne affiche 31,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026072700340750000",
-   "name": "Carbonade Extra Maigre Vache",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonade-Extra-Maigre-Vache/p/F2026072700340750000",
-   "reason": "format-incoherent",
-   "detail": "10,25 € pour 0.47 kg = 21,81 €/kg, mais l'enseigne affiche 20,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3170,14 +3130,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Melange-de-pois-et-carottes-en-conserve/Petits-pois-Carottes-Tres-fin/p/S2013051400111670000",
    "reason": "format-incoherent",
    "detail": "4,25 € pour 0.61 kg = 6,97 €/kg, mais l'enseigne affiche 8,02 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2013051400111680000",
-   "name": "Petits pois Extra fins",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Pois-en-conserve/Petits-pois-Extra-fins/p/S2013051400111680000",
-   "reason": "format-incoherent",
-   "detail": "2,19 € pour 0.32 kg = 6,84 €/kg, mais l'enseigne affiche 7,82 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3969,7 +3921,7 @@
    "name": "Haricots Blancs Sauce tomate",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Blancs-Sauce-tomate/p/S2023113000733440000",
    "reason": "format-incoherent",
-   "detail": "0,65 € pour 0.66 kg = 0,98 €/kg, mais l'enseigne affiche 1,63 €/kg → publié sans format"
+   "detail": "0,69 € pour 0.66 kg = 1,05 €/kg, mais l'enseigne affiche 1,73 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4114,6 +4066,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Noir-Yellow-Label-25S/p/S2025051900104600000",
    "reason": "format-incoherent",
    "detail": "2,19 € pour 0.0375 kg = 58,40 €/kg, mais l'enseigne affiche 73,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2025062500874890000",
+   "name": "Café Café au lait Neo DG Caps",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Caps-Nescafe-Dolce-Gusto-et-compatibles-/Cafe-Cafe-au-lait-Neo-DG-Caps/p/S2025062500874890000",
+   "reason": "format-incoherent",
+   "detail": "5,49 € pour 0.108 kg = 50,83 €/kg, mais l'enseigne affiche 56,02 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4273,7 +4233,7 @@
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
    "reason": "prix-aberrant",
-   "detail": "11,08 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "11,08 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4281,7 +4241,7 @@
    "name": "Sirop Pepsi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi/p/S2026081800986780000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4289,7 +4249,7 @@
    "name": "Sirop Pepsi Lime Zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4297,7 +4257,7 @@
    "name": "Sirop Pepsi zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-zero/p/S2026081900987320000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
