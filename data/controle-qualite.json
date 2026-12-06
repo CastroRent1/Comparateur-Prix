@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-05T20:03:01.005Z",
- "checked": 12187,
- "rejectedCount": 590,
+ "generatedAt": "2026-12-06T00:49:25.934Z",
+ "checked": 12164,
+ "rejectedCount": 587,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -329,7 +329,7 @@
    "name": "Jambonneau cuit",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambonneau-cuit/p/F2009071000572610000",
    "reason": "format-incoherent",
-   "detail": "5,49 € pour 0.35 kg = 15,69 €/kg, mais l'enseigne affiche 9,99 €/kg → publié sans format"
+   "detail": "5,49 € pour 0.6 kg = 9,15 €/kg, mais l'enseigne affiche 9,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -338,14 +338,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Poulet-entier/Poulet-Bio/p/F2009081000270010000",
    "reason": "format-incoherent",
    "detail": "18,84 € pour 1.15 kg = 16,38 €/kg, mais l'enseigne affiche 12,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2009081200271710000",
-   "name": "Filet Poulet Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-Poulet-Bio/p/F2009081200271710000",
-   "reason": "format-incoherent",
-   "detail": "10,32 € pour 0.2 kg = 51,60 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -517,14 +509,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2014021800110700000",
-   "name": "Yaourt Mangue Passion",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Fruits/Yaourt-aux-fruits/Yaourt-Mangue-Passion/p/F2014021800110700000",
-   "reason": "format-incoherent",
-   "detail": "3,65 € pour 0.3 kg = 12,17 €/kg, mais l'enseigne affiche 13,04 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2014071500569900000",
    "name": "Escalopes Dinde Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Dinde/Decoupe-de-dinde/Escalopes-Dinde-Bio/p/F2014071500569900000",
@@ -658,6 +642,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Secreto-Iberico/p/F2017042800538900000",
    "reason": "format-incoherent",
    "detail": "11,76 € pour 3.36 kg = 3,50 €/kg, mais l'enseigne affiche 41,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2017060600000830000",
+   "name": "Boîte de repas Soupe de tomates",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Boites-repas/Boites-repas-pour-soupes/Boite-de-repas-Soupe-de-tomates/p/F2017060600000830000",
+   "reason": "format-incoherent",
+   "detail": "4,39 € pour 1.092 kg = 4,02 €/kg, mais l'enseigne affiche 3,39 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2157,22 +2149,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2025071800160460000",
-   "name": "Olives Kalamata",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-Kalamata/p/F2025071800160460000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2025072200160610000",
-   "name": "Apero Olves vertes avec pesto",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Apero-Olves-vertes-avec-pesto/p/F2025072200160610000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.12 kg = 24,92 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2025072200160660000",
    "name": "Pita Porc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Wok-pita-et-gyros/Pita-Porc/p/F2025072200160660000",
@@ -2274,6 +2250,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Joues/p/F2026052200335980000",
    "reason": "format-incoherent",
    "detail": "5,67 € pour 0.35 kg = 16,20 €/kg, mais l'enseigne affiche 18,89 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026060300336650000",
+   "name": "Smoothie Multivitamines",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Jus-frais-et-smoothies/Smoothies/Smoothie-Multivitamines/p/F2026060300336650000",
+   "reason": "format-incoherent",
+   "detail": "2,09 € pour 0.25 l = 8,36 €/l, mais l'enseigne affiche 4,18 €/l → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2490,14 +2474,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/Gouda-Jeune-Bloc/p/F2026081700342480000",
    "reason": "format-incoherent",
    "detail": "3,56 € pour 0.248 kg = 14,35 €/kg, mais l'enseigne affiche 10,79 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026081800342570000",
-   "name": "Oudendijk Jeune Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/Oudendijk-Jeune-Bloc/p/F2026081800342570000",
-   "reason": "format-incoherent",
-   "detail": "5,12 € pour 0.187 kg = 27,38 €/kg, mais l'enseigne affiche 20,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4021,9 +3997,17 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2024022100754520000",
-   "name": "Bonbons Grenouilles",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-Sucres/Bonbons-Grenouilles/p/S2024022100754520000",
+   "productKey": "S2024022100754490000",
+   "name": "Bonbons Funny Mix",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Mix/Bonbons-Funny-Mix/p/S2024022100754490000",
+   "reason": "format-incoherent",
+   "detail": "1,18 € pour 0.075 kg = 15,73 €/kg, mais l'enseigne affiche 7,86 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2024022100754500000",
+   "name": "Bonbons Happy Cherries",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-Sucres/Bonbons-Happy-Cherries/p/S2024022100754500000",
    "reason": "format-incoherent",
    "detail": "1,18 € pour 0.075 kg = 15,73 €/kg, mais l'enseigne affiche 7,86 €/kg → publié sans format"
   },
@@ -4101,14 +4085,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025020700822750000",
-   "name": "Haricots Borlotti",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Borlotti/p/S2025020700822750000",
-   "reason": "format-incoherent",
-   "detail": "0,90 € pour 0.4 kg = 2,25 €/kg, mais l'enseigne affiche 3,75 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025021900824730000",
    "name": "Thé Vert Jasmin Sachets",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Jasmin-Sachets/p/S2025021900824730000",
@@ -4121,7 +4097,7 @@
    "name": "Tomates Concentré",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Concentre-de-tomates-en-conserve/Tomates-Concentre/p/S2025030400828410099",
    "reason": "format-incoherent",
-   "detail": "0,99 € pour 0.28 kg = 3,54 €/kg, mais l'enseigne affiche 4,71 €/kg → publié sans format"
+   "detail": "1,19 € pour 0.28 kg = 4,25 €/kg, mais l'enseigne affiche 5,67 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4273,7 +4249,7 @@
    "name": "Lipton Ice tea Citron",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Lipton-Ice-tea-Citron/p/S2026083100989670000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 2,13 €/l (sodas/the-glace/l)"
+   "detail": "15,89 €/l contre une médiane de 2,18 €/l (sodas/the-glace/l)"
   },
   {
    "chainId": "delhaize",
@@ -4297,7 +4273,7 @@
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
    "reason": "prix-aberrant",
-   "detail": "11,08 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "11,08 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4305,7 +4281,7 @@
    "name": "Sirop Pepsi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi/p/S2026081800986780000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4313,7 +4289,7 @@
    "name": "Sirop Pepsi Lime Zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4321,7 +4297,7 @@
    "name": "Sirop Pepsi zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-zero/p/S2026081900987320000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4333,19 +4309,19 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S1995121200151500000",
-   "name": "Sucre de canne Morceaux Ti'Light",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Sucre-de-canne-Morceaux-Ti-Light/p/S1995121200151500000",
-   "reason": "prix-aberrant",
-   "detail": "19,14 €/kg contre une médiane de 4,78 €/kg (farine-sucre/sucre/kg)"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2006110900099900000",
    "name": "Sucre Vanillé Bourbon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Sucre-Vanille-Bourbon/p/S2006110900099900000",
    "reason": "prix-aberrant",
-   "detail": "84,75 €/kg contre une médiane de 4,78 €/kg (farine-sucre/sucre/kg)"
+   "detail": "84,75 €/kg contre une médiane de 4,85 €/kg (farine-sucre/sucre/kg)"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2015120803616390000",
+   "name": "Sucre Vanilliné",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Sucre-Vanilline/p/S2015120803616390000",
+   "reason": "prix-aberrant",
+   "detail": "50,00 €/kg contre une médiane de 4,85 €/kg (farine-sucre/sucre/kg)"
   },
   {
    "chainId": "delhaize",
