@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-06T09:55:25.674Z",
- "checked": 12207,
- "rejectedCount": 582,
+ "generatedAt": "2026-12-06T19:19:01.809Z",
+ "checked": 12187,
+ "rejectedCount": 581,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1365,6 +1365,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024013100130320000",
+   "name": "MOUTARDE TR FE",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/MOUTARDE-TR-FE/p/F2024013100130320000",
+   "reason": "format-incoherent",
+   "detail": "3,11 € pour 0.112 kg = 27,77 €/kg, mais l'enseigne affiche 22,19 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024020200130370000",
    "name": "Cheddar Tranches",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Emmental-Gruyere-and-Cheddar/Cheddar-Tranches/p/F2024020200130370000",
@@ -1866,14 +1874,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Maredsous/p/F2024082200145920000",
    "reason": "format-incoherent",
    "detail": "7,20 € pour 0.18 kg = 40,00 €/kg, mais l'enseigne affiche 29,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024082600146280000",
-   "name": "APO Macaroni Fromage Jambon Breydel",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Plats-classiques/APO-Macaroni-Fromage-Jambon-Breydel/p/F2024082600146280000",
-   "reason": "format-incoherent",
-   "detail": "9,99 € pour 0.5 kg = 19,98 €/kg, mais l'enseigne affiche 18,16 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3469,14 +3469,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2018041600049770000",
-   "name": "Haricots Rouges",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Rouges/p/S2018041600049770000",
-   "reason": "format-incoherent",
-   "detail": "2,75 € pour 0.16 kg = 17,19 €/kg, mais l'enseigne affiche 22,92 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2018041600049780000",
    "name": "Pois Chiches",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Pois-chiches-en-conserve/Pois-Chiches/p/S2018041600049780000",
@@ -4289,7 +4281,7 @@
    "name": "Farine d'amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-d-amande-Bio/p/S2019081300291530000",
    "reason": "prix-aberrant",
-   "detail": "38,75 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+   "detail": "38,75 €/kg contre une médiane de 2,97 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4297,7 +4289,7 @@
    "name": "Farine de noisette Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-de-noisette-Bio/p/S2021021600511080000",
    "reason": "prix-aberrant",
-   "detail": "27,45 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+   "detail": "27,45 €/kg contre une médiane de 2,97 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4305,7 +4297,7 @@
    "name": "Farine Châtaigne Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Chataigne-Bio/p/S2022120700664190000",
    "reason": "prix-aberrant",
-   "detail": "20,50 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+   "detail": "20,50 €/kg contre une médiane de 2,97 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4313,7 +4305,7 @@
    "name": "Farine Amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Amande-Bio/p/S2026082100988160000",
    "reason": "prix-aberrant",
-   "detail": "31,96 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+   "detail": "31,96 €/kg contre une médiane de 2,97 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4345,7 +4337,7 @@
    "name": "Bombe dessert, 2 pcs",
    "sourceUrl": "https://www.aldi.be/fr/product/bombe-dessert-2-pcs-3015210.html",
    "reason": "prix-aberrant",
-   "detail": "37,42 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "37,42 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4353,7 +4345,7 @@
    "name": "Mousse Chocolat ancien",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Mousse-Chocolat-ancien/p/F2013051600146400000",
    "reason": "prix-aberrant",
-   "detail": "31,90 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "31,90 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4361,7 +4353,7 @@
    "name": "Dessert Mousse Chocolat noir",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Dessert-Mousse-Chocolat-noir/p/F2025061800158810000",
    "reason": "prix-aberrant",
-   "detail": "36,27 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "36,27 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "aldi",
@@ -4593,7 +4585,7 @@
    "name": "Risotto Truffe",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Truffe/p/S2026022300938670000",
    "reason": "prix-aberrant",
-   "detail": "36,95 €/kg contre une médiane de 6,79 €/kg (pates-riz/riz/kg)"
+   "detail": "36,95 €/kg contre une médiane de 6,98 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4601,7 +4593,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,79 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,98 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
