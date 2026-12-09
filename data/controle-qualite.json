@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T05:12:23.229Z",
- "checked": 12210,
+ "generatedAt": "2026-12-09T14:11:29.797Z",
+ "checked": 12200,
  "rejectedCount": 586,
  "rejected": [
   {
@@ -621,14 +621,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2017042800537900000",
-   "name": "Medaillon Iberico",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Medaillon-Iberico/p/F2017042800537900000",
-   "reason": "format-incoherent",
-   "detail": "8,88 € pour 6.72 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2017042800538900000",
    "name": "Secreto Iberico",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Secreto-Iberico/p/F2017042800538900000",
@@ -1133,14 +1125,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2021042800080350000",
-   "name": "Pastèque Mini",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Melons-et-pasteques/Pasteques/Pasteque-Mini/p/F2021042800080350000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 2.3 kg = 1,30 €/kg, mais l'enseigne affiche 4,98 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2021043000080550000",
    "name": "4XPLATEAU FROMAGE BELGES",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Plateaux-de-fromages/4XPLATEAU-FROMAGE-BELGES/p/F2021043000080550000",
@@ -1185,7 +1169,7 @@
    "name": "Filet de saumon Peau Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Saumon/Filet-de-saumon-Peau-Bio/p/F2022012700094430000",
    "reason": "format-incoherent",
-   "detail": "9,99 € pour 0.2 kg = 49,95 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+   "detail": "9,99 € pour 0.16 kg = 62,44 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1845,6 +1829,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024082200145820000",
+   "name": "Fromage Corsendonk Belge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024082200145880000",
    "name": "Reblochon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Reblochon/p/F2024082200145880000",
@@ -2434,14 +2426,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Entrecote-Vache/p/F2026072400340720000",
    "reason": "format-incoherent",
    "detail": "14,40 € pour 0.42 kg = 34,29 €/kg, mais l'enseigne affiche 31,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026072700340750000",
-   "name": "Carbonade Extra Maigre Vache",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonade-Extra-Maigre-Vache/p/F2026072700340750000",
-   "reason": "format-incoherent",
-   "detail": "10,25 € pour 0.47 kg = 21,81 €/kg, mais l'enseigne affiche 20,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3154,14 +3138,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Melange-de-pois-et-carottes-en-conserve/Petits-pois-Carottes-Tres-fin/p/S2013051400111670000",
    "reason": "format-incoherent",
    "detail": "4,25 € pour 0.61 kg = 6,97 €/kg, mais l'enseigne affiche 8,02 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2013051400111680000",
-   "name": "Petits pois Extra fins",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Pois-en-conserve/Petits-pois-Extra-fins/p/S2013051400111680000",
-   "reason": "format-incoherent",
-   "detail": "2,19 € pour 0.32 kg = 6,84 €/kg, mais l'enseigne affiche 7,82 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4069,6 +4045,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024112100803670000",
+   "name": "Haricot Noir",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricot-Noir/p/S2024112100803670000",
+   "reason": "format-incoherent",
+   "detail": "0,95 € pour 0.4 kg = 2,37 €/kg, mais l'enseigne affiche 3,58 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2025012200820660000",
    "name": "Croquettes Crevettes",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Croquettes/Croquettes-Crevettes/p/S2025012200820660000",
@@ -4357,11 +4341,19 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024061900774890000",
+   "name": "Huile Avocado",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Avocado/p/S2024061900774890000",
+   "reason": "prix-aberrant",
+   "detail": "20,76 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2024070300777470000",
    "name": "Huile Cocos",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Cocos/p/S2024070300777470000",
    "reason": "prix-aberrant",
-   "detail": "27,92 €/l contre une médiane de 5,27 €/l (huiles-sauces/huile/l)"
+   "detail": "27,92 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4369,7 +4361,15 @@
    "name": "Huile Bébé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Bebe/p/S2024090400788620000",
    "reason": "prix-aberrant",
-   "detail": "27,96 €/l contre une médiane de 5,27 €/l (huiles-sauces/huile/l)"
+   "detail": "27,96 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2024111200799000000",
+   "name": "Marinade huile d'avocat Assaisonne bbq",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Marinade-huile-d-avocat-Assaisonne-bbq/p/S2024111200799000000",
+   "reason": "prix-aberrant",
+   "detail": "20,79 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "aldi",
