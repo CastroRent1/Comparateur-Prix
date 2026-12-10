@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-10T09:21:23.589Z",
+ "generatedAt": "2026-12-10T17:11:33.469Z",
  "checked": 12200,
- "rejectedCount": 588,
+ "rejectedCount": 594,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -405,6 +405,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2009120300339400000",
+   "name": "Poires Doyenné prêt à manger",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Pommes-et-poires/Poires/Poires-Doyenne-pret-a-manger/p/F2009120300339400000",
+   "reason": "format-incoherent",
+   "detail": "2,89 € pour 0.8 kg = 3,61 €/kg, mais l'enseigne affiche 3,85 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2009120400393530000",
    "name": "Poires Conférence Emballé Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Pommes-et-poires/Poires/Poires-Conference-Emballe-Bio/p/F2009120400393530000",
@@ -634,6 +642,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Filet-pur-Iberico/p/F2017042800535600000",
    "reason": "format-incoherent",
    "detail": "11,10 € pour 8.4 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2017042800537900000",
+   "name": "Medaillon Iberico",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Medaillon-Iberico/p/F2017042800537900000",
+   "reason": "format-incoherent",
+   "detail": "8,88 € pour 6.72 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1149,6 +1165,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2021042800080350000",
+   "name": "Pastèque Mini",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Melons-et-pasteques/Pasteques/Pasteque-Mini/p/F2021042800080350000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 2.3 kg = 1,30 €/kg, mais l'enseigne affiche 4,98 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2021043000080550000",
    "name": "4XPLATEAU FROMAGE BELGES",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Plateaux-de-fromages/4XPLATEAU-FROMAGE-BELGES/p/F2021043000080550000",
@@ -1193,7 +1217,7 @@
    "name": "Filet de saumon Peau Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Saumon/Filet-de-saumon-Peau-Bio/p/F2022012700094430000",
    "reason": "format-incoherent",
-   "detail": "9,99 € pour 0.16 kg = 62,44 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+   "detail": "9,99 € pour 0.2 kg = 49,95 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1853,11 +1877,11 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024082200145820000",
-   "name": "Fromage Corsendonk Belge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
+   "productKey": "F2024081900145530000",
+   "name": "Manchego",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
    "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2461,6 +2485,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2026072700340750000",
+   "name": "Carbonade Extra Maigre Vache",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonade-Extra-Maigre-Vache/p/F2026072700340750000",
+   "reason": "format-incoherent",
+   "detail": "10,25 € pour 0.47 kg = 21,81 €/kg, mais l'enseigne affiche 20,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2026072700340770000",
    "name": "Chateaubriand Vache",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Chateaubriand-Vache/p/F2026072700340770000",
@@ -3061,6 +3093,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2010100400116760000",
+   "name": "Haricots cannellini",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-cannellini/p/S2010100400116760000",
+   "reason": "format-incoherent",
+   "detail": "1,39 € pour 0.4 kg = 3,47 €/kg, mais l'enseigne affiche 5,79 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2010100400116770000",
    "name": "Pois chiches",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Pois-chiches-en-conserve/Pois-chiches/p/S2010100400116770000",
@@ -3178,6 +3218,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Melange-de-pois-et-carottes-en-conserve/Petits-pois-Carottes-Tres-fin/p/S2013051400111670000",
    "reason": "format-incoherent",
    "detail": "4,25 € pour 0.61 kg = 6,97 €/kg, mais l'enseigne affiche 8,02 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2013051400111680000",
+   "name": "Petits pois Extra fins",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Pois-en-conserve/Petits-pois-Extra-fins/p/S2013051400111680000",
+   "reason": "format-incoherent",
+   "detail": "2,19 € pour 0.32 kg = 6,84 €/kg, mais l'enseigne affiche 7,82 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4673,7 +4721,7 @@
    "name": "Thé Matcha Poudre Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Matcha-Poudre-Bio/p/S2025010800816790000",
    "reason": "prix-aberrant",
-   "detail": "499,17 €/kg contre une médiane de 118,57 €/kg (cafe/the/kg)"
+   "detail": "499,17 €/kg contre une médiane de 119,14 €/kg (cafe/the/kg)"
   },
   {
    "chainId": "delhaize",
