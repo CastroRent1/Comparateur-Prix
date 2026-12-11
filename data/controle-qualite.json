@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-11T10:52:00.447Z",
- "checked": 12209,
- "rejectedCount": 592,
+ "generatedAt": "2026-12-11T18:30:05.966Z",
+ "checked": 12218,
+ "rejectedCount": 595,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -765,14 +765,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2019011500029150000",
-   "name": "Ananas",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Fruit-snacks/Ananas/p/F2019011500029150000",
-   "reason": "format-incoherent",
-   "detail": "4,00 € pour 0.35 kg = 11,43 €/kg, mais l'enseigne affiche 12,31 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2019021200031430000",
    "name": "Filet Poulet maïs Coqardenne",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-Poulet-mais-Coqardenne/p/F2019021200031430000",
@@ -1034,6 +1026,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Pate-de-campagne/p/F2019090400044080000",
    "reason": "format-incoherent",
    "detail": "2,47 € pour 0.11 kg = 22,45 €/kg, mais l'enseigne affiche 18,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2019091100044360000",
+   "name": "ETIVAZ AOP +14 MONTHS",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/ETIVAZ-AOP-14-MONTHS/p/F2019091100044360000",
+   "reason": "format-incoherent",
+   "detail": "2,49 € pour 0.2 kg = 12,45 €/kg, mais l'enseigne affiche 15,56 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1569,7 +1569,7 @@
    "name": "Porc Mignon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Mignon/p/F2024051300135440000",
    "reason": "format-incoherent",
-   "detail": "4,20 € pour 0.2 kg = 21,00 €/kg, mais l'enseigne affiche 13,99 €/kg → publié sans format"
+   "detail": "4,14 € pour 0.2 kg = 20,70 €/kg, mais l'enseigne affiche 13,79 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1866,6 +1866,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
    "reason": "format-incoherent",
    "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024082200145820000",
+   "name": "Fromage Corsendonk Belge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4117,6 +4125,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024110800798570000",
+   "name": "Café Colombie Caps",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Caps-compatible-Nespresso/Cafe-Colombie-Caps/p/S2024110800798570000",
+   "reason": "format-incoherent",
+   "detail": "5,65 € pour 0.1 kg = 56,50 €/kg, mais l'enseigne affiche 22,60 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2024112100803670000",
    "name": "Haricot Noir",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricot-Noir/p/S2024112100803670000",
@@ -4128,6 +4144,14 @@
    "productKey": "S2025010800816650000",
    "name": "Artichauts grillés Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Artichauts-grilles-Bio/p/S2025010800816650000",
+   "reason": "format-incoherent",
+   "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2025011500818220000",
+   "name": "Tomates séchées Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Tomates-sechees-Bio/p/S2025011500818220000",
    "reason": "format-incoherent",
    "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
   },
@@ -4329,7 +4353,7 @@
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
    "reason": "prix-aberrant",
-   "detail": "11,08 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "11,08 €/l contre une médiane de 1,78 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4337,7 +4361,7 @@
    "name": "Sirop Pepsi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi/p/S2026081800986780000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,78 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4345,7 +4369,7 @@
    "name": "Sirop Pepsi Lime Zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,78 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4353,7 +4377,7 @@
    "name": "Sirop Pepsi zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-zero/p/S2026081900987320000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,78 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4673,7 +4697,7 @@
    "name": "Risotto Truffe",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Truffe/p/S2026022300938670000",
    "reason": "prix-aberrant",
-   "detail": "36,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
+   "detail": "36,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4681,7 +4705,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4705,7 +4729,7 @@
    "name": "Thé Matcha Poudre Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Matcha-Poudre-Bio/p/S2025010800816790000",
    "reason": "prix-aberrant",
-   "detail": "499,17 €/kg contre une médiane de 119,14 €/kg (cafe/the/kg)"
+   "detail": "499,17 €/kg contre une médiane de 118,57 €/kg (cafe/the/kg)"
   },
   {
    "chainId": "delhaize",
