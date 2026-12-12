@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-12T04:19:58.983Z",
- "checked": 12215,
- "rejectedCount": 597,
+ "generatedAt": "2026-12-12T10:24:08.715Z",
+ "checked": 12227,
+ "rejectedCount": 600,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -3117,6 +3117,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2010100400116750000",
+   "name": "Haricots blancs Géants",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-blancs-Geants/p/S2010100400116750000",
+   "reason": "format-incoherent",
+   "detail": "1,09 € pour 0.4 kg = 2,73 €/kg, mais l'enseigne affiche 4,54 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2010100400116760000",
    "name": "Haricots cannellini",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-cannellini/p/S2010100400116760000",
@@ -4445,11 +4453,19 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024061900774890000",
+   "name": "Huile Avocado",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Avocado/p/S2024061900774890000",
+   "reason": "prix-aberrant",
+   "detail": "20,76 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2024070300777470000",
    "name": "Huile Cocos",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Cocos/p/S2024070300777470000",
    "reason": "prix-aberrant",
-   "detail": "27,92 €/l contre une médiane de 5,27 €/l (huiles-sauces/huile/l)"
+   "detail": "27,92 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4457,7 +4473,15 @@
    "name": "Huile Bébé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Bebe/p/S2024090400788620000",
    "reason": "prix-aberrant",
-   "detail": "27,96 €/l contre une médiane de 5,27 €/l (huiles-sauces/huile/l)"
+   "detail": "27,96 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2024111200799000000",
+   "name": "Marinade huile d'avocat Assaisonne bbq",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Marinade-huile-d-avocat-Assaisonne-bbq/p/S2024111200799000000",
+   "reason": "prix-aberrant",
+   "detail": "20,79 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "aldi",
