@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-12T10:24:08.715Z",
- "checked": 12227,
- "rejectedCount": 600,
+ "generatedAt": "2026-12-12T17:05:04.667Z",
+ "checked": 12232,
+ "rejectedCount": 599,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -4168,14 +4168,6 @@
    "productKey": "S2025010800816650000",
    "name": "Artichauts grillés Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Artichauts-grilles-Bio/p/S2025010800816650000",
-   "reason": "format-incoherent",
-   "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2025011500818220000",
-   "name": "Tomates séchées Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Tomates-sechees-Bio/p/S2025011500818220000",
    "reason": "format-incoherent",
    "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
   },
