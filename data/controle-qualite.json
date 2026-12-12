@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-11T18:30:05.966Z",
- "checked": 12218,
- "rejectedCount": 595,
+ "generatedAt": "2026-12-12T04:19:58.983Z",
+ "checked": 12215,
+ "rejectedCount": 597,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -989,6 +989,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2019061900039350000",
+   "name": "Boîte de repas Soupe lentilles rouges",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Boites-repas/Boites-repas-pour-soupes/Boite-de-repas-Soupe-lentilles-rouges/p/F2019061900039350000",
+   "reason": "format-incoherent",
+   "detail": "4,79 € pour 0.932 kg = 5,14 €/kg, mais l'enseigne affiche 5,64 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2019081300042190000",
    "name": "Premium Plateau",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Premium-Plateau/p/F2019081300042190000",
@@ -1037,14 +1045,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2020020400051190000",
-   "name": "Filet de saxe",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Filet-de-saxe/p/F2020020400051190000",
-   "reason": "format-incoherent",
-   "detail": "4,12 € pour 0.13 kg = 31,69 €/kg, mais l'enseigne affiche 27,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2020020500051250000",
    "name": "Filet de poulet fumé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Filet-de-poulet-fume/p/F2020020500051250000",
@@ -1074,6 +1074,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Jambon-Bio/p/F2020060900060140000",
    "reason": "format-incoherent",
    "detail": "4,80 € pour 0.127 kg = 37,80 €/kg, mais l'enseigne affiche 31,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2020060900060190000",
+   "name": "Bacon Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Bacon-Bio/p/F2020060900060190000",
+   "reason": "format-incoherent",
+   "detail": "5,70 € pour 0.175 kg = 32,57 €/kg, mais l'enseigne affiche 28,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1269,6 +1277,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2022072700104240000",
+   "name": "Olives à l'ail",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104240000",
+   "reason": "format-incoherent",
+   "detail": "3,99 € pour 0.26 kg = 15,35 €/kg, mais l'enseigne affiche 14,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2022072700104250000",
    "name": "Olives à l'ail",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104250000",
@@ -1354,6 +1370,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Preparations-de-poulet/Filet-Poulet-Cuit-et-fume/p/F2023121900129140000",
    "reason": "format-incoherent",
    "detail": "3,99 € pour 0.17 kg = 23,47 €/kg, mais l'enseigne affiche 26,60 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2023122700129440000",
+   "name": "Poulet filet poitrine",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Poulet-filet-poitrine/p/F2023122700129440000",
+   "reason": "format-incoherent",
+   "detail": "9,69 € pour 0.8 kg = 12,11 €/kg, mais l'enseigne affiche 9,69 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1909,14 +1933,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024091600147230000",
-   "name": "Chipolata Veau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
-   "reason": "format-incoherent",
-   "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024091600147290000",
    "name": "Rôti Veau",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
@@ -2114,6 +2130,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Filet-de-poulet-Cuit-au-four/p/F2025050800156990000",
    "reason": "format-incoherent",
    "detail": "3,36 € pour 0.13 kg = 25,85 €/kg, mais l'enseigne affiche 22,37 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2025052200157740000",
+   "name": "Pizza Bolognese",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Pizza-et-pinsa/Pizza/Pizza-Bolognese/p/F2025052200157740000",
+   "reason": "format-incoherent",
+   "detail": "6,79 € pour 0.411 kg = 16,52 €/kg, mais l'enseigne affiche 18,55 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3245,14 +3269,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2014011400370870000",
-   "name": "Fish Stick Façon Fish & Chips 12 pièces",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Viandes-et-poissons/Poissons/Assaissonnes-ou-prepares/Fish-Stick-Facon-Fish-and-Chips-12-pieces/p/S2014011400370870000",
-   "reason": "format-incoherent",
-   "detail": "14,29 € pour 0.336 kg = 42,53 €/kg, mais l'enseigne affiche 35,73 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2014080600127100000",
    "name": "Thon Naturel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Thon-en-conserve/Thon-Naturel/p/S2014080600127100000",
@@ -3378,14 +3394,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Caps-Nescafe-Dolce-Gusto-et-compatibles/Cafe-Ristretto-Ardenza-16-capsules/p/S2015042800038330000",
    "reason": "format-incoherent",
    "detail": "5,99 € pour 0.104 kg = 57,60 €/kg, mais l'enseigne affiche 53,48 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2015072200380720000",
-   "name": "Thé Vert Gingembre Sachets",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Gingembre-Sachets/p/S2015072200380720000",
-   "reason": "format-incoherent",
-   "detail": "0,56 € pour 0.03 kg = 18,67 €/kg, mais l'enseigne affiche 16,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4069,6 +4077,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024050300353300000",
+   "name": "Epice Safran Filament",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Epice-Safran-Filament/p/S2024050300353300000",
+   "reason": "format-incoherent",
+   "detail": "6,25 € pour 0.001 kg = 6250,00 €/kg, mais l'enseigne affiche 12500,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2024050300353700000",
    "name": "Safran Poudre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
@@ -4697,7 +4713,7 @@
    "name": "Risotto Truffe",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Truffe/p/S2026022300938670000",
    "reason": "prix-aberrant",
-   "detail": "36,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
+   "detail": "36,95 €/kg contre une médiane de 6,78 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4705,7 +4721,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,78 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
