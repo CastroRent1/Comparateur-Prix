@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-13T08:36:52.790Z",
- "checked": 12230,
- "rejectedCount": 599,
+ "generatedAt": "2026-12-13T16:31:51.124Z",
+ "checked": 12226,
+ "rejectedCount": 596,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -650,14 +650,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Filet-pur-Iberico/p/F2017042800535600000",
    "reason": "format-incoherent",
    "detail": "11,10 € pour 8.4 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2017042800537900000",
-   "name": "Medaillon Iberico",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Medaillon-Iberico/p/F2017042800537900000",
-   "reason": "format-incoherent",
-   "detail": "8,88 € pour 6.72 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1901,14 +1893,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024081900145530000",
-   "name": "Manchego",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
-   "reason": "format-incoherent",
-   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024082200145820000",
    "name": "Fromage Corsendonk Belge Bloc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
@@ -2549,6 +2533,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2026081800342570000",
+   "name": "Oudendijk Jeune Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/Oudendijk-Jeune-Bloc/p/F2026081800342570000",
+   "reason": "format-incoherent",
+   "detail": "5,12 € pour 0.187 kg = 27,38 €/kg, mais l'enseigne affiche 20,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2026082700343080000",
    "name": "Gouda Belg Blok",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/Gouda-Belg-Blok/p/F2026082700343080000",
@@ -3130,14 +3122,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-blancs-Geants/p/S2010100400116750000",
    "reason": "format-incoherent",
    "detail": "1,09 € pour 0.4 kg = 2,73 €/kg, mais l'enseigne affiche 4,54 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2010100400116760000",
-   "name": "Haricots cannellini",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-cannellini/p/S2010100400116760000",
-   "reason": "format-incoherent",
-   "detail": "1,39 € pour 0.4 kg = 3,47 €/kg, mais l'enseigne affiche 5,79 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4101,14 +4085,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2024050300353700000",
-   "name": "Safran Poudre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
-   "reason": "format-incoherent",
-   "detail": "3,29 € pour 0.0006 kg = 5483,33 €/kg, mais l'enseigne affiche 54,83 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2024053000771380000",
    "name": "Café Gold Pads",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Dosettes-compatibles-Senseo/Cafe-Gold-Pads/p/S2024053000771380000",
@@ -4449,7 +4425,7 @@
    "name": "Huile Avocado",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Avocado/p/S2024061900774890000",
    "reason": "prix-aberrant",
-   "detail": "20,76 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+   "detail": "20,76 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4457,7 +4433,7 @@
    "name": "Huile Cocos",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Cocos/p/S2024070300777470000",
    "reason": "prix-aberrant",
-   "detail": "27,92 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+   "detail": "27,92 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4465,7 +4441,7 @@
    "name": "Huile Bébé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Bebe/p/S2024090400788620000",
    "reason": "prix-aberrant",
-   "detail": "27,96 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+   "detail": "27,96 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4473,7 +4449,7 @@
    "name": "Marinade huile d'avocat Assaisonne bbq",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Marinade-huile-d-avocat-Assaisonne-bbq/p/S2024111200799000000",
    "reason": "prix-aberrant",
-   "detail": "20,79 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+   "detail": "20,79 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "aldi",
