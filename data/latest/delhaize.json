@@ -1,17 +1,17 @@
 {
  "chainId": "delhaize",
- "updatedAt": "2026-12-13T16:31:39.960Z",
+ "updatedAt": "2026-12-14T00:03:20.015Z",
  "lastRun": {
-  "urlsFound": 9656,
-  "pagesFetched": 3196,
-  "productsFound": 3195,
+  "urlsFound": 0,
+  "pagesFetched": 0,
+  "productsFound": 0,
   "pagesWithoutProduct": 0,
   "skippedDisallowed": 0,
-  "errors": 1,
+  "errors": 0,
   "blocked": false,
-  "complete": true,
-  "shard": "0/3",
-  "at": "2026-12-13T16:31:39.960Z"
+  "complete": false,
+  "shard": "1/3",
+  "at": "2026-12-14T00:03:20.015Z"
  },
  "offers": [
   {
@@ -2394,21 +2394,6 @@
    },
    "observedAt": "2026-12-13T15:35:18.465Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Confitures/Confiture-Fraise/p/F1997102100153400000",
-   "category": "Confitures"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F1997102100155000000",
-   "name": "Confiture Framboise",
-   "brand": "Materne",
-   "size": {
-    "amount": 0.215,
-    "unit": "kg"
-   },
-   "sizeText": "215 g",
-   "price": 4.85,
-   "observedAt": "2026-11-29T18:46:06.900Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Confitures/Confiture-Framboise/p/F1997102100155000000",
    "category": "Confitures"
   },
   {
@@ -41820,24 +41805,6 @@
    "observedAt": "2026-12-13T06:46:12.058Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/Mivieux-Tranches-Frais-emballe/p/F2024022100131830000",
    "category": "Gouda"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024022300131880000",
-   "name": "Jambon Italien Truffe",
-   "brand": "Devodier",
-   "size": {
-    "amount": 0.07,
-    "unit": "kg"
-   },
-   "price": 5.19,
-   "shownUnitPrice": {
-    "value": 74.14,
-    "unit": "kg"
-   },
-   "observedAt": "2026-11-29T19:38:51.899Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Charcuterie-gamme-authentique/Jambons-crus-et-fumes/Jambon-Italien-Truffe/p/F2024022300131880000",
-   "category": "Jambons crus et fumés"
   },
   {
    "chainId": "delhaize",
@@ -98820,25 +98787,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2017091104176250000",
-   "name": "Tomates Entières Pelées",
-   "brand": "Delhaize",
-   "size": {
-    "amount": 0.8,
-    "unit": "kg"
-   },
-   "sizeText": "800g",
-   "price": 1.49,
-   "shownUnitPrice": {
-    "value": 1.86,
-    "unit": "kg"
-   },
-   "observedAt": "2026-11-29T19:37:28.270Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Tomates-pelees-en-conserve/Tomates-Entieres-Pelees/p/S2017091104176250000",
-   "category": "Tomates pelées en conserve"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2017091204176260000",
    "name": "Asperges Vertes",
    "brand": "Delhaize",
@@ -99679,16 +99627,6 @@
    "observedAt": "2026-12-13T01:22:49.268Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Croquettes/Croquettes-Fromage-4p/p/S2017122101373760000",
    "category": "Croquettes"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2017122800920940000",
-   "name": "Pétillant Lemon PET",
-   "brand": "Fuze Tea",
-   "price": 4.99,
-   "observedAt": "2026-11-29T19:22:05.113Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Iced-tea/Iced-tea-petillants/Petillant-Lemon-PET/p/S2017122800920940000",
-   "category": "Iced tea pétillants"
   },
   {
    "chainId": "delhaize",
@@ -108479,25 +108417,6 @@
    "observedAt": "2026-12-13T07:21:24.616Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Ketchup/Ketchup-Tomates-50-sucre-et-sel/p/S2019080800289640000",
    "category": "Ketchup"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2019080800289950000",
-   "name": "Pâtes Spaghetti Complet Epeautre",
-   "brand": "Delhaize",
-   "size": {
-    "amount": 0.5,
-    "unit": "kg"
-   },
-   "sizeText": "500g",
-   "price": 2.89,
-   "shownUnitPrice": {
-    "value": 5.78,
-    "unit": "kg"
-   },
-   "observedAt": "2026-11-29T23:51:31.325Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-riche-en-fibre/Pates-Spaghetti-Complet-Epeautre/p/S2019080800289950000",
-   "category": "Pâtes riche en fibre"
   },
   {
    "chainId": "delhaize",
@@ -156405,25 +156324,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025042400853050000",
-   "name": "Asian Snack Box",
-   "brand": "Delhaize",
-   "size": {
-    "amount": 0.4,
-    "unit": "kg"
-   },
-   "sizeText": "400g",
-   "price": 9.75,
-   "shownUnitPrice": {
-    "value": 24.38,
-    "unit": "kg"
-   },
-   "observedAt": "2026-11-29T17:28:22.062Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Nourriture-du-monde/Asian-Snack-Box/p/S2025042400853050000",
-   "category": "Plats surgelés"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025042500854360000",
    "name": "Céréales Noix & Grains",
    "brand": "Quaker",
@@ -159746,24 +159646,6 @@
    "observedAt": "2026-12-13T14:29:30.310Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Asiatique/Japon/Ramen-Boeuf/p/S2025070200876410000",
    "category": "Japon"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2025070200876420000",
-   "name": "Sauce Bulgogi",
-   "brand": "Tanoshi",
-   "size": {
-    "amount": 0.225,
-    "unit": "l"
-   },
-   "price": 5.49,
-   "shownUnitPrice": {
-    "value": 24.4,
-    "unit": "l"
-   },
-   "observedAt": "2026-11-29T19:42:53.374Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Asiatique/Coree/Sauce-Bulgogi/p/S2025070200876420000",
-   "category": "Corée"
   },
   {
    "chainId": "delhaize",
@@ -173274,25 +173156,6 @@
    "observedAt": "2026-12-13T02:22:49.790Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/A-rechauffer/Maggi-Ready-to-heat-sauce-miel-moutarde/p/S2026040300952940000",
    "category": "A réchauffer"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2026040300953080000",
-   "name": "Panettone Classico",
-   "brand": "Bauli",
-   "size": {
-    "amount": 0.7,
-    "unit": "kg"
-   },
-   "sizeText": "700 g",
-   "price": 9.99,
-   "shownUnitPrice": {
-    "value": 14.27,
-    "unit": "kg"
-   },
-   "observedAt": "2026-11-29T19:29:45.409Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-saisonniers/Panettone-Classico/p/S2026040300953080000",
-   "category": "Biscuits saisonniers"
   },
   {
    "chainId": "delhaize",
