@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-14T00:03:42.649Z",
- "checked": 12222,
- "rejectedCount": 596,
+ "generatedAt": "2026-12-14T09:05:09.969Z",
+ "checked": 12211,
+ "rejectedCount": 593,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1725,14 +1725,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072500142220000",
-   "name": "Carbonnade Extra maigre Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonnade-Extra-maigre-Boeuf-Belge/p/F2024072500142220000",
-   "reason": "format-incoherent",
-   "detail": "6,40 € pour 0.45 kg = 14,22 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
@@ -2413,14 +2405,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2026071500339750000",
-   "name": "Plateau de fête",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-de-fete/p/F2026071500339750000",
-   "reason": "format-incoherent",
-   "detail": "22,99 € pour 0.918 kg = 25,04 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2026071500339810000",
    "name": "Tomate Farcie",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Produits-de-fin-d-annee/Tomate-Farcie/p/F2026071500339810000",
@@ -2842,14 +2826,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Condiments/Cornichons/Cornichons-Aigres-doux/p/S2001061800012160000",
    "reason": "format-incoherent",
    "detail": "3,09 € pour 0.33 kg = 9,36 €/kg, mais l'enseigne affiche 16,70 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2001111400270200000",
-   "name": "Broccoli Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-nature-surgeles/Choux-surgeles/Broccoli-Bio/p/S2001111400270200000",
-   "reason": "format-incoherent",
-   "detail": "1,47 € pour 0.45 kg = 3,27 €/kg, mais l'enseigne affiche 3,68 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
