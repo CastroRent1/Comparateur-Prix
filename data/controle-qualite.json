@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-15T08:10:36.552Z",
- "checked": 12204,
- "rejectedCount": 603,
+ "generatedAt": "2026-12-15T15:17:03.673Z",
+ "checked": 12193,
+ "rejectedCount": 606,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1525,6 +1525,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024021600131520000",
+   "name": "OUDEND CASSANT BL 250G",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/OUDEND-CASSANT-BL-250G/p/F2024021600131520000",
+   "reason": "format-incoherent",
+   "detail": "7,37 € pour 0.187 kg = 39,41 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024021900131570000",
    "name": "Steak Irlandais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Irlandais/p/F2024021900131570000",
@@ -1593,7 +1601,7 @@
    "name": "Porc Longe Rôti",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Longe-Roti/p/F2024051300135390000",
    "reason": "format-incoherent",
-   "detail": "9,77 € pour 0.5 kg = 19,54 €/kg, mais l'enseigne affiche 13,95 €/kg → publié sans format"
+   "detail": "9,07 € pour 0.5 kg = 18,14 €/kg, mais l'enseigne affiche 12,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1961,7 +1969,7 @@
    "name": "Rôti Veau",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
    "reason": "format-incoherent",
-   "detail": "11,61 € pour 0.387 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
+   "detail": "11,61 € pour 0.4 kg = 29,02 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2122,6 +2130,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Agneau/Mignonettes-Agneau-Celtic/p/F2025022100154330000",
    "reason": "format-incoherent",
    "detail": "10,32 € pour 0.13 kg = 79,38 €/kg, mais l'enseigne affiche 58,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2025022100154340000",
+   "name": "Couronne Agneau Celtique",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Agneau/Couronne-Agneau-Celtique/p/F2025022100154340000",
+   "reason": "format-incoherent",
+   "detail": "18,40 € pour 0.35 kg = 52,57 €/kg, mais l'enseigne affiche 45,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3613,6 +3629,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2017112800011590000",
+   "name": "Topping Cupcake Chocolat",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Topping-Cupcake-Chocolat/p/S2017112800011590000",
+   "reason": "format-incoherent",
+   "detail": "1,39 € pour 0.14 kg = 9,93 €/kg, mais l'enseigne affiche 13,90 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2018030500033640000",
    "name": "Saucisse Vienne Maigre 400 g",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisse-Vienne-Maigre-400-g/p/S2018030500033640000",
@@ -4229,14 +4253,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025030400828410099",
-   "name": "Tomates Concentré",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Concentre-de-tomates-en-conserve/Tomates-Concentre/p/S2025030400828410099",
-   "reason": "format-incoherent",
-   "detail": "0,99 € pour 0.28 kg = 3,54 €/kg, mais l'enseigne affiche 4,71 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025050700860770099",
    "name": "Lentilles Beluga 0% Sel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Lentilles-en-conserve/Lentilles-Beluga-0-Sel/p/S2025050700860770099",
@@ -4266,6 +4282,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Infusion-Chamomile-Vanilla-Honey-BIO/p/S2025120300909300000",
    "reason": "format-incoherent",
    "detail": "6,29 € pour 0.032 kg = 196,56 €/kg, mais l'enseigne affiche 185,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2026010500918860000",
+   "name": "Café Lungo Dolce Gusto capsules",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Caps-Nescafe-Dolce-Gusto-et-compatibles-/Cafe-Lungo-Dolce-Gusto-capsules/p/S2026010500918860000",
+   "reason": "format-incoherent",
+   "detail": "5,99 € pour 0.112 kg = 53,48 €/kg, mais l'enseigne affiche 34,03 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4481,7 +4505,7 @@
    "name": "Huile Avocado",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Avocado/p/S2024061900774890000",
    "reason": "prix-aberrant",
-   "detail": "20,76 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "20,76 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4489,7 +4513,7 @@
    "name": "Huile Cocos",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Cocos/p/S2024070300777470000",
    "reason": "prix-aberrant",
-   "detail": "27,92 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "27,92 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4497,7 +4521,7 @@
    "name": "Huile Bébé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Bebe/p/S2024090400788620000",
    "reason": "prix-aberrant",
-   "detail": "27,96 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "27,96 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4505,7 +4529,7 @@
    "name": "Marinade huile d'avocat Assaisonne bbq",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Marinade-huile-d-avocat-Assaisonne-bbq/p/S2024111200799000000",
    "reason": "prix-aberrant",
-   "detail": "20,79 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "20,79 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "aldi",
