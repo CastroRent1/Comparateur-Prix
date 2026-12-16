@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-15T22:07:48.989Z",
- "checked": 12171,
- "rejectedCount": 606,
+ "generatedAt": "2026-12-16T06:44:14.871Z",
+ "checked": 12144,
+ "rejectedCount": 598,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -34,14 +34,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Filet-de-Cabillaud/p/F1981081100229000000",
    "reason": "format-incoherent",
    "detail": "10,23 € pour 0.25 kg = 40,92 €/kg, mais l'enseigne affiche 30,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F1981081100229600000",
-   "name": "Filet de plie",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-plie/p/F1981081100229600000",
-   "reason": "format-incoherent",
-   "detail": "6,82 € pour 0.14 kg = 48,71 €/kg, mais l'enseigne affiche 32,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -645,14 +637,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2017042800535600000",
-   "name": "Filet pur Iberico",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Filet-pur-Iberico/p/F2017042800535600000",
-   "reason": "format-incoherent",
-   "detail": "11,10 € pour 8.4 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2017042800538900000",
    "name": "Secreto Iberico",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Secreto-Iberico/p/F2017042800538900000",
@@ -786,14 +770,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Cuisses-Poulet-mais-Coqardenne/p/F2019021200031450000",
    "reason": "format-incoherent",
    "detail": "5,93 € pour 0.45 kg = 13,18 €/kg, mais l'enseigne affiche 10,79 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2019022500032460000",
-   "name": "Côtes Porc Iberico",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Cotes-Porc-Iberico/p/F2019022500032460000",
-   "reason": "format-incoherent",
-   "detail": "13,30 € pour 9.8 kg = 1,36 €/kg, mais l'enseigne affiche 37,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1098,14 +1074,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Jambon-Bio/p/F2020060900060140000",
    "reason": "format-incoherent",
    "detail": "4,80 € pour 0.127 kg = 37,80 €/kg, mais l'enseigne affiche 31,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2020060900060190000",
-   "name": "Bacon Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Bacon-Bio/p/F2020060900060190000",
-   "reason": "format-incoherent",
-   "detail": "5,70 € pour 0.175 kg = 32,57 €/kg, mais l'enseigne affiche 28,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1741,14 +1709,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072500142170000",
-   "name": "Steak Pelé Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Pele-Boeuf-Belge/p/F2024072500142170000",
-   "reason": "format-incoherent",
-   "detail": "6,05 € pour 0.2475 kg = 24,44 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
@@ -1913,7 +1873,7 @@
    "name": "Tomme de montagne Au lait cru de vache",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Tomme-de-montagne-Au-lait-cru-de-vache/p/F2024081900145460000",
    "reason": "format-incoherent",
-   "detail": "4,51 € pour 0.12 kg = 37,58 €/kg, mais l'enseigne affiche 24,49 €/kg → publié sans format"
+   "detail": "4,51 € pour 0.138 kg = 32,68 €/kg, mais l'enseigne affiche 24,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1946,22 +1906,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Maredsous/p/F2024082200145920000",
    "reason": "format-incoherent",
    "detail": "7,20 € pour 0.18 kg = 40,00 €/kg, mais l'enseigne affiche 29,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024082300146080000",
-   "name": "Vieux Brugge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
-   "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024091600147230000",
-   "name": "Chipolata Veau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
-   "reason": "format-incoherent",
-   "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2002,6 +1946,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Medaillon-Veau/p/F2024091600147470000",
    "reason": "format-incoherent",
    "detail": "8,03 € pour 0.247 kg = 32,51 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024091600147520000",
+   "name": "Brunir et servir Veau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Brunir-et-servir-Veau/p/F2024091600147520000",
+   "reason": "format-incoherent",
+   "detail": "9,28 € pour 0.256 kg = 36,25 €/kg, mais l'enseigne affiche 28,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2357,14 +2309,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2026060800337110000",
-   "name": "Civet de Marcassin",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Civet-de-Marcassin/p/F2026060800337110000",
-   "reason": "format-incoherent",
-   "detail": "14,00 € pour 0.4 kg = 35,00 €/kg, mais l'enseigne affiche 27,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2026060800337130000",
    "name": "Rôti de Marcassin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Roti-de-Marcassin/p/F2026060800337130000",
@@ -2486,7 +2430,7 @@
   {
    "chainId": "delhaize",
    "productKey": "F2026071500340120000",
-   "name": "Plateau junior",
+   "name": "Plateau Junior",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-Junior/p/F2026071500340120000",
    "reason": "format-incoherent",
    "detail": "6,16 € pour 0.3204 kg = 19,23 €/kg, mais l'enseigne affiche 16,65 €/kg → publié sans format"
@@ -2494,7 +2438,7 @@
   {
    "chainId": "delhaize",
    "productKey": "F2026071500340270000",
-   "name": "Plateau volaille",
+   "name": "Plateau Volaille",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-Volaille/p/F2026071500340270000",
    "reason": "format-incoherent",
    "detail": "10,63 € pour 0.504 kg = 21,09 €/kg, mais l'enseigne affiche 18,99 €/kg → publié sans format"
@@ -2625,7 +2569,7 @@
    "name": "Crabe Fancy Queen",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Crustaces-en-conserve/Crabe-Fancy-Queen/p/S1976080500133710000",
    "reason": "format-incoherent",
-   "detail": "12,89 € pour 0.18 kg = 71,61 €/kg, mais l'enseigne affiche 107,42 €/kg → publié sans format"
+   "detail": "9,55 € pour 0.18 kg = 53,06 €/kg, mais l'enseigne affiche 78,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3669,14 +3613,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2018120700136990000",
-   "name": "Mandarines Jus",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Mandarines-Jus/p/S2018120700136990000",
-   "reason": "format-incoherent",
-   "detail": "1,75 € pour 0.3 kg = 5,83 €/kg, mais l'enseigne affiche 10,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2018121400139310000",
    "name": "Demi-pêches Jus de raisin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Peches-en-conserve/Demi-peches-Jus-de-raisin/p/S2018121400139310000",
@@ -4005,14 +3941,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2022083000648830000",
-   "name": "Infusion Mighty Mint Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Epicerie-sucree/Petit-dejeuner/Infusion-Mighty-Mint-Bio/p/S2022083000648830000",
-   "reason": "format-incoherent",
-   "detail": "4,15 € pour 0.032 kg = 129,69 €/kg, mais l'enseigne affiche 92,22 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2022120200662960000",
    "name": "Céleris Coeurs",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Autres-legumes-en-conserve/Celeri-en-conserve/Celeris-Coeurs/p/S2022120200662960000",
@@ -4042,6 +3970,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Russian-Earl-Grey-20C/p/S2023071300714160000",
    "reason": "format-incoherent",
    "detail": "3,55 € pour 0.032 kg = 110,94 €/kg, mais l'enseigne affiche 104,41 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2023080100717290000",
+   "name": "Cerneaux de noix Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Noix-et-fruits-secs/Noix/Noix/Cerneaux-de-noix-Bio/p/S2023080100717290000",
+   "reason": "format-incoherent",
+   "detail": "2,15 € pour 0.4 kg = 5,37 €/kg, mais l'enseigne affiche 12,29 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4785,7 +4721,7 @@
    "name": "Risotto Truffe",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Truffe/p/S2026022300938670000",
    "reason": "prix-aberrant",
-   "detail": "36,95 €/kg contre une médiane de 6,78 €/kg (pates-riz/riz/kg)"
+   "detail": "36,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4793,7 +4729,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,78 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
