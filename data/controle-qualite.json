@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-16T14:39:18.696Z",
- "checked": 12153,
- "rejectedCount": 598,
+ "generatedAt": "2026-12-16T21:55:35.875Z",
+ "checked": 12155,
+ "rejectedCount": 597,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -637,6 +637,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2017042800535600000",
+   "name": "Filet pur Iberico",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Filet-pur-Iberico/p/F2017042800535600000",
+   "reason": "format-incoherent",
+   "detail": "11,10 € pour 8.4 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2017042800538900000",
    "name": "Secreto Iberico",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Secreto-Iberico/p/F2017042800538900000",
@@ -1085,6 +1093,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2020060900060190000",
+   "name": "Bacon Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Bacon-Bio/p/F2020060900060190000",
+   "reason": "format-incoherent",
+   "detail": "5,70 € pour 0.175 kg = 32,57 €/kg, mais l'enseigne affiche 28,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2020071600063150000",
    "name": "Scampi Diabolique",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Preparations-de-poisson-frais/Scampi-Diabolique/p/F2020071600063150000",
@@ -1362,14 +1378,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Chimay-Fromage-Trappiste/p/F2023051000120640000",
    "reason": "format-incoherent",
    "detail": "5,40 € pour 0.15 kg = 36,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2023061400121880000",
-   "name": "Steak thon Ecopack",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Autres-poissons/Steak-thon-Ecopack/p/F2023061400121880000",
-   "reason": "format-incoherent",
-   "detail": "13,65 € pour 0.34 kg = 40,15 €/kg, mais l'enseigne affiche 34,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1765,14 +1773,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072600142860000",
-   "name": "Rumsteak Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rumsteak-Boeuf-Belge/p/F2024072600142860000",
-   "reason": "format-incoherent",
-   "detail": "5,00 € pour 0.18 kg = 27,78 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024073000143540000",
    "name": "Carbonnade de boeuf Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonnade-de-boeuf-Bio/p/F2024073000143540000",
@@ -1930,6 +1930,22 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Maredsous/p/F2024082200145920000",
    "reason": "format-incoherent",
    "detail": "7,20 € pour 0.18 kg = 40,00 €/kg, mais l'enseigne affiche 29,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024082300146080000",
+   "name": "Vieux Brugge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024091600147230000",
+   "name": "Chipolata Veau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
+   "reason": "format-incoherent",
+   "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2213,14 +2229,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2025072800160820000",
-   "name": "Piccoli Truffe Champignon",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs/Aperitifs-chauds/Piccoli-Truffe-Champignon/p/F2025072800160820000",
-   "reason": "format-incoherent",
-   "detail": "5,99 € pour 0.18 kg = 33,28 €/kg, mais l'enseigne affiche 24,96 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2025081400161770000",
    "name": "Fuet Trufa",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Saucissons-secs/Saucissons-espagnols/Fuet-Trufa/p/F2025081400161770000",
@@ -2322,6 +2330,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Poulet-Ailes-Coqardenne/p/F2026060500337020000",
    "reason": "format-incoherent",
    "detail": "4,97 € pour 0.55 kg = 9,04 €/kg, mais l'enseigne affiche 8,29 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026060800337110000",
+   "name": "Civet de Marcassin",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Civet-de-Marcassin/p/F2026060800337110000",
+   "reason": "format-incoherent",
+   "detail": "14,00 € pour 0.4 kg = 35,00 €/kg, mais l'enseigne affiche 27,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3045,14 +3061,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2008100100112930000",
-   "name": "Haricots verts Extra fins",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fins/p/S2008100100112930000",
-   "reason": "format-incoherent",
-   "detail": "3,45 € pour 0.34 kg = 10,15 €/kg, mais l'enseigne affiche 19,17 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2008102200112050000",
    "name": "Carottes Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Carottes-en-conserve/Carottes-Bio/p/S2008102200112050000",
@@ -3258,14 +3266,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-coupes-en-conserve/Haricots-Coupes/p/S2013080900112040000",
    "reason": "format-incoherent",
    "detail": "1,39 € pour 0.34 kg = 4,09 €/kg, mais l'enseigne affiche 8,18 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2014042900127350000",
-   "name": "Maquereaux grillés Huile d'Olive",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Maquereau-en-conserve/Maquereaux-grilles-Huile-d-Olive/p/S2014042900127350000",
-   "reason": "format-incoherent",
-   "detail": "4,75 € pour 0.12 kg = 39,58 €/kg, mais l'enseigne affiche 28,11 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4082,14 +4082,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Tartinables/Pates-a-tartiner/Pate-a-tartiner-Duo-Blanc-and-noisettes/p/S2024050200344300000",
    "reason": "format-incoherent",
    "detail": "2,75 € pour 0.4 kg = 6,88 €/kg, mais l'enseigne affiche 3,67 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2024050300353300000",
-   "name": "Epice Safran Filament",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Epice-Safran-Filament/p/S2024050300353300000",
-   "reason": "format-incoherent",
-   "detail": "6,25 € pour 0.001 kg = 6250,00 €/kg, mais l'enseigne affiche 12500,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
