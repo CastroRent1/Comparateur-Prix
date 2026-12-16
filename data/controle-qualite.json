@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-16T10:31:44.179Z",
- "checked": 12142,
- "rejectedCount": 599,
+ "generatedAt": "2026-12-16T14:39:18.696Z",
+ "checked": 12153,
+ "rejectedCount": 598,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -746,6 +746,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-fumes/Maquereau/Filet-de-maquereau-Fume-Nature/p/F2018112700027120000",
    "reason": "format-incoherent",
    "detail": "4,70 € pour 0.17 kg = 27,65 €/kg, mais l'enseigne affiche 23,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2019011500029150000",
+   "name": "Ananas",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Fruit-snacks/Ananas/p/F2019011500029150000",
+   "reason": "format-incoherent",
+   "detail": "4,00 € pour 0.35 kg = 11,43 €/kg, mais l'enseigne affiche 12,31 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1737,7 +1745,7 @@
    "name": "Filet Pur Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Boeuf-Belge/p/F2024072500142570000",
    "reason": "format-incoherent",
-   "detail": "9,90 € pour 0.198 kg = 50,00 €/kg, mais l'enseigne affiche 44,99 €/kg → publié sans format"
+   "detail": "13,50 € pour 0.198 kg = 68,18 €/kg, mais l'enseigne affiche 44,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1906,14 +1914,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
    "reason": "format-incoherent",
    "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024082200145820000",
-   "name": "Fromage Corsendonk Belge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
-   "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2097,7 +2097,7 @@
    "name": "Mignonettes Agneau Celtic",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Agneau/Mignonettes-Agneau-Celtic/p/F2025022100154330000",
    "reason": "format-incoherent",
-   "detail": "9,29 € pour 0.13 kg = 71,46 €/kg, mais l'enseigne affiche 53,09 €/kg → publié sans format"
+   "detail": "10,32 € pour 0.13 kg = 79,38 €/kg, mais l'enseigne affiche 58,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4093,14 +4093,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2024050300353700000",
-   "name": "Safran Poudre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
-   "reason": "format-incoherent",
-   "detail": "3,29 € pour 0.0006 kg = 5483,33 €/kg, mais l'enseigne affiche 54,83 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2024053000771380000",
    "name": "Café Gold Pads",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Dosettes-compatibles-Senseo/Cafe-Gold-Pads/p/S2024053000771380000",
@@ -4146,6 +4138,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisses-Francfort/p/S2024092000790990000",
    "reason": "format-incoherent",
    "detail": "2,95 € pour 0.55 kg = 5,36 €/kg, mais l'enseigne affiche 11,80 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2024110800798570000",
+   "name": "Café Colombie Caps",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Caps-compatible-Nespresso/Cafe-Colombie-Caps/p/S2024110800798570000",
+   "reason": "format-incoherent",
+   "detail": "5,65 € pour 0.1 kg = 56,50 €/kg, mais l'enseigne affiche 22,60 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4218,14 +4218,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Africain/Moambe-Praise-Palm-Cream/p/S2025062700875590000",
    "reason": "format-incoherent",
    "detail": "5,19 € pour 0.73 kg = 7,11 €/kg, mais l'enseigne affiche 6,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2025120300909300000",
-   "name": "Infusion Chamomile Vanilla Honey BIO",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Infusion-Chamomile-Vanilla-Honey-BIO/p/S2025120300909300000",
-   "reason": "format-incoherent",
-   "detail": "6,29 € pour 0.032 kg = 196,56 €/kg, mais l'enseigne affiche 185,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4769,7 +4761,7 @@
    "name": "Tablettes édulcorantes",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Tablettes-edulcorantes/p/S1989011100151600000",
    "reason": "prix-aberrant",
-   "detail": "225,49 €/kg contre une médiane de 35,00 €/kg (farine-sucre/edulcorant/kg)"
+   "detail": "225,49 €/kg contre une médiane de 34,10 €/kg (farine-sucre/edulcorant/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4777,7 +4769,7 @@
    "name": "Tabl. édulcorantes Recharge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Tabl-edulcorantes-Recharge-/p/S2011112100151590099",
    "reason": "prix-aberrant",
-   "detail": "171,57 €/kg contre une médiane de 35,00 €/kg (farine-sucre/edulcorant/kg)"
+   "detail": "171,57 €/kg contre une médiane de 34,10 €/kg (farine-sucre/edulcorant/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4785,7 +4777,7 @@
    "name": "Edulcorants Stevia Comprimés",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Edulcorants-Stevia-Comprimes/p/S2022060800630660000",
    "reason": "prix-aberrant",
-   "detail": "580,88 €/kg contre une médiane de 35,00 €/kg (farine-sucre/edulcorant/kg)"
+   "detail": "580,88 €/kg contre une médiane de 34,10 €/kg (farine-sucre/edulcorant/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4793,7 +4785,7 @@
    "name": "Edulcorant Stevia Pastilles",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Edulcorant-Stevia-Pastilles/p/S2023020700680040000",
    "reason": "prix-aberrant",
-   "detail": "299,38 €/kg contre une médiane de 35,00 €/kg (farine-sucre/edulcorant/kg)"
+   "detail": "299,38 €/kg contre une médiane de 34,10 €/kg (farine-sucre/edulcorant/kg)"
   }
  ]
 }
