@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-16T06:44:14.871Z",
- "checked": 12144,
- "rejectedCount": 598,
+ "generatedAt": "2026-12-16T10:31:44.179Z",
+ "checked": 12142,
+ "rejectedCount": 599,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1173,6 +1173,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2021061000082060000",
+   "name": "Langoustines Cuites",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Langoustines-Cuites/p/F2021061000082060000",
+   "reason": "format-incoherent",
+   "detail": "5,77 € pour 0.2 kg = 28,85 €/kg, mais l'enseigne affiche 34,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2021080900085310000",
    "name": "Fuet de Vic",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Saucissons-secs/Saucissons-espagnols/Fuet-de-Vic/p/F2021080900085310000",
@@ -1709,6 +1717,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024072500142220000",
+   "name": "Carbonnade Extra maigre Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonnade-Extra-maigre-Boeuf-Belge/p/F2024072500142220000",
+   "reason": "format-incoherent",
+   "detail": "6,40 € pour 0.45 kg = 14,22 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
@@ -1794,6 +1810,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Hachis-Boeuf-Epice-Bio/p/F2024073100143840000",
    "reason": "format-incoherent",
    "detail": "7,70 € pour 0.225 kg = 34,22 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024080100143950000",
+   "name": "Steak Maître d'hotel Boeuf",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Maitre-d-hotel-Boeuf/p/F2024080100143950000",
+   "reason": "format-incoherent",
+   "detail": "5,35 € pour 0.18 kg = 29,72 €/kg, mais l'enseigne affiche 25,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1913,7 +1937,7 @@
    "name": "Rôti Veau",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
    "reason": "format-incoherent",
-   "detail": "11,61 € pour 0.4 kg = 29,02 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
+   "detail": "11,61 € pour 0.387 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2146,14 +2170,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Alternatives-vegetales/Alternative-vegetale-yaourt-Vanille/p/F2025062700159380000",
    "reason": "format-incoherent",
    "detail": "2,99 € pour 0.496 kg = 6,03 €/kg, mais l'enseigne affiche 6,50 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2025071600160180000",
-   "name": "Dessert Mousse Noix de coco Chocolat",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
-   "reason": "format-incoherent",
-   "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2394,6 +2410,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-Gourmet/p/F2026071300339480000",
    "reason": "format-incoherent",
    "detail": "15,94 € pour 0.615 kg = 25,92 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026071500339750000",
+   "name": "Plateau de fête",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-de-fete/p/F2026071500339750000",
+   "reason": "format-incoherent",
+   "detail": "22,99 € pour 0.918 kg = 25,04 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3373,14 +3397,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2015072200380720000",
-   "name": "Thé Vert Gingembre Sachets",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Gingembre-Sachets/p/S2015072200380720000",
-   "reason": "format-incoherent",
-   "detail": "0,56 € pour 0.03 kg = 18,67 €/kg, mais l'enseigne affiche 16,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2015081000384620000",
    "name": "Haricots verts Extra fin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fin/p/S2015081000384620000",
@@ -4213,14 +4229,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2026010500918860000",
-   "name": "Café Lungo Dolce Gusto capsules",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Caps-Nescafe-Dolce-Gusto-et-compatibles-/Cafe-Lungo-Dolce-Gusto-capsules/p/S2026010500918860000",
-   "reason": "format-incoherent",
-   "detail": "5,99 € pour 0.112 kg = 53,48 €/kg, mais l'enseigne affiche 34,03 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2026012300926830000",
    "name": "Tisane Camomille dorée",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Tisane-Camomille-doree/p/S2026012300926830000",
@@ -4473,7 +4481,7 @@
    "name": "Bombe dessert, 2 pcs",
    "sourceUrl": "https://www.aldi.be/fr/product/bombe-dessert-2-pcs-3015210.html",
    "reason": "prix-aberrant",
-   "detail": "37,42 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "37,42 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4481,7 +4489,7 @@
    "name": "Mousse Chocolat ancien",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Mousse-Chocolat-ancien/p/F2013051600146400000",
    "reason": "prix-aberrant",
-   "detail": "31,90 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "31,90 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4489,7 +4497,7 @@
    "name": "Dessert Mousse Chocolat noir",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Dessert-Mousse-Chocolat-noir/p/F2025061800158810000",
    "reason": "prix-aberrant",
-   "detail": "36,27 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "36,27 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "aldi",
