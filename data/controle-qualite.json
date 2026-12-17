@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T01:40:29.124Z",
- "checked": 12155,
+ "generatedAt": "2026-12-17T08:24:04.423Z",
+ "checked": 12158,
  "rejectedCount": 597,
  "rejected": [
   {
@@ -10,14 +10,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Autres-poissons/Truite-Ardennes/p/F1981081100228000000",
    "reason": "format-incoherent",
    "detail": "6,16 € pour 0.18 kg = 34,22 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F1981081100228200000",
-   "name": "Sole 4/5 Mer du Nord",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Sole-4-5-Mer-du-Nord/p/F1981081100228200000",
-   "reason": "format-incoherent",
-   "detail": "8,67 € pour 0.15 kg = 57,80 €/kg, mais l'enseigne affiche 50,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -645,6 +637,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2017042800537900000",
+   "name": "Medaillon Iberico",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Medaillon-Iberico/p/F2017042800537900000",
+   "reason": "format-incoherent",
+   "detail": "8,88 € pour 6.72 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2017042800538900000",
    "name": "Secreto Iberico",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Secreto-Iberico/p/F2017042800538900000",
@@ -754,14 +754,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-fumes/Maquereau/Filet-de-maquereau-Fume-Nature/p/F2018112700027120000",
    "reason": "format-incoherent",
    "detail": "4,70 € pour 0.17 kg = 27,65 €/kg, mais l'enseigne affiche 23,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2019011500029150000",
-   "name": "Ananas",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Fruit-snacks/Ananas/p/F2019011500029150000",
-   "reason": "format-incoherent",
-   "detail": "4,00 € pour 0.35 kg = 11,43 €/kg, mais l'enseigne affiche 12,31 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1745,7 +1737,7 @@
    "name": "Filet Pur Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Boeuf-Belge/p/F2024072500142570000",
    "reason": "format-incoherent",
-   "detail": "13,50 € pour 0.198 kg = 68,18 €/kg, mais l'enseigne affiche 44,99 €/kg → publié sans format"
+   "detail": "9,90 € pour 0.198 kg = 50,00 €/kg, mais l'enseigne affiche 44,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1906,6 +1898,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
    "reason": "format-incoherent",
    "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024082200145820000",
+   "name": "Fromage Corsendonk Belge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2293,6 +2293,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2026051300319520000",
+   "name": "Pétoncles Nature",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Autres-fruits-de-mer-et-crustaces/Petoncles-Nature/p/F2026051300319520000",
+   "reason": "format-incoherent",
+   "detail": "4,44 € pour 0.1 kg = 44,40 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2026052100335870000",
    "name": "Filet de cuisse Coucou de Malines",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-de-cuisse-Coucou-de-Malines/p/F2026052100335870000",
@@ -2538,14 +2546,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/Gouda-Jeune-Bloc/p/F2026081700342480000",
    "reason": "format-incoherent",
    "detail": "3,56 € pour 0.248 kg = 14,35 €/kg, mais l'enseigne affiche 10,79 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026081800342570000",
-   "name": "Oudendijk Jeune Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/Oudendijk-Jeune-Bloc/p/F2026081800342570000",
-   "reason": "format-incoherent",
-   "detail": "5,12 € pour 0.187 kg = 27,38 €/kg, mais l'enseigne affiche 20,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4093,6 +4093,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024050300353700000",
+   "name": "Safran Poudre",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
+   "reason": "format-incoherent",
+   "detail": "3,29 € pour 0.0006 kg = 5483,33 €/kg, mais l'enseigne affiche 54,83 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2024053000771380000",
    "name": "Café Gold Pads",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Dosettes-compatibles-Senseo/Cafe-Gold-Pads/p/S2024053000771380000",
@@ -4266,14 +4274,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Caps-Nescafe-Dolce-Gusto-et-compatibles-/Cafe-Lungo-Dolce-Gusto-Caps/p/S2026022400938790000",
    "reason": "format-incoherent",
    "detail": "3,99 € pour 0.078 kg = 51,15 €/kg, mais l'enseigne affiche 47,50 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2026033000950760000",
-   "name": "Chocolat Selection Vintage box",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Chocolats-saisonniers/Chocolats-de-Noel-and-Nouvel-An/Chocolat-Selection-Vintage-box/p/S2026033000950760000",
-   "reason": "format-incoherent",
-   "detail": "4,05 € pour 0.295 kg = 13,73 €/kg, mais l'enseigne affiche 20,25 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4737,7 +4737,7 @@
    "name": "Protein snack Noix de coco",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Protein-snack-Noix-de-coco/p/F2024022600131970000",
    "reason": "prix-aberrant",
-   "detail": "41,25 €/kg contre une médiane de 6,30 €/kg (yaourts/vegetal/kg)"
+   "detail": "41,25 €/kg contre une médiane de 6,14 €/kg (yaourts/vegetal/kg)"
   },
   {
    "chainId": "delhaize",
