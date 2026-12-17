@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-17T17:25:39.862Z",
- "checked": 12157,
- "rejectedCount": 600,
+ "generatedAt": "2026-12-17T22:46:44.989Z",
+ "checked": 12166,
+ "rejectedCount": 598,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1821,14 +1821,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024080100143950000",
-   "name": "Steak Maître d'hotel Boeuf",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Maitre-d-hotel-Boeuf/p/F2024080100143950000",
-   "reason": "format-incoherent",
-   "detail": "5,35 € pour 0.18 kg = 29,72 €/kg, mais l'enseigne affiche 25,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024080100144070000",
    "name": "Burger Boeuf Epicé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Burger-Boeuf-Epice/p/F2024080100144070000",
@@ -1954,6 +1946,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
    "reason": "format-incoherent",
    "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024091600147290000",
+   "name": "Rôti Veau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
+   "reason": "format-incoherent",
+   "detail": "11,61 € pour 0.387 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4090,22 +4090,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Lentilles-en-conserve/Lentilles/p/S2024020200750420000",
    "reason": "format-incoherent",
    "detail": "0,64 € pour 0.4 kg = 1,60 €/kg, mais l'enseigne affiche 2,42 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2024021900753930000",
-   "name": "Bonbons Happy Cherries",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-acidules/Bonbons-Happy-Cherries/p/S2024021900753930000",
-   "reason": "format-incoherent",
-   "detail": "1,18 € pour 0.07 kg = 16,86 €/kg, mais l'enseigne affiche 8,43 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2024022100754520000",
-   "name": "Bonbons Grenouilles",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Bonbons/Bonbons-Sucres/Bonbons-Grenouilles/p/S2024022100754520000",
-   "reason": "format-incoherent",
-   "detail": "1,18 € pour 0.075 kg = 15,73 €/kg, mais l'enseigne affiche 7,86 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
