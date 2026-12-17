@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-17T08:24:04.423Z",
- "checked": 12158,
- "rejectedCount": 597,
+ "generatedAt": "2026-12-17T17:25:39.862Z",
+ "checked": 12157,
+ "rejectedCount": 600,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -629,14 +629,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2017042800535600000",
-   "name": "Filet pur Iberico",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Filet-pur-Iberico/p/F2017042800535600000",
-   "reason": "format-incoherent",
-   "detail": "11,10 € pour 8.4 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2017042800537900000",
    "name": "Medaillon Iberico",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Medaillon-Iberico/p/F2017042800537900000",
@@ -1042,6 +1034,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/ETIVAZ-AOP-14-MONTHS/p/F2019091100044360000",
    "reason": "format-incoherent",
    "detail": "2,49 € pour 0.2 kg = 12,45 €/kg, mais l'enseigne affiche 15,56 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2019092400045000000",
+   "name": "Gourmet Classique",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Preparations-de-poisson-frais/Gourmet-Classique/p/F2019092400045000000",
+   "reason": "format-incoherent",
+   "detail": "21,59 € pour 0.56 kg = 38,55 €/kg, mais l'enseigne affiche 35,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1725,6 +1725,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024072500142170000",
+   "name": "Steak Pelé Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Pele-Boeuf-Belge/p/F2024072500142170000",
+   "reason": "format-incoherent",
+   "detail": "6,05 € pour 0.2475 kg = 24,44 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
@@ -1754,6 +1762,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Chateaubriand-Boeuf-Belge/p/F2024072500142830000",
    "reason": "format-incoherent",
    "detail": "7,95 € pour 0.18 kg = 44,17 €/kg, mais l'enseigne affiche 26,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024072600142860000",
+   "name": "Rumsteak Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rumsteak-Boeuf-Belge/p/F2024072600142860000",
+   "reason": "format-incoherent",
+   "detail": "5,00 € pour 0.18 kg = 27,78 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1970,14 +1986,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Medaillon-Veau/p/F2024091600147470000",
    "reason": "format-incoherent",
    "detail": "8,03 € pour 0.247 kg = 32,51 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024091600147520000",
-   "name": "Brunir et servir Veau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Brunir-et-servir-Veau/p/F2024091600147520000",
-   "reason": "format-incoherent",
-   "detail": "9,28 € pour 0.256 kg = 36,25 €/kg, mais l'enseigne affiche 28,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2601,7 +2609,7 @@
    "name": "Crabe Fancy Queen",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Crustaces-en-conserve/Crabe-Fancy-Queen/p/S1976080500133710000",
    "reason": "format-incoherent",
-   "detail": "9,55 € pour 0.18 kg = 53,06 €/kg, mais l'enseigne affiche 78,93 €/kg → publié sans format"
+   "detail": "12,89 € pour 0.18 kg = 71,61 €/kg, mais l'enseigne affiche 107,42 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3058,6 +3066,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Loempia/Mini-Loempias-vegetariens/p/S2008091200278650000",
    "reason": "format-incoherent",
    "detail": "11,55 € pour 0.41 kg = 28,17 €/kg, mais l'enseigne affiche 32,08 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2008100100112930000",
+   "name": "Haricots verts Extra fins",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fins/p/S2008100100112930000",
+   "reason": "format-incoherent",
+   "detail": "3,45 € pour 0.34 kg = 10,15 €/kg, mais l'enseigne affiche 19,17 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3714,6 +3730,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Peches-en-conserve/Peches-Bio/p/S2019051700254520000",
    "reason": "format-incoherent",
    "detail": "3,65 € pour 0.35 kg = 10,43 €/kg, mais l'enseigne affiche 19,21 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2019052300256690000",
+   "name": "Chocolat Mini Bouchée Noir",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Chocolats-saisonniers/Chocolats-de-Noel-and-Nouvel-An/Chocolat-Mini-Bouchee-Noir/p/S2019052300256690000",
+   "reason": "format-incoherent",
+   "detail": "4,05 € pour 0.158 kg = 25,63 €/kg, mais l'enseigne affiche 20,25 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4737,7 +4761,7 @@
    "name": "Protein snack Noix de coco",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-proteine/Protein-snack-Noix-de-coco/p/F2024022600131970000",
    "reason": "prix-aberrant",
-   "detail": "41,25 €/kg contre une médiane de 6,14 €/kg (yaourts/vegetal/kg)"
+   "detail": "41,25 €/kg contre une médiane de 5,98 €/kg (yaourts/vegetal/kg)"
   },
   {
    "chainId": "delhaize",
