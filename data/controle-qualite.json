@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T07:54:01.903Z",
- "checked": 12189,
- "rejectedCount": 599,
+ "generatedAt": "2026-12-18T17:25:51.772Z",
+ "checked": 12193,
+ "rejectedCount": 604,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -253,6 +253,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2005100400249700000",
+   "name": "Filet de sole",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-sole/p/F2005100400249700000",
+   "reason": "format-incoherent",
+   "detail": "11,84 € pour 0.125 kg = 94,72 €/kg, mais l'enseigne affiche 73,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2007062700176300000",
    "name": "Mozzarella Boule",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Ricotta-mascarpone-feta-et-mozzarella/Feta-et-mozzarella/Mozzarella-Boule/p/F2007062700176300000",
@@ -266,14 +274,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Ricotta-mascarpone-feta-et-mozzarella/Feta-et-mozzarella/Mozzarella-Mini-boules/p/F2008031900760600000",
    "reason": "format-incoherent",
    "detail": "2,35 € pour 0.26 kg = 9,04 €/kg, mais l'enseigne affiche 15,67 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2008040900263420000",
-   "name": "Dos d'églefin",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Dos-d-eglefin/p/F2008040900263420000",
-   "reason": "format-incoherent",
-   "detail": "7,74 € pour 0.16 kg = 48,38 €/kg, mais l'enseigne affiche 35,19 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -697,7 +697,7 @@
    "name": "Homard Cuit",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Homard-Cuit/p/F2017101300009720000",
    "reason": "format-incoherent",
-   "detail": "45,49 € pour 0.6 kg = 75,82 €/kg, mais l'enseigne affiche 64,99 €/kg → publié sans format"
+   "detail": "52,49 € pour 0.6 kg = 87,48 €/kg, mais l'enseigne affiche 74,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1925,6 +1925,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024082200145880000",
+   "name": "Reblochon",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Reblochon/p/F2024082200145880000",
+   "reason": "format-incoherent",
+   "detail": "5,63 € pour 0.184 kg = 30,60 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024082200145910000",
    "name": "Gouda de chèvre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Fromages-de-brebis-et-de-chevre/Gouda-de-chevre/p/F2024082200145910000",
@@ -2253,6 +2261,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2025082000161990000",
+   "name": "Demi-homard Beurre aux herbes",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Demi-homard-Beurre-aux-herbes/p/F2025082000161990000",
+   "reason": "format-incoherent",
+   "detail": "22,50 € pour 0.27 kg = 83,33 €/kg, mais l'enseigne affiche 74,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2025093000163370000",
    "name": "Mini Kit Cannolo Siciliano",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/M-dit-rann-en/Italie/Mini-Kit-Cannolo-Siciliano/p/F2025093000163370000",
@@ -2314,6 +2330,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Poulet-Cuisses/p/F2026033000252370000",
    "reason": "format-incoherent",
    "detail": "3,68 € pour 0.44 kg = 8,36 €/kg, mais l'enseigne affiche 6,69 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026050800308370000",
+   "name": "Noix de Saint-Jacques Marinées",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Autres-fruits-de-mer-et-crustaces/Noix-de-Saint-Jacques-Marinees/p/F2026050800308370000",
+   "reason": "format-incoherent",
+   "detail": "15,51 € pour 0.16 kg = 96,94 €/kg, mais l'enseigne affiche 65,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2770,6 +2794,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Poires-Demi-Jus-Boite/p/S1993060700104080000",
    "reason": "format-incoherent",
    "detail": "1,88 € pour 0.412 kg = 4,56 €/kg, mais l'enseigne affiche 8,36 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S1994070500106220000",
+   "name": "Raisins Sans pépins Sirop léger Boîte",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Raisins-Sans-pepins-Sirop-leger-Boite/p/S1994070500106220000",
+   "reason": "format-incoherent",
+   "detail": "3,49 € pour 0.411 kg = 8,49 €/kg, mais l'enseigne affiche 15,86 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3437,6 +3469,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2015080408190190000",
+   "name": "Sandwiches Beurre",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Sandwiches/Sandwiches-Beurre/p/S2015080408190190000",
+   "reason": "format-incoherent",
+   "detail": "1,29 € pour 0.36 kg = 3,58 €/kg, mais l'enseigne affiche 7,17 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2015081000384620000",
    "name": "Haricots verts Extra fin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fin/p/S2015081000384620000",
@@ -3997,6 +4037,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2022083000648830000",
+   "name": "Infusion Mighty Mint Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Epicerie-sucree/Petit-dejeuner/Infusion-Mighty-Mint-Bio/p/S2022083000648830000",
+   "reason": "format-incoherent",
+   "detail": "4,15 € pour 0.032 kg = 129,69 €/kg, mais l'enseigne affiche 92,22 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2022120200662960000",
    "name": "Céleris Coeurs",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Autres-legumes-en-conserve/Celeri-en-conserve/Celeris-Coeurs/p/S2022120200662960000",
@@ -4186,14 +4234,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricot-Noir/p/S2024112100803670000",
    "reason": "format-incoherent",
    "detail": "0,95 € pour 0.4 kg = 2,37 €/kg, mais l'enseigne affiche 3,58 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2025010800816650000",
-   "name": "Artichauts grillés Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Artichauts-grilles-Bio/p/S2025010800816650000",
-   "reason": "format-incoherent",
-   "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4761,7 +4801,7 @@
    "name": "Thé Matcha Poudre Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Matcha-Poudre-Bio/p/S2025010800816790000",
    "reason": "prix-aberrant",
-   "detail": "499,17 €/kg contre une médiane de 118,57 €/kg (cafe/the/kg)"
+   "detail": "499,17 €/kg contre une médiane de 117,91 €/kg (cafe/the/kg)"
   },
   {
    "chainId": "delhaize",
