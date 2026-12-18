@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-17T22:46:44.989Z",
- "checked": 12166,
- "rejectedCount": 598,
+ "generatedAt": "2026-12-18T07:54:01.903Z",
+ "checked": 12189,
+ "rejectedCount": 599,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -194,6 +194,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Haches/Hachis-Agneau-Sans-epices/p/F2000051100509600000",
    "reason": "format-incoherent",
    "detail": "6,46 € pour 0.3 kg = 21,53 €/kg, mais l'enseigne affiche 18,45 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2000101200226900000",
+   "name": "Filet de turbot",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-turbot/p/F2000101200226900000",
+   "reason": "format-incoherent",
+   "detail": "15,40 € pour 0.115 kg = 133,91 €/kg, mais l'enseigne affiche 69,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -626,14 +634,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-a-la-grecque/Yaourt-grec-authentique-nature-0-m-g-/p/F2017020100118600000",
    "reason": "format-incoherent",
    "detail": "1,85 € pour 0.17 kg = 10,88 €/kg, mais l'enseigne affiche 12,33 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2017042800537900000",
-   "name": "Medaillon Iberico",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Medaillon-Iberico/p/F2017042800537900000",
-   "reason": "format-incoherent",
-   "detail": "8,88 € pour 6.72 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1293,6 +1293,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2022072500104180000",
+   "name": "Huîtres plates Europe 12pc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Huitres/Huitres-plates-Europe-12pc/p/F2022072500104180000",
+   "reason": "format-incoherent",
+   "detail": "21,99 € pour 1.2 kg = 18,32 €/kg, mais l'enseigne affiche 24,43 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2022072700104240000",
    "name": "Olives à l'ail",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104240000",
@@ -1745,7 +1753,7 @@
    "name": "Filet Pur Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Boeuf-Belge/p/F2024072500142570000",
    "reason": "format-incoherent",
-   "detail": "9,90 € pour 0.198 kg = 50,00 €/kg, mais l'enseigne affiche 44,99 €/kg → publié sans format"
+   "detail": "13,50 € pour 0.198 kg = 68,18 €/kg, mais l'enseigne affiche 44,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1909,11 +1917,11 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024082200145820000",
-   "name": "Fromage Corsendonk Belge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
+   "productKey": "F2024082000145680000",
+   "name": "Filet de plie",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-plie/p/F2024082000145680000",
    "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+   "detail": "6,93 € pour 0.14 kg = 49,50 €/kg, mais l'enseigne affiche 31,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1938,6 +1946,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
    "reason": "format-incoherent",
    "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024090300146830000",
+   "name": "Filet de sole limande Sans peau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-sole-limande-Sans-peau/p/F2024090300146830000",
+   "reason": "format-incoherent",
+   "detail": "10,62 € pour 0.13 kg = 81,69 €/kg, mais l'enseigne affiche 58,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2554,6 +2570,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/Gouda-Jeune-Bloc/p/F2026081700342480000",
    "reason": "format-incoherent",
    "detail": "3,56 € pour 0.248 kg = 14,35 €/kg, mais l'enseigne affiche 10,79 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026081800342570000",
+   "name": "Oudendijk Jeune Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/Oudendijk-Jeune-Bloc/p/F2026081800342570000",
+   "reason": "format-incoherent",
+   "detail": "5,12 € pour 0.187 kg = 27,38 €/kg, mais l'enseigne affiche 20,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4101,14 +4125,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2024050300353700000",
-   "name": "Safran Poudre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
-   "reason": "format-incoherent",
-   "detail": "3,29 € pour 0.0006 kg = 5483,33 €/kg, mais l'enseigne affiche 54,83 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2024053000771380000",
    "name": "Café Gold Pads",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Dosettes-compatibles-Senseo/Cafe-Gold-Pads/p/S2024053000771380000",
@@ -4176,14 +4192,6 @@
    "productKey": "S2025010800816650000",
    "name": "Artichauts grillés Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Artichauts-grilles-Bio/p/S2025010800816650000",
-   "reason": "format-incoherent",
-   "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2025011500818220000",
-   "name": "Tomates séchées Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Tomates-sechees-Bio/p/S2025011500818220000",
    "reason": "format-incoherent",
    "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
   },
