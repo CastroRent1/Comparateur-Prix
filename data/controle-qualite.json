@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T17:25:51.772Z",
- "checked": 12193,
- "rejectedCount": 604,
+ "generatedAt": "2026-12-18T22:46:41.105Z",
+ "checked": 12206,
+ "rejectedCount": 607,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -498,6 +498,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Autres-poissons/Filet-Truite-Ardenne-Peau/p/F2013082600228010000",
    "reason": "format-incoherent",
    "detail": "5,62 € pour 0.16 kg = 35,13 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2013091700231410000",
+   "name": "Roulade Dinde Farcie porto & pistache",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Dinde/Produits-de-fin-d-annee/Roulade-Dinde-Farcie-porto-and-pistache/p/F2013091700231410000",
+   "reason": "format-incoherent",
+   "detail": "21,99 € pour 0.8 kg = 27,49 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1509,14 +1517,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024021600131520000",
-   "name": "OUDEND CASSANT BL 250G",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/OUDEND-CASSANT-BL-250G/p/F2024021600131520000",
-   "reason": "format-incoherent",
-   "detail": "7,37 € pour 0.187 kg = 39,41 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024021900131570000",
    "name": "Steak Irlandais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Irlandais/p/F2024021900131570000",
@@ -1585,7 +1585,7 @@
    "name": "Porc Longe Rôti",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Longe-Roti/p/F2024051300135390000",
    "reason": "format-incoherent",
-   "detail": "9,07 € pour 0.5 kg = 18,14 €/kg, mais l'enseigne affiche 12,95 €/kg → publié sans format"
+   "detail": "9,77 € pour 0.5 kg = 19,54 €/kg, mais l'enseigne affiche 13,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1765,14 +1765,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072500142830000",
-   "name": "Chateaubriand Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Chateaubriand-Boeuf-Belge/p/F2024072500142830000",
-   "reason": "format-incoherent",
-   "detail": "7,95 € pour 0.18 kg = 44,17 €/kg, mais l'enseigne affiche 26,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024072600142860000",
    "name": "Rumsteak Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rumsteak-Boeuf-Belge/p/F2024072600142860000",
@@ -1829,6 +1821,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024080100143950000",
+   "name": "Steak Maître d'hotel Boeuf",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Maitre-d-hotel-Boeuf/p/F2024080100143950000",
+   "reason": "format-incoherent",
+   "detail": "5,35 € pour 0.18 kg = 29,72 €/kg, mais l'enseigne affiche 25,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024080100144070000",
    "name": "Burger Boeuf Epicé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Burger-Boeuf-Epice/p/F2024080100144070000",
@@ -1874,14 +1874,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Prepare-Nature-Boeuf-Belge/p/F2024080500144460000",
    "reason": "format-incoherent",
    "detail": "6,40 € pour 0.36 kg = 17,78 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024081400145360000",
-   "name": "Cambozola",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-bleus-persilles/Cambozola/p/F2024081400145360000",
-   "reason": "format-incoherent",
-   "detail": "4,05 € pour 0.122 kg = 33,20 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1954,6 +1946,30 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
    "reason": "format-incoherent",
    "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024090300146720000",
+   "name": "Sole Mer du Nord",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Sole-4-5-Mer-du-Nord/p/F2024090300146720000",
+   "reason": "format-incoherent",
+   "detail": "9,18 € pour 0.15 kg = 61,20 €/kg, mais l'enseigne affiche 50,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024090300146740000",
+   "name": "Loup de mer Islande",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Loup-de-mer-Islande/p/F2024090300146740000",
+   "reason": "format-incoherent",
+   "detail": "7,15 € pour 0.13 kg = 55,00 €/kg, mais l'enseigne affiche 32,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024090300146780000",
+   "name": "Eglefin Islande",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Eglefin-Islande/p/F2024090300146780000",
+   "reason": "format-incoherent",
+   "detail": "7,37 € pour 0.16 kg = 46,06 €/kg, mais l'enseigne affiche 33,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2341,6 +2357,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2026051300319490000",
+   "name": "Pétoncles Marinées",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Autres-fruits-de-mer-et-crustaces/Petoncles-Marinees/p/F2026051300319490000",
+   "reason": "format-incoherent",
+   "detail": "4,80 € pour 0.1 kg = 48,00 €/kg, mais l'enseigne affiche 39,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2026051300319520000",
    "name": "Pétoncles Nature",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Autres-fruits-de-mer-et-crustaces/Petoncles-Nature/p/F2026051300319520000",
@@ -2474,14 +2498,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-Gourmet/p/F2026071300339480000",
    "reason": "format-incoherent",
    "detail": "15,94 € pour 0.615 kg = 25,92 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026071500339750000",
-   "name": "Plateau de fête",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-de-fete/p/F2026071500339750000",
-   "reason": "format-incoherent",
-   "detail": "22,99 € pour 0.918 kg = 25,04 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2890,14 +2906,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Cerises-Maraschino-Sans-queue-Bocal/p/S1999081000030110000",
    "reason": "format-incoherent",
    "detail": "2,25 € pour 0.225 kg = 10,00 €/kg, mais l'enseigne affiche 18,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2000040600072940000",
-   "name": "Pralines Chocolat Au Lait 120 Pcs",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Pralines-et-chocolats-a-offrir/Pralines-Chocolat-Au-Lait-120-Pcs/p/S2000040600072940000",
-   "reason": "format-incoherent",
-   "detail": "4,05 € pour 1.2 kg = 3,38 €/kg, mais l'enseigne affiche 20,25 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4245,6 +4253,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2025020300326370000",
+   "name": "250G ABRICOTS MoeLLEUX",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Noix-et-fruits-secs/Fruits-secs/Abricots-raisins-et-pruneaux/250G-ABRICOTS-MoeLLEUX/p/S2025020300326370000",
+   "reason": "format-incoherent",
+   "detail": "2,15 € pour 0.25 kg = 8,60 €/kg, mais l'enseigne affiche 12,29 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2025020700822750000",
    "name": "Haricots Borlotti",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Borlotti/p/S2025020700822750000",
@@ -4258,6 +4274,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Jasmin-Sachets/p/S2025021900824730000",
    "reason": "format-incoherent",
    "detail": "5,05 € pour 0.045 kg = 112,22 €/kg, mais l'enseigne affiche 126,25 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2025050700860770099",
+   "name": "Lentilles Beluga 0% Sel",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Lentilles-en-conserve/Lentilles-Beluga-0-Sel/p/S2025050700860770099",
+   "reason": "format-incoherent",
+   "detail": "2,15 € pour 0.09 kg = 23,89 €/kg, mais l'enseigne affiche 13,44 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4489,7 +4513,7 @@
    "name": "Huile Avocado",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Avocado/p/S2024061900774890000",
    "reason": "prix-aberrant",
-   "detail": "20,76 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+   "detail": "20,76 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4497,7 +4521,7 @@
    "name": "Huile Cocos",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Cocos/p/S2024070300777470000",
    "reason": "prix-aberrant",
-   "detail": "27,92 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+   "detail": "27,92 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4505,7 +4529,7 @@
    "name": "Huile Bébé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Bebe/p/S2024090400788620000",
    "reason": "prix-aberrant",
-   "detail": "27,96 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+   "detail": "27,96 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4513,7 +4537,7 @@
    "name": "Marinade huile d'avocat Assaisonne bbq",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Marinade-huile-d-avocat-Assaisonne-bbq/p/S2024111200799000000",
    "reason": "prix-aberrant",
-   "detail": "20,79 €/l contre une médiane de 5,15 €/l (huiles-sauces/huile/l)"
+   "detail": "20,79 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "aldi",
@@ -4769,7 +4793,7 @@
    "name": "Risotto Truffe",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Truffe/p/S2026022300938670000",
    "reason": "prix-aberrant",
-   "detail": "36,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
+   "detail": "36,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4777,7 +4801,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
