@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-19T17:16:05.071Z",
- "checked": 12217,
- "rejectedCount": 603,
+ "generatedAt": "2026-12-19T22:28:06.650Z",
+ "checked": 12220,
+ "rejectedCount": 604,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -154,14 +154,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Vinaigre/p/F1998060400221700000",
    "reason": "format-incoherent",
    "detail": "3,69 € pour 0.35 kg = 10,54 €/kg, mais l'enseigne affiche 20,50 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F1998060500226100000",
-   "name": "Rollmops Vinaigre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Rollmops-Vinaigre/p/F1998060500226100000",
-   "reason": "format-incoherent",
-   "detail": "3,79 € pour 0.35 kg = 10,83 €/kg, mais l'enseigne affiche 21,06 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -458,14 +450,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Poulet-entier/Poulet-Halal/p/F2012061500275700000",
    "reason": "format-incoherent",
    "detail": "6,89 € pour 0.9 kg = 7,66 €/kg, mais l'enseigne affiche 5,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2013062800262220000",
-   "name": "Dos de sébaste",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Dos-de-sebaste/p/F2013062800262220000",
-   "reason": "format-incoherent",
-   "detail": "6,93 € pour 0.15 kg = 46,20 €/kg, mais l'enseigne affiche 31,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1493,6 +1477,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024021600131520000",
+   "name": "OUDEND CASSANT BL 250G",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-bloc/Gouda/OUDEND-CASSANT-BL-250G/p/F2024021600131520000",
+   "reason": "format-incoherent",
+   "detail": "7,37 € pour 0.187 kg = 39,41 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024021900131570000",
    "name": "Steak Irlandais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Irlandais/p/F2024021900131570000",
@@ -1561,7 +1553,7 @@
    "name": "Porc Longe Rôti",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Porc-Longe-Roti/p/F2024051300135390000",
    "reason": "format-incoherent",
-   "detail": "9,77 € pour 0.5 kg = 19,54 €/kg, mais l'enseigne affiche 13,95 €/kg → publié sans format"
+   "detail": "9,07 € pour 0.5 kg = 18,14 €/kg, mais l'enseigne affiche 12,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1733,6 +1725,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024072500142830000",
+   "name": "Chateaubriand Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Chateaubriand-Boeuf-Belge/p/F2024072500142830000",
+   "reason": "format-incoherent",
+   "detail": "7,95 € pour 0.18 kg = 44,17 €/kg, mais l'enseigne affiche 26,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024072600142860000",
    "name": "Rumsteak Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rumsteak-Boeuf-Belge/p/F2024072600142860000",
@@ -1789,14 +1789,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024080100143950000",
-   "name": "Steak Maître d'hotel Boeuf",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Maitre-d-hotel-Boeuf/p/F2024080100143950000",
-   "reason": "format-incoherent",
-   "detail": "5,35 € pour 0.18 kg = 29,72 €/kg, mais l'enseigne affiche 25,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024080100144070000",
    "name": "Burger Boeuf Epicé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Burger-Boeuf-Epice/p/F2024080100144070000",
@@ -1842,6 +1834,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Prepare-Nature-Boeuf-Belge/p/F2024080500144460000",
    "reason": "format-incoherent",
    "detail": "6,40 € pour 0.36 kg = 17,78 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024081400145360000",
+   "name": "Cambozola",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-bleus-persilles/Cambozola/p/F2024081400145360000",
+   "reason": "format-incoherent",
+   "detail": "4,05 € pour 0.122 kg = 33,20 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1917,9 +1917,17 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024090300146670000",
+   "name": "Homard Cuit",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Homard-Cuit/p/F2024090300146670000",
+   "reason": "format-incoherent",
+   "detail": "72,99 € pour 0.8 kg = 91,24 €/kg, mais l'enseigne affiche 72,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024090300146720000",
    "name": "Sole Mer du Nord",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Sole-4-5-Mer-du-Nord/p/F2024090300146720000",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Sole-Mer-du-Nord/p/F2024090300146720000",
    "reason": "format-incoherent",
    "detail": "9,18 € pour 0.15 kg = 61,20 €/kg, mais l'enseigne affiche 50,99 €/kg → publié sans format"
   },
@@ -1933,19 +1941,19 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024090300146760000",
+   "name": "Sebaste Islande",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Sebaste-Islande/p/F2024090300146760000",
+   "reason": "format-incoherent",
+   "detail": "5,67 € pour 0.15 kg = 37,80 €/kg, mais l'enseigne affiche 31,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024090300146770000",
    "name": "Truite Belgique",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Autres-poissons/Truite-Belgique/p/F2024090300146770000",
    "reason": "format-incoherent",
    "detail": "4,80 € pour 0.16 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024090300146780000",
-   "name": "Eglefin Islande",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Eglefin-Islande/p/F2024090300146780000",
-   "reason": "format-incoherent",
-   "detail": "7,37 € pour 0.16 kg = 46,06 €/kg, mais l'enseigne affiche 33,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1962,14 +1970,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
    "reason": "format-incoherent",
    "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024091600147290000",
-   "name": "Rôti Veau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
-   "reason": "format-incoherent",
-   "detail": "11,61 € pour 0.387 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2461,6 +2461,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2026071500339750000",
+   "name": "Plateau de fête",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-de-fete/p/F2026071500339750000",
+   "reason": "format-incoherent",
+   "detail": "22,99 € pour 0.918 kg = 25,04 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2026071500339810000",
    "name": "Tomate Farcie",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Produits-de-fin-d-annee/Tomate-Farcie/p/F2026071500339810000",
@@ -2866,6 +2874,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Cerises-Maraschino-Sans-queue-Bocal/p/S1999081000030110000",
    "reason": "format-incoherent",
    "detail": "2,25 € pour 0.225 kg = 10,00 €/kg, mais l'enseigne affiche 18,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2000040600072940000",
+   "name": "Pralines Chocolat Au Lait 120 Pcs",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Pralines-et-chocolats-a-offrir/Pralines-Chocolat-Au-Lait-120-Pcs/p/S2000040600072940000",
+   "reason": "format-incoherent",
+   "detail": "4,05 € pour 1.2 kg = 3,38 €/kg, mais l'enseigne affiche 20,25 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4213,14 +4229,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025020300326370000",
-   "name": "250G ABRICOTS MoeLLEUX",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Noix-et-fruits-secs/Fruits-secs/Abricots-raisins-et-pruneaux/250G-ABRICOTS-MoeLLEUX/p/S2025020300326370000",
-   "reason": "format-incoherent",
-   "detail": "2,15 € pour 0.25 kg = 8,60 €/kg, mais l'enseigne affiche 12,29 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025020700822750000",
    "name": "Haricots Borlotti",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Borlotti/p/S2025020700822750000",
@@ -4237,11 +4245,11 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025050700860770099",
-   "name": "Lentilles Beluga 0% Sel",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Lentilles-en-conserve/Lentilles-Beluga-0-Sel/p/S2025050700860770099",
+   "productKey": "S2025030400828410099",
+   "name": "Tomates Concentré",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Concentre-de-tomates-en-conserve/Tomates-Concentre/p/S2025030400828410099",
    "reason": "format-incoherent",
-   "detail": "2,15 € pour 0.09 kg = 23,89 €/kg, mais l'enseigne affiche 13,44 €/kg → publié sans format"
+   "detail": "0,99 € pour 0.28 kg = 3,54 €/kg, mais l'enseigne affiche 4,71 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
