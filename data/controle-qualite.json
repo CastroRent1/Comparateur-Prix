@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-19T07:43:10.358Z",
- "checked": 12215,
- "rejectedCount": 607,
+ "generatedAt": "2026-12-19T17:16:05.071Z",
+ "checked": 12217,
+ "rejectedCount": 603,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -114,14 +114,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Dinde/Decoupe-de-dinde/Escalopes-Dinde/p/F1993022600239300000",
    "reason": "format-incoherent",
    "detail": "4,81 € pour 0.36 kg = 13,36 €/kg, mais l'enseigne affiche 12,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F1993060900231700000",
-   "name": "Filet loup de mer",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Filet-loup-de-mer/p/F1993060900231700000",
-   "reason": "format-incoherent",
-   "detail": "6,82 € pour 0.13 kg = 52,46 €/kg, mais l'enseigne affiche 32,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -381,14 +373,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2009102800215810000",
-   "name": "Filet de hareng Sauce tartare",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filet-de-hareng-Sauce-tartare/p/F2009102800215810000",
-   "reason": "format-incoherent",
-   "detail": "6,99 € pour 0.4 kg = 17,47 €/kg, mais l'enseigne affiche 15,53 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2009111700299000000",
    "name": "Filets de hareng Vinaigre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Vinaigre/p/F2009111700299000000",
@@ -477,27 +461,11 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2013031800262910000",
-   "name": "Filet de sole limande Sans peau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-sole-limande-Sans-peau/p/F2013031800262910000",
-   "reason": "format-incoherent",
-   "detail": "11,21 € pour 0.13 kg = 86,23 €/kg, mais l'enseigne affiche 58,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2013062800262220000",
    "name": "Dos de sébaste",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Dos-de-sebaste/p/F2013062800262220000",
    "reason": "format-incoherent",
    "detail": "6,93 € pour 0.15 kg = 46,20 €/kg, mais l'enseigne affiche 31,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2013082600228010000",
-   "name": "Filet Truite Ardenne Peau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Autres-poissons/Filet-Truite-Ardenne-Peau/p/F2013082600228010000",
-   "reason": "format-incoherent",
-   "detail": "5,62 € pour 0.16 kg = 35,13 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -705,7 +673,7 @@
    "name": "Homard Cuit",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Homard-Cuit/p/F2017101300009720000",
    "reason": "format-incoherent",
-   "detail": "52,49 € pour 0.6 kg = 87,48 €/kg, mais l'enseigne affiche 74,99 €/kg → publié sans format"
+   "detail": "45,49 € pour 0.6 kg = 75,82 €/kg, mais l'enseigne affiche 64,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1465,7 +1433,7 @@
    "name": "Filet Pur Irlandais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Irlandais/p/F2024020900130960000",
    "reason": "format-incoherent",
-   "detail": "10,08 € pour 0.14 kg = 72,00 €/kg, mais l'enseigne affiche 55,99 €/kg → publié sans format"
+   "detail": "10,44 € pour 0.14 kg = 74,57 €/kg, mais l'enseigne affiche 57,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1741,14 +1709,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072500142170000",
-   "name": "Steak Pelé Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Pele-Boeuf-Belge/p/F2024072500142170000",
-   "reason": "format-incoherent",
-   "detail": "6,05 € pour 0.2475 kg = 24,44 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
@@ -1933,14 +1893,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024082200145880000",
-   "name": "Reblochon",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Reblochon/p/F2024082200145880000",
-   "reason": "format-incoherent",
-   "detail": "5,63 € pour 0.184 kg = 30,60 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024082200145910000",
    "name": "Gouda de chèvre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Fromages-de-brebis-et-de-chevre/Gouda-de-chevre/p/F2024082200145910000",
@@ -1978,6 +1930,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Loup-de-mer-Islande/p/F2024090300146740000",
    "reason": "format-incoherent",
    "detail": "7,15 € pour 0.13 kg = 55,00 €/kg, mais l'enseigne affiche 32,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024090300146770000",
+   "name": "Truite Belgique",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Autres-poissons/Truite-Belgique/p/F2024090300146770000",
+   "reason": "format-incoherent",
+   "detail": "4,80 € pour 0.16 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3477,14 +3437,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2015080408190190000",
-   "name": "Sandwiches Beurre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Sandwiches/Sandwiches-Beurre/p/S2015080408190190000",
-   "reason": "format-incoherent",
-   "detail": "1,29 € pour 0.36 kg = 3,58 €/kg, mais l'enseigne affiche 7,17 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2015081000384620000",
    "name": "Haricots verts Extra fin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fin/p/S2015081000384620000",
@@ -3706,6 +3658,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Peches-en-conserve/Demies-Peches-Jus/p/S2018051700057540000",
    "reason": "format-incoherent",
    "detail": "4,75 € pour 0.825 kg = 5,76 €/kg, mais l'enseigne affiche 10,11 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2018120700136990000",
+   "name": "Mandarines Jus",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Mandarines-Jus/p/S2018120700136990000",
+   "reason": "format-incoherent",
+   "detail": "1,75 € pour 0.3 kg = 5,83 €/kg, mais l'enseigne affiche 10,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4045,14 +4005,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2022083000648830000",
-   "name": "Infusion Mighty Mint Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Epicerie-sucree/Petit-dejeuner/Infusion-Mighty-Mint-Bio/p/S2022083000648830000",
-   "reason": "format-incoherent",
-   "detail": "4,15 € pour 0.032 kg = 129,69 €/kg, mais l'enseigne affiche 92,22 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2022120200662960000",
    "name": "Céleris Coeurs",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Autres-legumes-en-conserve/Celeri-en-conserve/Celeris-Coeurs/p/S2022120200662960000",
@@ -4173,6 +4125,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024050300353300000",
+   "name": "Epice Safran Filament",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Epice-Safran-Filament/p/S2024050300353300000",
+   "reason": "format-incoherent",
+   "detail": "6,25 € pour 0.001 kg = 6250,00 €/kg, mais l'enseigne affiche 12500,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2024050300353700000",
    "name": "Safran Poudre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
@@ -4234,6 +4194,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricot-Noir/p/S2024112100803670000",
    "reason": "format-incoherent",
    "detail": "0,95 € pour 0.4 kg = 2,37 €/kg, mais l'enseigne affiche 3,58 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2025010800816650000",
+   "name": "Artichauts grillés Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Artichauts-grilles-Bio/p/S2025010800816650000",
+   "reason": "format-incoherent",
+   "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4825,7 +4793,7 @@
    "name": "Thé Matcha Poudre Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Matcha-Poudre-Bio/p/S2025010800816790000",
    "reason": "prix-aberrant",
-   "detail": "499,17 €/kg contre une médiane de 117,91 €/kg (cafe/the/kg)"
+   "detail": "499,17 €/kg contre une médiane de 118,57 €/kg (cafe/the/kg)"
   },
   {
    "chainId": "delhaize",
