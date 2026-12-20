@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T22:28:06.650Z",
- "checked": 12220,
+ "generatedAt": "2026-12-20T07:29:19.770Z",
+ "checked": 12222,
  "rejectedCount": 604,
  "rejected": [
   {
@@ -242,6 +242,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-sole/p/F2005100400249700000",
    "reason": "format-incoherent",
    "detail": "11,84 € pour 0.125 kg = 94,72 €/kg, mais l'enseigne affiche 73,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2005110900260000000",
+   "name": "Filet de barbue",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-barbue/p/F2005110900260000000",
+   "reason": "format-incoherent",
+   "detail": "14,30 € pour 0.115 kg = 124,35 €/kg, mais l'enseigne affiche 64,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1437,14 +1445,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024020900131060000",
-   "name": "Butcher Burger Angus Mini",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Butcher-Burger-Angus-Mini/p/F2024020900131060000",
-   "reason": "format-incoherent",
-   "detail": "7,89 € pour 0.3 kg = 26,30 €/kg, mais l'enseigne affiche 21,92 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024020900131070000",
    "name": "Black Angus Entrecôte",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Black-Angus-Entrecote/p/F2024020900131070000",
@@ -1885,14 +1885,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024082200145820000",
-   "name": "Fromage Corsendonk Belge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
-   "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024082200145910000",
    "name": "Gouda de chèvre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Fromages-de-brebis-et-de-chevre/Gouda-de-chevre/p/F2024082200145910000",
@@ -2194,6 +2186,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
    "reason": "format-incoherent",
    "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2025071600160270000",
+   "name": "Olives vertes",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-vertes/p/F2025071600160270000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4149,14 +4149,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2024050300353700000",
-   "name": "Safran Poudre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
-   "reason": "format-incoherent",
-   "detail": "3,29 € pour 0.0006 kg = 5483,33 €/kg, mais l'enseigne affiche 54,83 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2024053000771380000",
    "name": "Café Gold Pads",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Dosettes-compatibles-Senseo/Cafe-Gold-Pads/p/S2024053000771380000",
@@ -4216,6 +4208,14 @@
    "productKey": "S2025010800816650000",
    "name": "Artichauts grillés Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Artichauts-grilles-Bio/p/S2025010800816650000",
+   "reason": "format-incoherent",
+   "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2025011500818220000",
+   "name": "Tomates séchées Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Tomates-sechees-Bio/p/S2025011500818220000",
    "reason": "format-incoherent",
    "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
   },
@@ -4325,14 +4325,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2026033000950760000",
-   "name": "Chocolat Selection Vintage box",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Chocolats-saisonniers/Chocolats-de-Noel-and-Nouvel-An/Chocolat-Selection-Vintage-box/p/S2026033000950760000",
-   "reason": "format-incoherent",
-   "detail": "4,05 € pour 0.295 kg = 13,73 €/kg, mais l'enseigne affiche 20,25 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2026041400956010000",
    "name": "Champignons Emincés",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Champignons-en-conserve/Champignons-entiers-en-conserve/Champignons-Eminces/p/S2026041400956010000",
@@ -4393,7 +4385,7 @@
    "name": "Vitamine+ Framboise",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eaux-aromatisees/Eau-plate-aromatisee/Vitamine-Framboise/p/S2025040200839820000",
    "reason": "prix-aberrant",
-   "detail": "3,05 €/l contre une médiane de 0,65 €/l (eau/plate/l)"
+   "detail": "3,05 €/l contre une médiane de 0,70 €/l (eau/plate/l)"
   },
   {
    "chainId": "delhaize",
@@ -4401,7 +4393,7 @@
    "name": "Orange-mandarine Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eaux-aromatisees/Eau-petillante-aromatisee/Orange-mandarine-Bio/p/S2025120100909020000",
    "reason": "prix-aberrant",
-   "detail": "3,97 €/l contre une médiane de 0,65 €/l (eau/plate/l)"
+   "detail": "3,97 €/l contre une médiane de 0,70 €/l (eau/plate/l)"
   },
   {
    "chainId": "delhaize",
@@ -4445,11 +4437,19 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S1995121200151500000",
+   "name": "Sucre de canne Morceaux Ti'Light",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Sucres/Sucre-de-canne-Morceaux-Ti-Light/p/S1995121200151500000",
+   "reason": "prix-aberrant",
+   "detail": "19,14 €/kg contre une médiane de 4,78 €/kg (farine-sucre/sucre/kg)"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2006110900099900000",
    "name": "Sucre Vanillé Bourbon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Sucre-Vanille-Bourbon/p/S2006110900099900000",
    "reason": "prix-aberrant",
-   "detail": "84,75 €/kg contre une médiane de 4,85 €/kg (farine-sucre/sucre/kg)"
+   "detail": "84,75 €/kg contre une médiane de 4,78 €/kg (farine-sucre/sucre/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4769,7 +4769,7 @@
    "name": "Risotto Truffe",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Truffe/p/S2026022300938670000",
    "reason": "prix-aberrant",
-   "detail": "36,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
+   "detail": "36,95 €/kg contre une médiane de 6,78 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4777,7 +4777,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,78 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
