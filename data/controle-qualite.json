@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-20T17:16:04.863Z",
- "checked": 12198,
- "rejectedCount": 606,
+ "generatedAt": "2026-12-20T22:59:14.114Z",
+ "checked": 12184,
+ "rejectedCount": 607,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -218,6 +218,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Autres-poissons/Dorade-royale/p/F2002052800219100000",
    "reason": "format-incoherent",
    "detail": "8,30 € pour 0.23 kg = 36,09 €/kg, mais l'enseigne affiche 19,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2002100800223400000",
+   "name": "Filet de lotte Mer du Nord",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Filet-de-lotte-Mer-du-Nord/p/F2002100800223400000",
+   "reason": "format-incoherent",
+   "detail": "10,75 € pour 0.13 kg = 82,69 €/kg, mais l'enseigne affiche 52,45 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -458,14 +466,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Poulet-entier/Poulet-Halal/p/F2012061500275700000",
    "reason": "format-incoherent",
    "detail": "6,89 € pour 0.9 kg = 7,66 €/kg, mais l'enseigne affiche 5,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2013091700231410000",
-   "name": "Roulade Dinde Farcie porto & pistache",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Dinde/Produits-de-fin-d-annee/Roulade-Dinde-Farcie-porto-and-pistache/p/F2013091700231410000",
-   "reason": "format-incoherent",
-   "detail": "21,99 € pour 0.8 kg = 27,49 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1797,6 +1797,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024080100143950000",
+   "name": "Steak Maître d'hotel Boeuf",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Maitre-d-hotel-Boeuf/p/F2024080100143950000",
+   "reason": "format-incoherent",
+   "detail": "5,35 € pour 0.18 kg = 29,72 €/kg, mais l'enseigne affiche 25,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024080100144070000",
    "name": "Burger Boeuf Epicé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Burger-Boeuf-Epice/p/F2024080100144070000",
@@ -2893,14 +2901,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2000040600072940000",
-   "name": "Pralines Chocolat Au Lait 120 Pcs",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Pralines-et-chocolats-a-offrir/Pralines-Chocolat-Au-Lait-120-Pcs/p/S2000040600072940000",
-   "reason": "format-incoherent",
-   "detail": "4,05 € pour 1.2 kg = 3,38 €/kg, mais l'enseigne affiche 20,25 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2000053100012130000",
    "name": "Cornichons Vinaigre Extra fins",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Condiments/Cornichons/Cornichons-Vinaigre-Extra-fins/p/S2000053100012130000",
@@ -2914,6 +2914,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Condiments/Cornichons/Cornichons-Aigres-doux/p/S2001061800012160000",
    "reason": "format-incoherent",
    "detail": "3,09 € pour 0.33 kg = 9,36 €/kg, mais l'enseigne affiche 16,70 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2001111400270200000",
+   "name": "Broccoli Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-nature-surgeles/Choux-surgeles/Broccoli-Bio/p/S2001111400270200000",
+   "reason": "format-incoherent",
+   "detail": "1,47 € pour 0.45 kg = 3,27 €/kg, mais l'enseigne affiche 3,68 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3474,6 +3482,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Caps-Nescafe-Dolce-Gusto-et-compatibles/Cafe-Ristretto-Ardenza-16-capsules/p/S2015042800038330000",
    "reason": "format-incoherent",
    "detail": "5,99 € pour 0.104 kg = 57,60 €/kg, mais l'enseigne affiche 53,48 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2015072200380720000",
+   "name": "Thé Vert Gingembre Sachets",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Gingembre-Sachets/p/S2015072200380720000",
+   "reason": "format-incoherent",
+   "detail": "0,56 € pour 0.03 kg = 18,67 €/kg, mais l'enseigne affiche 16,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4253,14 +4269,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025020700822750000",
-   "name": "Haricots Borlotti",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Borlotti/p/S2025020700822750000",
-   "reason": "format-incoherent",
-   "detail": "0,90 € pour 0.4 kg = 2,25 €/kg, mais l'enseigne affiche 3,75 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025021900824730000",
    "name": "Thé Vert Jasmin Sachets",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Jasmin-Sachets/p/S2025021900824730000",
@@ -4817,7 +4825,7 @@
    "name": "Thé Matcha Poudre Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Matcha-Poudre-Bio/p/S2025010800816790000",
    "reason": "prix-aberrant",
-   "detail": "499,17 €/kg contre une médiane de 117,91 €/kg (cafe/the/kg)"
+   "detail": "499,17 €/kg contre une médiane de 118,57 €/kg (cafe/the/kg)"
   },
   {
    "chainId": "delhaize",
