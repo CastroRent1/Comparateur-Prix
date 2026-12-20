@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-20T07:29:19.770Z",
- "checked": 12222,
- "rejectedCount": 604,
+ "generatedAt": "2026-12-20T17:16:04.863Z",
+ "checked": 12198,
+ "rejectedCount": 606,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1701,6 +1701,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024072500142170000",
+   "name": "Steak Pelé Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Pele-Boeuf-Belge/p/F2024072500142170000",
+   "reason": "format-incoherent",
+   "detail": "6,05 € pour 0.2475 kg = 24,44 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
@@ -1885,6 +1893,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024082200145880000",
+   "name": "Reblochon",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Reblochon/p/F2024082200145880000",
+   "reason": "format-incoherent",
+   "detail": "5,63 € pour 0.184 kg = 30,60 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024082200145910000",
    "name": "Gouda de chèvre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Fromages-de-brebis-et-de-chevre/Gouda-de-chevre/p/F2024082200145910000",
@@ -1898,14 +1914,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Maredsous/p/F2024082200145920000",
    "reason": "format-incoherent",
    "detail": "7,20 € pour 0.18 kg = 40,00 €/kg, mais l'enseigne affiche 29,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024082300146080000",
-   "name": "Vieux Brugge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
-   "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2226,6 +2234,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Wok-pita-et-gyros/Gyros-Porc/p/F2025072200160670000",
    "reason": "format-incoherent",
    "detail": "5,63 € pour 0.45 kg = 12,51 €/kg, mais l'enseigne affiche 11,25 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2025072800160820000",
+   "name": "Piccoli Truffe Champignon",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs/Aperitifs-chauds/Piccoli-Truffe-Champignon/p/F2025072800160820000",
+   "reason": "format-incoherent",
+   "detail": "5,99 € pour 0.18 kg = 33,28 €/kg, mais l'enseigne affiche 24,96 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3325,6 +3341,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2014011400370870000",
+   "name": "Fish Stick Façon Fish & Chips 12 pièces",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Viandes-et-poissons/Poissons/Assaissonnes-ou-prepares/Fish-Stick-Facon-Fish-and-Chips-12-pieces/p/S2014011400370870000",
+   "reason": "format-incoherent",
+   "detail": "14,29 € pour 0.336 kg = 42,53 €/kg, mais l'enseigne affiche 35,73 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2014080600127100000",
    "name": "Thon Naturel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Thon-en-conserve/Thon-Naturel/p/S2014080600127100000",
@@ -3781,14 +3805,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2019052300256690000",
-   "name": "Chocolat Mini Bouchée Noir",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Chocolats-saisonniers/Chocolats-de-Noel-and-Nouvel-An/Chocolat-Mini-Bouchee-Noir/p/S2019052300256690000",
-   "reason": "format-incoherent",
-   "detail": "4,05 € pour 0.158 kg = 25,63 €/kg, mais l'enseigne affiche 20,25 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2019062000265020000",
    "name": "Fruit Cocktail",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Fruits-cocktail-en-conserve/Fruit-Cocktail/p/S2019062000265020000",
@@ -4018,6 +4034,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Asperges-en-conserve/Asperges-blanches-en-conserve/Asperges-Blanches-Pointes/p/S2022080400644130000",
    "reason": "format-incoherent",
    "detail": "3,59 € pour 0.185 kg = 19,41 €/kg, mais l'enseigne affiche 21,76 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2022083000648830000",
+   "name": "Infusion Mighty Mint Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Epicerie-sucree/Petit-dejeuner/Infusion-Mighty-Mint-Bio/p/S2022083000648830000",
+   "reason": "format-incoherent",
+   "detail": "4,15 € pour 0.032 kg = 129,69 €/kg, mais l'enseigne affiche 92,22 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4457,7 +4481,7 @@
    "name": "Farine d'amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-d-amande-Bio/p/S2019081300291530000",
    "reason": "prix-aberrant",
-   "detail": "38,75 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
+   "detail": "38,75 €/kg contre une médiane de 2,42 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4465,7 +4489,7 @@
    "name": "Farine de noisette Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-de-noisette-Bio/p/S2021021600511080000",
    "reason": "prix-aberrant",
-   "detail": "27,45 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
+   "detail": "27,45 €/kg contre une médiane de 2,42 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4473,7 +4497,7 @@
    "name": "Farine Châtaigne Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Chataigne-Bio/p/S2022120700664190000",
    "reason": "prix-aberrant",
-   "detail": "20,50 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
+   "detail": "20,50 €/kg contre une médiane de 2,42 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4481,7 +4505,7 @@
    "name": "Farine Amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Amande-Bio/p/S2026082100988160000",
    "reason": "prix-aberrant",
-   "detail": "31,96 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
+   "detail": "31,96 €/kg contre une médiane de 2,42 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4489,7 +4513,7 @@
    "name": "Huile Avocado",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Avocado/p/S2024061900774890000",
    "reason": "prix-aberrant",
-   "detail": "20,76 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "20,76 €/l contre une médiane de 5,09 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4497,7 +4521,7 @@
    "name": "Huile Cocos",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Cocos/p/S2024070300777470000",
    "reason": "prix-aberrant",
-   "detail": "27,92 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "27,92 €/l contre une médiane de 5,09 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4505,15 +4529,7 @@
    "name": "Huile Bébé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Bebe/p/S2024090400788620000",
    "reason": "prix-aberrant",
-   "detail": "27,96 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2024111200799000000",
-   "name": "Marinade huile d'avocat Assaisonne bbq",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Sauces/Autres/Marinade-huile-d-avocat-Assaisonne-bbq/p/S2024111200799000000",
-   "reason": "prix-aberrant",
-   "detail": "20,79 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "27,96 €/l contre une médiane de 5,09 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "aldi",
@@ -4801,7 +4817,7 @@
    "name": "Thé Matcha Poudre Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Matcha-Poudre-Bio/p/S2025010800816790000",
    "reason": "prix-aberrant",
-   "detail": "499,17 €/kg contre une médiane de 118,57 €/kg (cafe/the/kg)"
+   "detail": "499,17 €/kg contre une médiane de 117,91 €/kg (cafe/the/kg)"
   },
   {
    "chainId": "delhaize",
