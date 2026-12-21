@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-20T22:59:14.114Z",
- "checked": 12184,
- "rejectedCount": 607,
+ "generatedAt": "2026-12-21T09:03:45.061Z",
+ "checked": 12170,
+ "rejectedCount": 603,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1349,14 +1349,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2023121900129140000",
-   "name": "Filet Poulet Cuit et fumé",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Preparations-de-poulet/Filet-Poulet-Cuit-et-fume/p/F2023121900129140000",
-   "reason": "format-incoherent",
-   "detail": "3,99 € pour 0.17 kg = 23,47 €/kg, mais l'enseigne affiche 26,60 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2023122700129440000",
    "name": "Poulet filet poitrine",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Poulet-filet-poitrine/p/F2023122700129440000",
@@ -1442,6 +1434,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Entrecote-Limousin/p/F2024020900131020000",
    "reason": "format-incoherent",
    "detail": "15,68 € pour 0.26 kg = 60,31 €/kg, mais l'enseigne affiche 48,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024020900131060000",
+   "name": "Butcher Burger Angus Mini",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Butcher-Burger-Angus-Mini/p/F2024020900131060000",
+   "reason": "format-incoherent",
+   "detail": "7,89 € pour 0.3 kg = 26,30 €/kg, mais l'enseigne affiche 21,92 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1717,14 +1717,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072500142570000",
-   "name": "Filet Pur Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Boeuf-Belge/p/F2024072500142570000",
-   "reason": "format-incoherent",
-   "detail": "13,50 € pour 0.198 kg = 68,18 €/kg, mais l'enseigne affiche 44,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024072500142750000",
    "name": "Biefstuk Rund Gepeld-Bavette BelgischSteak Boeuf Pelé-Bavette Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Biefstuk-Rund-Gepeld-Bavette-BelgischSteak-Boeuf-Pele-Bavette-Belge/p/F2024072500142750000",
@@ -1882,14 +1874,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Tomme-de-montagne-Au-lait-cru-de-vache/p/F2024081900145460000",
    "reason": "format-incoherent",
    "detail": "4,51 € pour 0.138 kg = 32,68 €/kg, mais l'enseigne affiche 24,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024081900145530000",
-   "name": "Manchego",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
-   "reason": "format-incoherent",
-   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2093,14 +2077,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2025021300153640000",
-   "name": "Cabillaud Ecopack",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Cabillaud-Ecopack/p/F2025021300153640000",
-   "reason": "format-incoherent",
-   "detail": "11,20 € pour 0.28 kg = 40,00 €/kg, mais l'enseigne affiche 27,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2025021400153790000",
    "name": "Lard Porc Ferme D'Ardenne",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Lard-Porc-Ferme-D-Ardenne/p/F2025021400153790000",
@@ -2202,14 +2178,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
    "reason": "format-incoherent",
    "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2025071600160270000",
-   "name": "Olives vertes",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-vertes/p/F2025071600160270000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4189,6 +4157,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024050300353700000",
+   "name": "Safran Poudre",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
+   "reason": "format-incoherent",
+   "detail": "3,29 € pour 0.0006 kg = 5483,33 €/kg, mais l'enseigne affiche 54,83 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2024053000771380000",
    "name": "Café Gold Pads",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Dosettes-compatibles-Senseo/Cafe-Gold-Pads/p/S2024053000771380000",
@@ -4465,7 +4441,7 @@
    "name": "Eau minérale naturelle Pétillante",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-petillante/Eau-minerale-naturelle-Petillante/p/S2024030900757440099",
    "reason": "prix-aberrant",
-   "detail": "4,93 €/l contre une médiane de 0,98 €/l (eau/petillante/l)"
+   "detail": "4,93 €/l contre une médiane de 0,99 €/l (eau/petillante/l)"
   },
   {
    "chainId": "delhaize",
@@ -4789,19 +4765,11 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2026022300938670000",
-   "name": "Risotto Truffe",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Truffe/p/S2026022300938670000",
-   "reason": "prix-aberrant",
-   "detail": "36,95 €/kg contre une médiane de 6,78 €/kg (pates-riz/riz/kg)"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2026022300938710000",
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,78 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
