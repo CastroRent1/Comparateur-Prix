@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-21T09:03:45.061Z",
- "checked": 12170,
- "rejectedCount": 603,
+ "generatedAt": "2026-12-21T20:58:50.750Z",
+ "checked": 12157,
+ "rejectedCount": 598,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -665,7 +665,7 @@
    "name": "Homard Cuit",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Homard-Cuit/p/F2017101300009720000",
    "reason": "format-incoherent",
-   "detail": "45,49 € pour 0.6 kg = 75,82 €/kg, mais l'enseigne affiche 64,99 €/kg → publié sans format"
+   "detail": "52,49 € pour 0.6 kg = 87,48 €/kg, mais l'enseigne affiche 74,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -682,6 +682,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Alternatives-vegetales-et-sans-lactose/Fromages-sans-lactose/Mozzarella-Sans-lactose/p/F2018020800012270000",
    "reason": "format-incoherent",
    "detail": "2,75 € pour 0.2 kg = 13,75 €/kg, mais l'enseigne affiche 22,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2018031200013970000",
+   "name": "Mortadella Bologna Tranches",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Viandes-cuites/Viande-cuite-gamme-authentique/Mortadella-Bologna-Tranches/p/F2018031200013970000",
+   "reason": "format-incoherent",
+   "detail": "6,09 € pour 0.16 kg = 38,06 €/kg, mais l'enseigne affiche 30,45 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1269,22 +1277,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2022072700104240000",
-   "name": "Olives à l'ail",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104240000",
-   "reason": "format-incoherent",
-   "detail": "3,99 € pour 0.26 kg = 15,35 €/kg, mais l'enseigne affiche 14,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2022072700104250000",
-   "name": "Olives à l'ail",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104250000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2022080300104550000",
    "name": "Epaules Lapin Parc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Lapin/Epaules-Lapin-Parc/p/F2022080300104550000",
@@ -1417,7 +1409,7 @@
    "name": "Filet Pur Irlandais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Irlandais/p/F2024020900130960000",
    "reason": "format-incoherent",
-   "detail": "10,44 € pour 0.14 kg = 74,57 €/kg, mais l'enseigne affiche 57,99 €/kg → publié sans format"
+   "detail": "10,08 € pour 0.14 kg = 72,00 €/kg, mais l'enseigne affiche 55,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1701,14 +1693,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072500142170000",
-   "name": "Steak Pelé Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Pele-Boeuf-Belge/p/F2024072500142170000",
-   "reason": "format-incoherent",
-   "detail": "6,05 € pour 0.2475 kg = 24,44 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
@@ -1909,6 +1893,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024082300146080000",
+   "name": "Vieux Brugge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024090300146670000",
    "name": "Homard Cuit",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Homard-Cuit/p/F2024090300146670000",
@@ -1938,14 +1930,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Sebaste-Islande/p/F2024090300146760000",
    "reason": "format-incoherent",
    "detail": "5,67 € pour 0.15 kg = 37,80 €/kg, mais l'enseigne affiche 31,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024090300146770000",
-   "name": "Truite Belgique",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Autres-poissons/Truite-Belgique/p/F2024090300146770000",
-   "reason": "format-incoherent",
-   "detail": "4,80 € pour 0.16 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2629,14 +2613,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S1976080500133710000",
-   "name": "Crabe Fancy Queen",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Crustaces-en-conserve/Crabe-Fancy-Queen/p/S1976080500133710000",
-   "reason": "format-incoherent",
-   "detail": "12,89 € pour 0.18 kg = 71,61 €/kg, mais l'enseigne affiche 107,42 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S1977092600114770000",
    "name": "Flageolets Vert",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Autres-legumineuses-en-conserve/Flageolets-Vert/p/S1977092600114770000",
@@ -3317,14 +3293,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2014011400370870000",
-   "name": "Fish Stick Façon Fish & Chips 12 pièces",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Viandes-et-poissons/Poissons/Assaissonnes-ou-prepares/Fish-Stick-Facon-Fish-and-Chips-12-pieces/p/S2014011400370870000",
-   "reason": "format-incoherent",
-   "detail": "14,29 € pour 0.336 kg = 42,53 €/kg, mais l'enseigne affiche 35,73 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2014080600127100000",
    "name": "Thon Naturel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Poissons-en-conserve/Thon-en-conserve/Thon-Naturel/p/S2014080600127100000",
@@ -3458,6 +3426,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Gingembre-Sachets/p/S2015072200380720000",
    "reason": "format-incoherent",
    "detail": "0,56 € pour 0.03 kg = 18,67 €/kg, mais l'enseigne affiche 16,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2015080408190190000",
+   "name": "Sandwiches Beurre",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Sandwiches/Sandwiches-Beurre/p/S2015080408190190000",
+   "reason": "format-incoherent",
+   "detail": "1,29 € pour 0.36 kg = 3,58 €/kg, mais l'enseigne affiche 7,17 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3682,14 +3658,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Peches-en-conserve/Demies-Peches-Jus/p/S2018051700057540000",
    "reason": "format-incoherent",
    "detail": "4,75 € pour 0.825 kg = 5,76 €/kg, mais l'enseigne affiche 10,11 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2018120700136990000",
-   "name": "Mandarines Jus",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Mandarines-Jus/p/S2018120700136990000",
-   "reason": "format-incoherent",
-   "detail": "1,75 € pour 0.3 kg = 5,83 €/kg, mais l'enseigne affiche 10,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4021,14 +3989,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2022083000648830000",
-   "name": "Infusion Mighty Mint Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Epicerie-sucree/Petit-dejeuner/Infusion-Mighty-Mint-Bio/p/S2022083000648830000",
-   "reason": "format-incoherent",
-   "detail": "4,15 € pour 0.032 kg = 129,69 €/kg, mais l'enseigne affiche 92,22 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2022120200662960000",
    "name": "Céleris Coeurs",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Autres-legumes-en-conserve/Celeri-en-conserve/Celeris-Coeurs/p/S2022120200662960000",
@@ -4221,14 +4181,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025010800816650000",
-   "name": "Artichauts grillés Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Artichauts-grilles-Bio/p/S2025010800816650000",
-   "reason": "format-incoherent",
-   "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025011500818220000",
    "name": "Tomates séchées Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Tomates-sechees-Bio/p/S2025011500818220000",
@@ -4274,6 +4226,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Africain/Moambe-Praise-Palm-Cream/p/S2025062700875590000",
    "reason": "format-incoherent",
    "detail": "5,19 € pour 0.73 kg = 7,11 €/kg, mais l'enseigne affiche 6,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2025121500913300000",
+   "name": "Pistaches Eclats torréfiées",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Pistaches-Eclats-torrefiees/p/S2025121500913300000",
+   "reason": "format-incoherent",
+   "detail": "5,69 € pour 0.05 kg = 113,80 €/kg, mais l'enseigne affiche 45,52 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
