@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-21T20:58:50.750Z",
- "checked": 12157,
- "rejectedCount": 598,
+ "generatedAt": "2026-12-22T02:02:50.254Z",
+ "checked": 12140,
+ "rejectedCount": 597,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -469,6 +469,22 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2013082300864700000",
+   "name": "Cougnou Sucre Tradition",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Pain-de-saison/Cougnou-Sucre-Tradition/p/F2013082300864700000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 0.125 kg = 23,92 €/kg, mais l'enseigne affiche 21,53 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2013091700231410000",
+   "name": "Roulade Dinde Farcie porto & pistache",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Dinde/Produits-de-fin-d-annee/Roulade-Dinde-Farcie-porto-and-pistache/p/F2013091700231410000",
+   "reason": "format-incoherent",
+   "detail": "21,99 € pour 0.8 kg = 27,49 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2013092300732100000",
    "name": "Parmigiano reggiano AOP Bloc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Parmigiano-reggiano-AOP-Bloc/p/F2013092300732100000",
@@ -570,6 +586,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Jambon-a-l-os-authentique-Sans-gluten/p/F2016041200588400000",
    "reason": "format-incoherent",
    "detail": "4,87 € pour 0.13 kg = 37,46 €/kg, mais l'enseigne affiche 32,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2016072800539600000",
+   "name": "Jambon Ganda sous vide 120 g",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-crus-et-fumes/Jambon-seche/Jambon-Ganda-sous-vide-120-g/p/F2016072800539600000",
+   "reason": "format-incoherent",
+   "detail": "4,99 € pour 0.12 kg = 41,58 €/kg, mais l'enseigne affiche 62,38 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1237,14 +1261,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2022032500097670000",
-   "name": "Escargots de Bourgogne",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Escargots-de-Bourgogne/p/F2022032500097670000",
-   "reason": "format-incoherent",
-   "detail": "7,39 € pour 0.12 kg = 61,58 €/kg, mais l'enseigne affiche 108,68 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2022062700102660000",
    "name": "Margarine Réduit le cholestérol",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Beurres-et-margarines/Margarine-a-tartiner/Margarine-Reduit-le-cholesterol/p/F2022062700102660000",
@@ -1829,14 +1845,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024081400145360000",
-   "name": "Cambozola",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-bleus-persilles/Cambozola/p/F2024081400145360000",
-   "reason": "format-incoherent",
-   "detail": "4,05 € pour 0.122 kg = 33,20 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024081600145410000",
    "name": "Filet Pur Porc Black pepper",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Produits-de-fin-d-annee/Filet-Pur-Porc-Black-pepper/p/F2024081600145410000",
@@ -2165,22 +2173,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2025071800160460000",
-   "name": "Olives Kalamata",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-Kalamata/p/F2025071800160460000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2025072200160610000",
-   "name": "Apero Olves vertes avec pesto",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Apero-Olves-vertes-avec-pesto/p/F2025072200160610000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.12 kg = 24,92 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2025072200160660000",
    "name": "Pita Porc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Wok-pita-et-gyros/Pita-Porc/p/F2025072200160660000",
@@ -2490,6 +2482,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-Volaille/p/F2026071500340270000",
    "reason": "format-incoherent",
    "detail": "10,63 € pour 0.504 kg = 21,09 €/kg, mais l'enseigne affiche 18,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026071600340470000",
+   "name": "Poulet Tikka masala",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Cuisine-du-monde/Poulet-Tikka-masala/p/F2026071600340470000",
+   "reason": "format-incoherent",
+   "detail": "5,49 € pour 0.35 kg = 15,69 €/kg, mais l'enseigne affiche 7,84 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2858,14 +2858,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Condiments/Cornichons/Cornichons-Aigres-doux/p/S2001061800012160000",
    "reason": "format-incoherent",
    "detail": "3,09 € pour 0.33 kg = 9,36 €/kg, mais l'enseigne affiche 16,70 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2001111400270200000",
-   "name": "Broccoli Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-nature-surgeles/Choux-surgeles/Broccoli-Bio/p/S2001111400270200000",
-   "reason": "format-incoherent",
-   "detail": "1,47 € pour 0.45 kg = 3,27 €/kg, mais l'enseigne affiche 3,68 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3421,14 +3413,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2015072200380720000",
-   "name": "Thé Vert Gingembre Sachets",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Vert-Gingembre-Sachets/p/S2015072200380720000",
-   "reason": "format-incoherent",
-   "detail": "0,56 € pour 0.03 kg = 18,67 €/kg, mais l'enseigne affiche 16,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2015080408190190000",
    "name": "Sandwiches Beurre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Sandwiches/Sandwiches-Beurre/p/S2015080408190190000",
@@ -3757,6 +3741,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2019060600259050000",
+   "name": "Panettone Mini Cioccolato",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-saisonniers/Panettone-Mini-Cioccolato/p/S2019060600259050000",
+   "reason": "format-incoherent",
+   "detail": "2,19 € pour 0.1 kg = 21,90 €/kg, mais l'enseigne affiche 10,95 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2019062000265020000",
    "name": "Fruit Cocktail",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Fruits-cocktail-en-conserve/Fruit-Cocktail/p/S2019062000265020000",
@@ -3901,14 +3893,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2020112600472740000",
-   "name": "Saucisses Wiener",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisses-Wiener/p/S2020112600472740000",
-   "reason": "format-incoherent",
-   "detail": "1,69 € pour 0.4 kg = 4,22 €/kg, mais l'enseigne affiche 9,39 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2020120400474700000",
    "name": "Saucisses Apero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisses-Apero/p/S2020120400474700000",
@@ -3970,6 +3954,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Pizzas/Style-italien/Pizza-Salami/p/S2022020400603780000",
    "reason": "format-incoherent",
    "detail": "2,85 € pour 0.32 kg = 8,91 €/kg, mais l'enseigne affiche 8,38 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2022050400626240000",
+   "name": "Biscuits Nic Nac ABC",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-enfants/Biscuits-Nic-Nac-ABC/p/S2022050400626240000",
+   "reason": "format-incoherent",
+   "detail": "7,25 € pour 1 kg = 7,25 €/kg, mais l'enseigne affiche 6,52 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4729,7 +4721,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4737,7 +4729,7 @@
    "name": "Vinaigre Yuzu",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Vinaigres/Vinaigre-Yuzu/p/S2023041700696040000",
    "reason": "prix-aberrant",
-   "detail": "34,95 €/l contre une médiane de 7,98 €/l (huiles-sauces/vinaigre/l)"
+   "detail": "34,95 €/l contre une médiane de 8,27 €/l (huiles-sauces/vinaigre/l)"
   },
   {
    "chainId": "delhaize",
