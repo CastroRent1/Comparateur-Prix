@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T10:05:07.521Z",
- "checked": 12113,
- "rejectedCount": 598,
+ "generatedAt": "2026-12-22T18:06:24.350Z",
+ "checked": 12112,
+ "rejectedCount": 600,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -338,14 +338,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-Poulet-Bio/p/F2009081200271710000",
    "reason": "format-incoherent",
    "detail": "10,32 € pour 0.2 kg = 51,60 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2009082100263710000",
-   "name": "Magret Canard",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Canard/Decoupe-de-canard/Magret-Canard/p/F2009082100263710000",
-   "reason": "format-incoherent",
-   "detail": "13,12 € pour 0.3 kg = 43,73 €/kg, mais l'enseigne affiche 34,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -689,7 +681,7 @@
    "name": "Homard Cuit",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Homard-Cuit/p/F2017101300009720000",
    "reason": "format-incoherent",
-   "detail": "52,49 € pour 0.6 kg = 87,48 €/kg, mais l'enseigne affiche 74,99 €/kg → publié sans format"
+   "detail": "45,49 € pour 0.6 kg = 75,82 €/kg, mais l'enseigne affiche 64,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -770,6 +762,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Cuisses-Poulet-mais-Coqardenne/p/F2019021200031450000",
    "reason": "format-incoherent",
    "detail": "5,93 € pour 0.45 kg = 13,18 €/kg, mais l'enseigne affiche 10,79 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2019022500032460000",
+   "name": "Côtes Porc Iberico",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Cotes-Porc-Iberico/p/F2019022500032460000",
+   "reason": "format-incoherent",
+   "detail": "13,30 € pour 9.8 kg = 1,36 €/kg, mais l'enseigne affiche 37,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1293,6 +1293,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2022072700104250000",
+   "name": "Olives à l'ail",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104250000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2022080300104550000",
    "name": "Epaules Lapin Parc",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Lapin/Epaules-Lapin-Parc/p/F2022080300104550000",
@@ -1433,7 +1441,7 @@
    "name": "Filet Pur Irlandais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Irlandais/p/F2024020900130960000",
    "reason": "format-incoherent",
-   "detail": "10,08 € pour 0.14 kg = 72,00 €/kg, mais l'enseigne affiche 55,99 €/kg → publié sans format"
+   "detail": "10,44 € pour 0.14 kg = 74,57 €/kg, mais l'enseigne affiche 57,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1709,6 +1717,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024072500142170000",
+   "name": "Steak Pelé Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Pele-Boeuf-Belge/p/F2024072500142170000",
+   "reason": "format-incoherent",
+   "detail": "6,05 € pour 0.2475 kg = 24,44 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
@@ -1898,14 +1914,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Maredsous/p/F2024082200145920000",
    "reason": "format-incoherent",
    "detail": "7,20 € pour 0.18 kg = 40,00 €/kg, mais l'enseigne affiche 29,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024082300146080000",
-   "name": "Vieux Brugge Bloc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
-   "reason": "format-incoherent",
-   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2353,7 +2361,7 @@
    "name": "Rôti de Marcassin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Roti-de-Marcassin/p/F2026060800337130000",
    "reason": "format-incoherent",
-   "detail": "23,39 € pour 0.48 kg = 48,73 €/kg, mais l'enseigne affiche 38,99 €/kg → publié sans format"
+   "detail": "22,19 € pour 0.48 kg = 46,23 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3650,6 +3658,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Peches-en-conserve/Demies-Peches-Jus/p/S2018051700057540000",
    "reason": "format-incoherent",
    "detail": "4,75 € pour 0.825 kg = 5,76 €/kg, mais l'enseigne affiche 10,11 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2018120700136990000",
+   "name": "Mandarines Jus",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Autres-fruits-en-conserve/Mandarines-Jus/p/S2018120700136990000",
+   "reason": "format-incoherent",
+   "detail": "1,75 € pour 0.3 kg = 5,83 €/kg, mais l'enseigne affiche 10,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
