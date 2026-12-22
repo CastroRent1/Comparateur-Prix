@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T18:06:24.350Z",
- "checked": 12112,
- "rejectedCount": 600,
+ "generatedAt": "2026-12-22T23:29:47.776Z",
+ "checked": 12109,
+ "rejectedCount": 599,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -309,14 +309,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2009042100245500000",
-   "name": "Dos de cabillaud Pané",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poisson-panes/Dos-de-cabillaud-Pane/p/F2009042100245500000",
-   "reason": "format-incoherent",
-   "detail": "8,12 € pour 0.2 kg = 40,60 €/kg, mais l'enseigne affiche 28,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2009071000572610000",
    "name": "Jambonneau cuit",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambonneau-cuit/p/F2009071000572610000",
@@ -362,14 +354,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Dinde/Preparations-de-dinde/Pita-Dinde/p/F2009090800931510000",
    "reason": "format-incoherent",
    "detail": "6,30 € pour 0.315 kg = 20,00 €/kg, mais l'enseigne affiche 17,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2009102800207710000",
-   "name": "Filets de hareng Oignons",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Oignons/p/F2009102800207710000",
-   "reason": "format-incoherent",
-   "detail": "5,79 € pour 0.4 kg = 14,47 €/kg, mais l'enseigne affiche 11,58 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -458,14 +442,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Poulet-entier/Poulet-Halal/p/F2012061500275700000",
    "reason": "format-incoherent",
    "detail": "6,89 € pour 0.9 kg = 7,66 €/kg, mais l'enseigne affiche 5,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2013082300864700000",
-   "name": "Cougnou Sucre Tradition",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Pain-de-saison/Cougnou-Sucre-Tradition/p/F2013082300864700000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.125 kg = 23,92 €/kg, mais l'enseigne affiche 21,53 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -570,14 +546,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Jambon-a-l-os-authentique-Sans-gluten/p/F2016041200588400000",
    "reason": "format-incoherent",
    "detail": "4,87 € pour 0.13 kg = 37,46 €/kg, mais l'enseigne affiche 32,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2016072800539600000",
-   "name": "Jambon Ganda sous vide 120 g",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-crus-et-fumes/Jambon-seche/Jambon-Ganda-sous-vide-120-g/p/F2016072800539600000",
-   "reason": "format-incoherent",
-   "detail": "4,99 € pour 0.12 kg = 41,58 €/kg, mais l'enseigne affiche 62,38 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1061,6 +1029,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2020030900053760000",
+   "name": "Clementines",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Mandarines-and-Clementines/Clementines/p/F2020030900053760000",
+   "reason": "format-incoherent",
+   "detail": "8,95 € pour 1.499 kg = 5,97 €/kg, mais l'enseigne affiche 5,37 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2020060800060060000",
    "name": "Filet de poulet BIO",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Filet-de-poulet-BIO/p/F2020060800060060000",
@@ -1202,6 +1178,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Fromages/Gouda-Sapin-de-Noel-125g/p/F2021081100085540000",
    "reason": "format-incoherent",
    "detail": "2,19 € pour 0.125 kg = 17,52 €/kg, mais l'enseigne affiche 10,95 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2021082500086110000",
+   "name": "Mandarines",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Mandarines-and-Clementines/Mandarines/p/F2021082500086110000",
+   "reason": "format-incoherent",
+   "detail": "0,49 € pour 0.1 kg = 4,90 €/kg, mais l'enseigne affiche 4,41 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1861,6 +1845,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024081400145360000",
+   "name": "Cambozola",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-bleus-persilles/Cambozola/p/F2024081400145360000",
+   "reason": "format-incoherent",
+   "detail": "4,05 € pour 0.122 kg = 33,20 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024081600145410000",
    "name": "Filet Pur Porc Black pepper",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Produits-de-fin-d-annee/Filet-Pur-Porc-Black-pepper/p/F2024081600145410000",
@@ -2498,14 +2490,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-Volaille/p/F2026071500340270000",
    "reason": "format-incoherent",
    "detail": "10,63 € pour 0.504 kg = 21,09 €/kg, mais l'enseigne affiche 18,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026071600340470000",
-   "name": "Poulet Tikka masala",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Cuisine-du-monde/Poulet-Tikka-masala/p/F2026071600340470000",
-   "reason": "format-incoherent",
-   "detail": "5,49 € pour 0.35 kg = 15,69 €/kg, mais l'enseigne affiche 7,84 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3765,14 +3749,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2019060600259050000",
-   "name": "Panettone Mini Cioccolato",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-saisonniers/Panettone-Mini-Cioccolato/p/S2019060600259050000",
-   "reason": "format-incoherent",
-   "detail": "2,19 € pour 0.1 kg = 21,90 €/kg, mais l'enseigne affiche 10,95 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2019062000265020000",
    "name": "Fruit Cocktail",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Fruits-cocktail-en-conserve/Fruit-Cocktail/p/S2019062000265020000",
@@ -3981,14 +3957,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2022050400626240000",
-   "name": "Biscuits Nic Nac ABC",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-enfants/Biscuits-Nic-Nac-ABC/p/S2022050400626240000",
-   "reason": "format-incoherent",
-   "detail": "7,25 € pour 1 kg = 7,25 €/kg, mais l'enseigne affiche 6,52 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2022062500634090000",
    "name": "Cornichon L'Original",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Condiments/Cornichons/Cornichon-L-Original/p/S2022062500634090000",
@@ -4026,6 +3994,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Autres-legumes-en-conserve/Salsifi-en-conserve/Salsifis-Coupes/p/S2022120500663510000",
    "reason": "format-incoherent",
    "detail": "1,89 € pour 0.34 kg = 5,56 €/kg, mais l'enseigne affiche 9,22 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2023041400695800000",
+   "name": "Chocolat Prestige Tube T8",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Chocolats-saisonniers/Chocolats-de-Noel-and-Nouvel-An/Chocolat-Prestige-Tube-T8/p/S2023041400695800000",
+   "reason": "format-incoherent",
+   "detail": "4,19 € pour 0.083 kg = 50,48 €/kg, mais l'enseigne affiche 25,24 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4229,6 +4205,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2025041400846840000",
+   "name": "Bonbons Cuberdons Mix",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Confiserie/Saisonnier/Bonbons-Cuberdons-Mix/p/S2025041400846840000",
+   "reason": "format-incoherent",
+   "detail": "6,89 € pour 0.224 kg = 30,76 €/kg, mais l'enseigne affiche 15,38 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2025051900104600000",
    "name": "Thé Noir Yellow Label 25S",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Noir-Yellow-Label-25S/p/S2025051900104600000",
@@ -4309,6 +4293,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2026040200952660000",
+   "name": "Biscuits Mini sablé Etoile",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-saisonniers/Biscuits-Mini-sable-Etoile/p/S2026040200952660000",
+   "reason": "format-incoherent",
+   "detail": "3,25 € pour 0.125 kg = 26,00 €/kg, mais l'enseigne affiche 13,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2026041400956010000",
    "name": "Champignons Emincés",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Champignons-en-conserve/Champignons-entiers-en-conserve/Champignons-Eminces/p/S2026041400956010000",
@@ -4361,7 +4353,7 @@
    "name": "Lipton Ice tea Citron",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Lipton-Ice-tea-Citron/p/S2026083100989670000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 2,08 €/l (sodas/the-glace/l)"
+   "detail": "15,89 €/l contre une médiane de 2,13 €/l (sodas/the-glace/l)"
   },
   {
    "chainId": "delhaize",
@@ -4385,7 +4377,7 @@
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
    "reason": "prix-aberrant",
-   "detail": "11,08 €/l contre une médiane de 1,78 €/l (sodas/cola/l)"
+   "detail": "11,08 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4393,7 +4385,7 @@
    "name": "Sirop Pepsi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi/p/S2026081800986780000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,78 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4401,7 +4393,7 @@
    "name": "Sirop Pepsi Lime Zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,78 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4409,7 +4401,7 @@
    "name": "Sirop Pepsi zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-zero/p/S2026081900987320000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,78 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4417,7 +4409,7 @@
    "name": "Eau minérale naturelle Pétillante",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-petillante/Eau-minerale-naturelle-Petillante/p/S2024030900757440099",
    "reason": "prix-aberrant",
-   "detail": "4,93 €/l contre une médiane de 0,99 €/l (eau/petillante/l)"
+   "detail": "4,93 €/l contre une médiane de 0,98 €/l (eau/petillante/l)"
   },
   {
    "chainId": "delhaize",
