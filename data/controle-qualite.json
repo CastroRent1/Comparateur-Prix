@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T02:02:50.254Z",
- "checked": 12140,
- "rejectedCount": 597,
+ "generatedAt": "2026-12-22T10:05:07.521Z",
+ "checked": 12113,
+ "rejectedCount": 598,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -517,14 +517,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2014111000262710000",
-   "name": "Queue de cabillaud",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Queue-de-cabillaud/p/F2014111000262710000",
-   "reason": "format-incoherent",
-   "detail": "6,16 € pour 0.2 kg = 30,80 €/kg, mais l'enseigne affiche 27,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2014122200165100000",
    "name": "Smoothie Yaourt Ananas Citron vert",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Fruits/Yaourt-aux-fruits/Smoothie-Yaourt-Ananas-Citron-vert/p/F2014122200165100000",
@@ -626,6 +618,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Yaourt-a-la-grecque/Yaourt-grec-authentique-nature-0-m-g-/p/F2017020100118600000",
    "reason": "format-incoherent",
    "detail": "1,85 € pour 0.17 kg = 10,88 €/kg, mais l'enseigne affiche 12,33 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2017042800537900000",
+   "name": "Medaillon Iberico",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Medaillon-Iberico/p/F2017042800537900000",
+   "reason": "format-incoherent",
+   "detail": "8,88 € pour 6.72 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -941,14 +941,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2019051400037830000",
-   "name": "Tete pressee tomates tranches",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Tete-pressee-tomates-tranches/p/F2019051400037830000",
-   "reason": "format-incoherent",
-   "detail": "2,68 € pour 0.13 kg = 20,62 €/kg, mais l'enseigne affiche 17,89 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2019051400037840000",
    "name": "Salami de dinde",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Salami-de-dinde/p/F2019051400037840000",
@@ -1205,6 +1197,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2021081100085540000",
+   "name": "Gouda Sapin de Noel 125g",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Fromages/Gouda-Sapin-de-Noel-125g/p/F2021081100085540000",
+   "reason": "format-incoherent",
+   "detail": "2,19 € pour 0.125 kg = 17,52 €/kg, mais l'enseigne affiche 10,95 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2021102100089360000",
    "name": "Poires Conference Emballé 4PC",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Pommes-et-poires/Poires/Poires-Conference-Emballe-4PC/p/F2021102100089360000",
@@ -1357,6 +1357,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2023121900129140000",
+   "name": "Filet Poulet Cuit et fumé",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Preparations-de-poulet/Filet-Poulet-Cuit-et-fume/p/F2023121900129140000",
+   "reason": "format-incoherent",
+   "detail": "3,99 € pour 0.17 kg = 23,47 €/kg, mais l'enseigne affiche 26,60 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2023122700129440000",
    "name": "Poulet filet poitrine",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Poulet-filet-poitrine/p/F2023122700129440000",
@@ -1450,14 +1458,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Butcher-Burger-Angus-Mini/p/F2024020900131060000",
    "reason": "format-incoherent",
    "detail": "7,89 € pour 0.3 kg = 26,30 €/kg, mais l'enseigne affiche 21,92 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024020900131070000",
-   "name": "Black Angus Entrecôte",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Black-Angus-Entrecote/p/F2024020900131070000",
-   "reason": "format-incoherent",
-   "detail": "14,62 € pour 0.28 kg = 52,21 €/kg, mais l'enseigne affiche 58,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1869,11 +1869,11 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024082000145680000",
-   "name": "Filet de plie",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-plie/p/F2024082000145680000",
+   "productKey": "F2024081900145530000",
+   "name": "Manchego",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
    "reason": "format-incoherent",
-   "detail": "6,93 € pour 0.14 kg = 49,50 €/kg, mais l'enseigne affiche 31,49 €/kg → publié sans format"
+   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2170,6 +2170,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
    "reason": "format-incoherent",
    "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2025071600160270000",
+   "name": "Olives vertes",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-vertes/p/F2025071600160270000",
+   "reason": "format-incoherent",
+   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4417,7 +4425,7 @@
    "name": "Farine d'amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-d-amande-Bio/p/S2019081300291530000",
    "reason": "prix-aberrant",
-   "detail": "38,75 €/kg contre une médiane de 2,42 €/kg (farine-sucre/farine/kg)"
+   "detail": "38,75 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4425,7 +4433,7 @@
    "name": "Farine de noisette Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-de-noisette-Bio/p/S2021021600511080000",
    "reason": "prix-aberrant",
-   "detail": "27,45 €/kg contre une médiane de 2,42 €/kg (farine-sucre/farine/kg)"
+   "detail": "27,45 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4433,7 +4441,7 @@
    "name": "Farine Châtaigne Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Chataigne-Bio/p/S2022120700664190000",
    "reason": "prix-aberrant",
-   "detail": "20,50 €/kg contre une médiane de 2,42 €/kg (farine-sucre/farine/kg)"
+   "detail": "20,50 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4441,7 +4449,7 @@
    "name": "Farine Amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Amande-Bio/p/S2026082100988160000",
    "reason": "prix-aberrant",
-   "detail": "31,96 €/kg contre une médiane de 2,42 €/kg (farine-sucre/farine/kg)"
+   "detail": "31,96 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
