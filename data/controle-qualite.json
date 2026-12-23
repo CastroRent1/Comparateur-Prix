@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-23T09:07:10.874Z",
- "checked": 12121,
- "rejectedCount": 597,
+ "generatedAt": "2026-12-23T17:52:18.733Z",
+ "checked": 12128,
+ "rejectedCount": 596,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -338,6 +338,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-Poulet-Bio/p/F2009081200271710000",
    "reason": "format-incoherent",
    "detail": "10,32 € pour 0.2 kg = 51,60 €/kg, mais l'enseigne affiche 29,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2009082100263710000",
+   "name": "Magret Canard",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Canard/Decoupe-de-canard/Magret-Canard/p/F2009082100263710000",
+   "reason": "format-incoherent",
+   "detail": "13,12 € pour 0.3 kg = 43,73 €/kg, mais l'enseigne affiche 34,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1282,14 +1290,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Huitres/Huitres-plates-Europe-12pc/p/F2022072500104180000",
    "reason": "format-incoherent",
    "detail": "21,99 € pour 1.2 kg = 18,32 €/kg, mais l'enseigne affiche 24,43 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2022072700104250000",
-   "name": "Olives à l'ail",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-a-l-ail/p/F2022072700104250000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2410,14 +2410,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Produits-de-fin-d-annee/Roti-Facon-provencale/p/F2026061100337570000",
    "reason": "format-incoherent",
    "detail": "12,74 € pour 0.75 kg = 16,99 €/kg, mais l'enseigne affiche 14,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026061500337740000",
-   "name": "Faisan Filet Style Asian",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Sauces-et-fonds/Faisan-Filet-Style-Asian/p/F2026061500337740000",
-   "reason": "format-incoherent",
-   "detail": "11,60 € pour 0.25 kg = 46,40 €/kg, mais l'enseigne affiche 39,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4721,7 +4713,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
