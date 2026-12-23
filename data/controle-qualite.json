@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T23:29:47.776Z",
- "checked": 12109,
- "rejectedCount": 599,
+ "generatedAt": "2026-12-23T09:07:10.874Z",
+ "checked": 12121,
+ "rejectedCount": 597,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -122,6 +122,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Dos-de-cabillaud/p/F1993091300231900000",
    "reason": "format-incoherent",
    "detail": "13,00 € pour 0.15 kg = 86,67 €/kg, mais l'enseigne affiche 39,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F1995051100237200000",
+   "name": "Filet de poitrine Pintadeau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Pintade/Decoupe-de-pintade/Filet-de-poitrine-Pintadeau/p/F1995051100237200000",
+   "reason": "format-incoherent",
+   "detail": "7,16 € pour 0.18 kg = 39,78 €/kg, mais l'enseigne affiche 34,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -338,6 +346,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Decoupe-de-poulet/Filet-de-cuisses-Poulet-Bio/p/F2009082100919210000",
    "reason": "format-incoherent",
    "detail": "9,37 € pour 0.3 kg = 31,23 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2009082700263810000",
+   "name": "Pintadeau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Pintade/Pintade-entiere/Pintadeau/p/F2009082700263810000",
+   "reason": "format-incoherent",
+   "detail": "13,74 € pour 1 kg = 13,74 €/kg, mais l'enseigne affiche 12,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -950,7 +966,7 @@
   {
    "chainId": "delhaize",
    "productKey": "F2019081300042190000",
-   "name": "Premium Plateau",
+   "name": "Taste of Inspirations Plateau Premium",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Premium-Plateau/p/F2019081300042190000",
    "reason": "format-incoherent",
    "detail": "22,10 € pour 0.54 kg = 40,93 €/kg, mais l'enseigne affiche 32,99 €/kg → publié sans format"
@@ -973,6 +989,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2019082000042900000",
+   "name": "Coquelet farci Dattes et lard",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Produits-de-fin-d-annee/Coquelet-farci-Dattes-et-lard/p/F2019082000042900000",
+   "reason": "format-incoherent",
+   "detail": "15,00 € pour 0.45 kg = 33,33 €/kg, mais l'enseigne affiche 29,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2019090400044070000",
    "name": "Pâté crème",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Pate-creme/p/F2019090400044070000",
@@ -986,14 +1010,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Pate-de-campagne/p/F2019090400044080000",
    "reason": "format-incoherent",
    "detail": "2,47 € pour 0.11 kg = 22,45 €/kg, mais l'enseigne affiche 18,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2019091100044360000",
-   "name": "ETIVAZ AOP +14 MONTHS",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/ETIVAZ-AOP-14-MONTHS/p/F2019091100044360000",
-   "reason": "format-incoherent",
-   "detail": "2,49 € pour 0.2 kg = 12,45 €/kg, mais l'enseigne affiche 15,56 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1173,14 +1189,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2021081100085540000",
-   "name": "Gouda Sapin de Noel 125g",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Fromages/Gouda-Sapin-de-Noel-125g/p/F2021081100085540000",
-   "reason": "format-incoherent",
-   "detail": "2,19 € pour 0.125 kg = 17,52 €/kg, mais l'enseigne affiche 10,95 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2021082500086110000",
    "name": "Mandarines",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Mandarines-and-Clementines/Mandarines/p/F2021082500086110000",
@@ -1346,14 +1354,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Chimay-Fromage-Trappiste/p/F2023051000120640000",
    "reason": "format-incoherent",
    "detail": "5,40 € pour 0.15 kg = 36,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2023121900129140000",
-   "name": "Filet Poulet Cuit et fumé",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Poulet/Preparations-de-poulet/Filet-Poulet-Cuit-et-fume/p/F2023121900129140000",
-   "reason": "format-incoherent",
-   "detail": "3,99 € pour 0.17 kg = 23,47 €/kg, mais l'enseigne affiche 26,60 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2170,14 +2170,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Dessert-Mousse-Noix-de-coco-Chocolat/p/F2025071600160180000",
    "reason": "format-incoherent",
    "detail": "1,99 € pour 0.075 kg = 26,53 €/kg, mais l'enseigne affiche 19,90 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2025071600160270000",
-   "name": "Olives vertes",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Aperitifs-froids/Olives/Olives-vertes/p/F2025071600160270000",
-   "reason": "format-incoherent",
-   "detail": "2,99 € pour 0.13 kg = 23,00 €/kg, mais l'enseigne affiche 19,93 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4170,14 +4162,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricot-Noir/p/S2024112100803670000",
    "reason": "format-incoherent",
    "detail": "0,95 € pour 0.4 kg = 2,37 €/kg, mais l'enseigne affiche 3,58 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2025011500818220000",
-   "name": "Tomates séchées Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Olives-tapenades-et-autres/Autres/Tomates-sechees-Bio/p/S2025011500818220000",
-   "reason": "format-incoherent",
-   "detail": "3,15 € pour 0.19 kg = 16,58 €/kg, mais l'enseigne affiche 31,50 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
