@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T08:28:29.715Z",
- "checked": 12143,
+ "generatedAt": "2026-12-24T17:53:58.213Z",
+ "checked": 12145,
  "rejectedCount": 601,
  "rejected": [
   {
@@ -302,16 +302,16 @@
   {
    "chainId": "delhaize",
    "productKey": "F2008092500506000000",
-   "name": "Rôti ardennais Porc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Roti-ardennais-Porc/p/F2008092500506000000",
+   "name": "Rôti ardennais",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Roti-ardennais/p/F2008092500506000000",
    "reason": "format-incoherent",
    "detail": "12,62 € pour 0.75 kg = 16,83 €/kg, mais l'enseigne affiche 14,85 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
    "productKey": "F2008092500507000000",
-   "name": "Rôti ardennais Épicé Porc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Roti-ardennais-Epice-Porc/p/F2008092500507000000",
+   "name": "Rôti ardennais Épicé",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Roti-ardennais-Epice/p/F2008092500507000000",
    "reason": "format-incoherent",
    "detail": "13,05 € pour 0.75 kg = 17,40 €/kg, mais l'enseigne affiche 15,35 €/kg → publié sans format"
   },
@@ -709,14 +709,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2018031200013970000",
-   "name": "Mortadella Bologna Tranches",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Viandes-cuites/Viande-cuite-gamme-authentique/Mortadella-Bologna-Tranches/p/F2018031200013970000",
-   "reason": "format-incoherent",
-   "detail": "6,09 € pour 0.16 kg = 38,06 €/kg, mais l'enseigne affiche 30,45 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2018110500026520000",
    "name": "Oranges de table 4 pièces",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Oranges-classiques/Oranges-de-table-4-pieces/p/F2018110500026520000",
@@ -991,7 +983,7 @@
    "chainId": "delhaize",
    "productKey": "F2019081300042190000",
    "name": "Taste of Inspirations Plateau Premium",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Premium-Plateau/p/F2019081300042190000",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Taste-of-Inspirations-Plateau-Premium/p/F2019081300042190000",
    "reason": "format-incoherent",
    "detail": "22,10 € pour 0.54 kg = 40,93 €/kg, mais l'enseigne affiche 32,99 €/kg → publié sans format"
   },
@@ -1734,8 +1726,8 @@
   {
    "chainId": "delhaize",
    "productKey": "F2024072500142830000",
-   "name": "Chateaubriand Boeuf",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Chateaubriand-Boeuf-Belge/p/F2024072500142830000",
+   "name": "Chateaubriand Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Chateaubriand-Boeuf/p/F2024072500142830000",
    "reason": "format-incoherent",
    "detail": "7,95 € pour 0.18 kg = 44,17 €/kg, mais l'enseigne affiche 26,49 €/kg → publié sans format"
   },
@@ -2418,6 +2410,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Produits-de-fin-d-annee/Roti-Facon-provencale/p/F2026061100337570000",
    "reason": "format-incoherent",
    "detail": "12,74 € pour 0.75 kg = 16,99 €/kg, mais l'enseigne affiche 14,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026061500337740000",
+   "name": "Faisan Filet Style Asian",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Sauces-et-fonds/Faisan-Filet-Style-Asian/p/F2026061500337740000",
+   "reason": "format-incoherent",
+   "detail": "11,60 € pour 0.25 kg = 46,40 €/kg, mais l'enseigne affiche 39,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
