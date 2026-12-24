@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T17:53:58.213Z",
+ "generatedAt": "2026-12-24T23:13:38.453Z",
  "checked": 12145,
- "rejectedCount": 601,
+ "rejectedCount": 596,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -162,14 +162,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Vinaigre/p/F1998060400221700000",
    "reason": "format-incoherent",
    "detail": "3,69 € pour 0.35 kg = 10,54 €/kg, mais l'enseigne affiche 20,50 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F1998060500226100000",
-   "name": "Rollmops Vinaigre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Rollmops-Vinaigre/p/F1998060500226100000",
-   "reason": "format-incoherent",
-   "detail": "3,79 € pour 0.35 kg = 10,83 €/kg, mais l'enseigne affiche 21,06 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -466,14 +458,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Ricotta-mascarpone-feta-et-mozzarella/Feta-et-mozzarella/Mozzarella-Classica-Mini-boules/p/F2011062100191100000",
    "reason": "format-incoherent",
    "detail": "1,10 € pour 0.28 kg = 3,93 €/kg, mais l'enseigne affiche 7,33 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2012031200120900000",
-   "name": "Coulis Fruits Exotiques",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Coulis-Fruits-Exotiques/p/F2012031200120900000",
-   "reason": "format-incoherent",
-   "detail": "5,29 € pour 0.25 l = 21,16 €/l, mais l'enseigne affiche 12,70 €/l → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1058,6 +1042,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-fumes/Maquereau/Dos-de-maquereau-Fume-Sans-aretes/p/F2020022400052560000",
    "reason": "format-incoherent",
    "detail": "5,40 € pour 0.1 kg = 54,00 €/kg, mais l'enseigne affiche 35,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2020030900053760000",
+   "name": "Clementines",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Mandarines-and-Clementines/Clementines/p/F2020030900053760000",
+   "reason": "format-incoherent",
+   "detail": "8,95 € pour 1.499 kg = 5,97 €/kg, mais l'enseigne affiche 5,37 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1662,8 +1654,8 @@
   {
    "chainId": "delhaize",
    "productKey": "F2024061200137230000",
-   "name": "Chipolata Maxi Pack Porc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Maxi-Pack/p/F2024061200137230000",
+   "name": "Chipolata Maxi Pack",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Maxi-Pack-Porc/p/F2024061200137230000",
    "reason": "format-incoherent",
    "detail": "8,59 € pour 0.18 kg = 47,72 €/kg, mais l'enseigne affiche 8,95 €/kg → publié sans format"
   },
@@ -1711,7 +1703,7 @@
    "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf-Belge/p/F2024072500142250000",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf/p/F2024072500142250000",
    "reason": "format-incoherent",
    "detail": "8,40 € pour 0.18 kg = 46,67 €/kg, mais l'enseigne affiche 27,99 €/kg → publié sans format"
   },
@@ -1735,7 +1727,7 @@
    "chainId": "delhaize",
    "productKey": "F2024072600142860000",
    "name": "Rumsteak Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rumsteak-Boeuf-Belge/p/F2024072600142860000",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rumsteak-Boeuf/p/F2024072600142860000",
    "reason": "format-incoherent",
    "detail": "5,00 € pour 0.18 kg = 27,78 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
   },
@@ -1823,7 +1815,7 @@
    "chainId": "delhaize",
    "productKey": "F2024080100144120000",
    "name": "Steak Moulu Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Moulu-Bio/p/F2024080100144120000",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Moulu-boeuf-Bio/p/F2024080100144120000",
    "reason": "format-incoherent",
    "detail": "6,11 € pour 0.225 kg = 27,16 €/kg, mais l'enseigne affiche 23,49 €/kg → publié sans format"
   },
@@ -2361,7 +2353,7 @@
    "name": "Biche Civet",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Biche-Civet/p/F2026060800337220000",
    "reason": "format-incoherent",
-   "detail": "14,50 € pour 0.4 kg = 36,25 €/kg, mais l'enseigne affiche 28,99 €/kg → publié sans format"
+   "detail": "13,50 € pour 0.4 kg = 33,75 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2850,14 +2842,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Condiments/Cornichons/Cornichons-Aigres-doux/p/S2001061800012160000",
    "reason": "format-incoherent",
    "detail": "3,09 € pour 0.33 kg = 9,36 €/kg, mais l'enseigne affiche 16,70 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2001111400270200000",
-   "name": "Broccoli Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-nature-surgeles/Choux-surgeles/Broccoli-Bio/p/S2001111400270200000",
-   "reason": "format-incoherent",
-   "detail": "1,47 € pour 0.45 kg = 3,27 €/kg, mais l'enseigne affiche 3,68 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3893,14 +3877,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2020112600472740000",
-   "name": "Saucisses Wiener",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisses-Wiener/p/S2020112600472740000",
-   "reason": "format-incoherent",
-   "detail": "1,69 € pour 0.4 kg = 4,22 €/kg, mais l'enseigne affiche 9,39 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2020120400474700000",
    "name": "Saucisses Apero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisses-Apero/p/S2020120400474700000",
@@ -4205,14 +4181,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025041000843650000",
-   "name": "Mix Préparation glace chocolat noir",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Mix-desserts/Mix-Preparation-glace-chocolat-noir/p/S2025041000843650000",
-   "reason": "format-incoherent",
-   "detail": "5,69 € pour 0.21 kg = 27,10 €/kg, mais l'enseigne affiche 45,52 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025051900104600000",
    "name": "Thé Noir Yellow Label 25S",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Noir-Yellow-Label-25S/p/S2025051900104600000",
@@ -4293,6 +4261,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2026040200952660000",
+   "name": "Biscuits Mini sablé Etoile",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-saisonniers/Biscuits-Mini-sable-Etoile/p/S2026040200952660000",
+   "reason": "format-incoherent",
+   "detail": "3,25 € pour 0.125 kg = 26,00 €/kg, mais l'enseigne affiche 13,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2026041400956010000",
    "name": "Champignons Emincés",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Champignons-en-conserve/Champignons-entiers-en-conserve/Champignons-Eminces/p/S2026041400956010000",
@@ -4306,14 +4282,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Infusion-menthe-and-herbes-marrocaines/p/S2026041600957110000",
    "reason": "format-incoherent",
    "detail": "3,29 € pour 0.04 kg = 82,25 €/kg, mais l'enseigne affiche 126,54 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2026052900968830000",
-   "name": "Popcorn Classic Sweet & Salt",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Popcorn-et-mais-en-grains/Popcorn/Popcorn-Classic-Sweet-and-Salt/p/S2026052900968830000",
-   "reason": "format-incoherent",
-   "detail": "1,69 € pour 0.1 kg = 16,90 €/kg, mais l'enseigne affiche 12,67 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4373,14 +4341,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2017082304174220099",
-   "name": "Regular Cola Soda 33Cl",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sodas/Colas/Cola-classique/Regular-Cola-Soda-33Cl/p/S2017082304174220099",
-   "reason": "prix-aberrant",
-   "detail": "12,88 €/l contre une médiane de 1,78 €/l (sodas/cola/l)"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2024041300762810000",
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
@@ -4417,7 +4377,7 @@
    "name": "Eau minérale naturelle Pétillante",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-petillante/Eau-minerale-naturelle-Petillante/p/S2024030900757440099",
    "reason": "prix-aberrant",
-   "detail": "4,93 €/l contre une médiane de 0,99 €/l (eau/petillante/l)"
+   "detail": "4,93 €/l contre une médiane de 0,98 €/l (eau/petillante/l)"
   },
   {
    "chainId": "delhaize",
