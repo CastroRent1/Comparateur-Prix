@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T00:38:42.152Z",
- "checked": 12130,
- "rejectedCount": 600,
+ "generatedAt": "2026-12-24T08:28:29.715Z",
+ "checked": 12143,
+ "rejectedCount": 601,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -190,8 +190,8 @@
   {
    "chainId": "delhaize",
    "productKey": "F2000051100509600000",
-   "name": "Hachis Agneau Sans épices",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Haches/Hachis-Agneau-Sans-epices/p/F2000051100509600000",
+   "name": "Hachis Agneau Sans épices Celtic",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Haches/Hachis-Agneau-Sans-epices-Celtic/p/F2000051100509600000",
    "reason": "format-incoherent",
    "detail": "6,46 € pour 0.3 kg = 21,53 €/kg, mais l'enseigne affiche 18,45 €/kg → publié sans format"
   },
@@ -318,8 +318,8 @@
   {
    "chainId": "delhaize",
    "productKey": "F2008092500508110000",
-   "name": "Filet pur Ardennais Porc",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Filet-pur-Ardennais-Porc/p/F2008092500508110000",
+   "name": "Filet pur Ardennais",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Filet-pur-Ardennais/p/F2008092500508110000",
    "reason": "format-incoherent",
    "detail": "9,51 € pour 0.42 kg = 22,64 €/kg, mais l'enseigne affiche 18,29 €/kg → publié sans format"
   },
@@ -1453,6 +1453,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024020900131070000",
+   "name": "Black Angus Entrecôte",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Black-Angus-Entrecote/p/F2024020900131070000",
+   "reason": "format-incoherent",
+   "detail": "14,62 € pour 0.28 kg = 52,21 €/kg, mais l'enseigne affiche 58,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024020900131080000",
    "name": "Contrefilet Limousin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Contrefilet-Limousin/p/F2024020900131080000",
@@ -1807,7 +1815,7 @@
    "chainId": "delhaize",
    "productKey": "F2024080100144080000",
    "name": "Filet Americain Bio",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Americain-Bio/p/F2024080100144080000",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Americain-Boeuf-Bio/p/F2024080100144080000",
    "reason": "format-incoherent",
    "detail": "5,25 € pour 0.225 kg = 23,33 €/kg, mais l'enseigne affiche 20,99 €/kg → publié sans format"
   },
@@ -1877,11 +1885,11 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024081900145530000",
-   "name": "Manchego",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
+   "productKey": "F2024082000145680000",
+   "name": "Filet de plie",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-plie/p/F2024082000145680000",
    "reason": "format-incoherent",
-   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
+   "detail": "6,93 € pour 0.14 kg = 49,50 €/kg, mais l'enseigne affiche 31,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1954,14 +1962,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Veau/p/F2024091600147230000",
    "reason": "format-incoherent",
    "detail": "5,58 € pour 0.24 kg = 23,25 €/kg, mais l'enseigne affiche 19,59 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024091600147330000",
-   "name": "Osso Bucco Veau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Osso-Bucco-Veau/p/F2024091600147330000",
-   "reason": "format-incoherent",
-   "detail": "5,52 € pour 0.2 kg = 27,60 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4417,7 +4417,7 @@
    "name": "Eau minérale naturelle Pétillante",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-petillante/Eau-minerale-naturelle-Petillante/p/S2024030900757440099",
    "reason": "prix-aberrant",
-   "detail": "4,93 €/l contre une médiane de 0,98 €/l (eau/petillante/l)"
+   "detail": "4,93 €/l contre une médiane de 0,99 €/l (eau/petillante/l)"
   },
   {
    "chainId": "delhaize",
@@ -4441,7 +4441,7 @@
    "name": "Farine d'amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-d-amande-Bio/p/S2019081300291530000",
    "reason": "prix-aberrant",
-   "detail": "38,75 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
+   "detail": "38,75 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4449,7 +4449,7 @@
    "name": "Farine de noisette Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-de-noisette-Bio/p/S2021021600511080000",
    "reason": "prix-aberrant",
-   "detail": "27,45 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
+   "detail": "27,45 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4457,7 +4457,7 @@
    "name": "Farine Châtaigne Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Chataigne-Bio/p/S2022120700664190000",
    "reason": "prix-aberrant",
-   "detail": "20,50 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
+   "detail": "20,50 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4465,7 +4465,15 @@
    "name": "Farine Amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Amande-Bio/p/S2026082100988160000",
    "reason": "prix-aberrant",
-   "detail": "31,96 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
+   "detail": "31,96 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2026091400992000000",
+   "name": "Farine Châtagine Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Chatagine-Bio/p/S2026091400992000000",
+   "reason": "prix-aberrant",
+   "detail": "19,98 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
