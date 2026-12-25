@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T23:13:38.453Z",
- "checked": 12145,
- "rejectedCount": 596,
+ "generatedAt": "2026-12-25T08:42:13.697Z",
+ "checked": 12158,
+ "rejectedCount": 595,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1429,14 +1429,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024020900131060000",
-   "name": "Butcher Burger Angus Mini",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Butcher-Burger-Angus-Mini/p/F2024020900131060000",
-   "reason": "format-incoherent",
-   "detail": "7,89 € pour 0.3 kg = 26,30 €/kg, mais l'enseigne affiche 21,92 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024020900131070000",
    "name": "Black Angus Entrecôte",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Black-Angus-Entrecote/p/F2024020900131070000",
@@ -1709,6 +1701,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024072500142570000",
+   "name": "Filet Pur Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Boeuf-Belge/p/F2024072500142570000",
+   "reason": "format-incoherent",
+   "detail": "13,50 € pour 0.198 kg = 68,18 €/kg, mais l'enseigne affiche 44,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024072500142750000",
    "name": "Biefstuk Rund Gepeld-Bavette BelgischSteak Boeuf Pelé-Bavette Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Biefstuk-Rund-Gepeld-Bavette-BelgischSteak-Boeuf-Pele-Bavette-Belge/p/F2024072500142750000",
@@ -1798,7 +1798,7 @@
   {
    "chainId": "delhaize",
    "productKey": "F2024080100144080000",
-   "name": "Filet Americain Bio",
+   "name": "Filet Americain Boeuf Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Americain-Boeuf-Bio/p/F2024080100144080000",
    "reason": "format-incoherent",
    "detail": "5,25 € pour 0.225 kg = 23,33 €/kg, mais l'enseigne affiche 20,99 €/kg → publié sans format"
@@ -1877,6 +1877,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024082200145820000",
+   "name": "Fromage Corsendonk Belge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Fromage-Corsendonk-Belge-Bloc/p/F2024082200145820000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024082200145880000",
    "name": "Reblochon",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Reblochon/p/F2024082200145880000",
@@ -1922,14 +1930,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Loup-de-mer-Islande/p/F2024090300146740000",
    "reason": "format-incoherent",
    "detail": "7,15 € pour 0.13 kg = 55,00 €/kg, mais l'enseigne affiche 32,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024090300146760000",
-   "name": "Sebaste Islande",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Sebaste-Islande/p/F2024090300146760000",
-   "reason": "format-incoherent",
-   "detail": "5,67 € pour 0.15 kg = 37,80 €/kg, mais l'enseigne affiche 31,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4090,14 +4090,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Epice-Safran-Filament/p/S2024050300353300000",
    "reason": "format-incoherent",
    "detail": "6,25 € pour 0.001 kg = 6250,00 €/kg, mais l'enseigne affiche 12500,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2024050300353700000",
-   "name": "Safran Poudre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
-   "reason": "format-incoherent",
-   "detail": "3,29 € pour 0.0006 kg = 5483,33 €/kg, mais l'enseigne affiche 54,83 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
