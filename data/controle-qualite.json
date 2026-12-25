@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-25T08:42:13.697Z",
- "checked": 12158,
- "rejectedCount": 595,
+ "generatedAt": "2026-12-25T17:44:55.362Z",
+ "checked": 12159,
+ "rejectedCount": 593,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1677,14 +1677,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072500142140000",
-   "name": "Rosbif Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rosbif-Boeuf-Belge/p/F2024072500142140000",
-   "reason": "format-incoherent",
-   "detail": "19,49 € pour 0.675 kg = 28,87 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024072500142170000",
    "name": "Steak Pelé Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Pele-Boeuf-Belge/p/F2024072500142170000",
@@ -2337,7 +2329,7 @@
    "name": "Rôti de Marcassin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Roti-de-Marcassin/p/F2026060800337130000",
    "reason": "format-incoherent",
-   "detail": "22,19 € pour 0.48 kg = 46,23 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+   "detail": "23,39 € pour 0.48 kg = 48,73 €/kg, mais l'enseigne affiche 38,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4026,14 +4018,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Asperges-en-conserve/Asperges-blanches-en-conserve/Asperges-Blanches/p/S2023102600728520000",
    "reason": "format-incoherent",
    "detail": "1,52 € pour 0.19 kg = 8,00 €/kg, mais l'enseigne affiche 13,82 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2023112800732470000",
-   "name": "Haricots Blancs",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Blancs/p/S2023112800732470000",
-   "reason": "format-incoherent",
-   "detail": "1,89 € pour 0.8 kg = 2,36 €/kg, mais l'enseigne affiche 3,57 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
