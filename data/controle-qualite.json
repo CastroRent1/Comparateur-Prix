@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T17:00:11.192Z",
- "checked": 12146,
- "rejectedCount": 596,
+ "generatedAt": "2026-12-26T22:07:43.036Z",
+ "checked": 12139,
+ "rejectedCount": 595,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1053,14 +1053,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2020030900053760000",
-   "name": "Clementines",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Mandarines-and-Clementines/Clementines/p/F2020030900053760000",
-   "reason": "format-incoherent",
-   "detail": "8,95 € pour 1.499 kg = 5,97 €/kg, mais l'enseigne affiche 5,37 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2020060800060060000",
    "name": "Filet de poulet BIO",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Filet-de-poulet-BIO/p/F2020060800060060000",
@@ -1197,14 +1189,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2021082500086110000",
-   "name": "Mandarines",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Mandarines-and-Clementines/Mandarines/p/F2021082500086110000",
-   "reason": "format-incoherent",
-   "detail": "0,49 € pour 0.1 kg = 4,90 €/kg, mais l'enseigne affiche 4,41 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2021102100089360000",
    "name": "Poires Conference Emballé 4PC",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Pommes-et-poires/Poires/Poires-Conference-Emballe-4PC/p/F2021102100089360000",
@@ -1258,6 +1242,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Viennoiseries/Pains-au-lait-et-brioches/Brioches-Pepites-de-chocolat/p/F2022031800097360000",
    "reason": "format-incoherent",
    "detail": "2,45 € pour 0.225 kg = 10,89 €/kg, mais l'enseigne affiche 11,67 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2022032500097670000",
+   "name": "Escargots de Bourgogne",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Escargots-de-Bourgogne/p/F2022032500097670000",
+   "reason": "format-incoherent",
+   "detail": "7,39 € pour 0.12 kg = 61,58 €/kg, mais l'enseigne affiche 108,68 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1717,6 +1709,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024072500142220000",
+   "name": "Carbonnade Extra maigre Boeuf",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Carbonnade-Extra-maigre-Boeuf/p/F2024072500142220000",
+   "reason": "format-incoherent",
+   "detail": "6,40 € pour 0.45 kg = 14,22 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024072500142250000",
    "name": "Tournedos Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf/p/F2024072500142250000",
@@ -1738,14 +1738,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Chateaubriand-Boeuf/p/F2024072500142830000",
    "reason": "format-incoherent",
    "detail": "7,95 € pour 0.18 kg = 44,17 €/kg, mais l'enseigne affiche 26,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024072600142860000",
-   "name": "Rumsteak Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rumsteak-Boeuf/p/F2024072600142860000",
-   "reason": "format-incoherent",
-   "detail": "5,00 € pour 0.18 kg = 27,78 €/kg, mais l'enseigne affiche 24,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1922,6 +1914,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Homard-Cuit/p/F2024090300146670000",
    "reason": "format-incoherent",
    "detail": "72,99 € pour 0.8 kg = 91,24 €/kg, mais l'enseigne affiche 72,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024090300146720000",
+   "name": "Sole Mer du Nord",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Sole-Mer-du-Nord/p/F2024090300146720000",
+   "reason": "format-incoherent",
+   "detail": "9,18 € pour 0.15 kg = 61,20 €/kg, mais l'enseigne affiche 50,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4258,14 +4258,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cafes/Caps-Nescafe-Dolce-Gusto-et-compatibles-/Cafe-Lungo-Dolce-Gusto-Caps/p/S2026022400938790000",
    "reason": "format-incoherent",
    "detail": "3,99 € pour 0.078 kg = 51,15 €/kg, mais l'enseigne affiche 47,50 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2026040200952660000",
-   "name": "Biscuits Mini sablé Etoile",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-saisonniers/Biscuits-Mini-sable-Etoile/p/S2026040200952660000",
-   "reason": "format-incoherent",
-   "detail": "3,25 € pour 0.125 kg = 26,00 €/kg, mais l'enseigne affiche 13,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
