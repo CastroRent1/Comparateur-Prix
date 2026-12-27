@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-27T08:12:55.762Z",
- "checked": 12149,
- "rejectedCount": 596,
+ "generatedAt": "2026-12-27T17:39:33.760Z",
+ "checked": 12133,
+ "rejectedCount": 595,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -122,14 +122,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Dos-de-cabillaud/p/F1993091300231900000",
    "reason": "format-incoherent",
    "detail": "13,00 € pour 0.15 kg = 86,67 €/kg, mais l'enseigne affiche 39,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F1995051100237200000",
-   "name": "Filet de poitrine Pintadeau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Pintade/Decoupe-de-pintade/Filet-de-poitrine-Pintadeau/p/F1995051100237200000",
-   "reason": "format-incoherent",
-   "detail": "7,16 € pour 0.18 kg = 39,78 €/kg, mais l'enseigne affiche 34,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -613,6 +605,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2017042800535600000",
+   "name": "Filet pur Iberico",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Filet-pur-Iberico/p/F2017042800535600000",
+   "reason": "format-incoherent",
+   "detail": "11,10 € pour 8.4 kg = 1,32 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2017042800537900000",
    "name": "Medaillon Iberico",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Medaillon-Iberico/p/F2017042800537900000",
@@ -965,14 +965,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2019080700041910000",
-   "name": "Carpaccio saumon Prêt à manger",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Preparations-de-poisson-frais/Carpaccio-saumon-Pret-a-manger/p/F2019080700041910000",
-   "reason": "format-incoherent",
-   "detail": "8,12 € pour 0.12 kg = 67,67 €/kg, mais l'enseigne affiche 57,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2019081300042190000",
    "name": "Taste of Inspirations Plateau Premium",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Taste-of-Inspirations-Plateau-Premium/p/F2019081300042190000",
@@ -1258,14 +1250,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Beurres-et-margarines/Margarine-a-tartiner/Margarine-Reduit-le-cholesterol/p/F2022062700102660000",
    "reason": "format-incoherent",
    "detail": "5,49 € pour 0.45 kg = 12,20 €/kg, mais l'enseigne affiche 10,98 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2022071300103590000",
-   "name": "Star Tomate burrata",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Pates-fraiches-et-sauces/Pates-farcies/Star-Tomate-burrata/p/F2022071300103590000",
-   "reason": "format-incoherent",
-   "detail": "3,99 € pour 0.25 kg = 15,96 €/kg, mais l'enseigne affiche 18,14 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1978,6 +1962,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Medaillon-Veau/p/F2024091600147470000",
    "reason": "format-incoherent",
    "detail": "8,03 € pour 0.247 kg = 32,51 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024091600147520000",
+   "name": "Brunir et servir Veau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Brunir-et-servir-Veau/p/F2024091600147520000",
+   "reason": "format-incoherent",
+   "detail": "9,28 € pour 0.256 kg = 36,25 €/kg, mais l'enseigne affiche 28,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
