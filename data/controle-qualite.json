@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-28T09:07:23.722Z",
- "checked": 12115,
- "rejectedCount": 591,
+ "generatedAt": "2026-12-28T21:25:52.605Z",
+ "checked": 12114,
+ "rejectedCount": 592,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1869,6 +1869,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024082300146080000",
+   "name": "Vieux Brugge Bloc",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Vieux-Brugge-Bloc/p/F2024082300146080000",
+   "reason": "format-incoherent",
+   "detail": "5,40 € pour 0.18 kg = 30,00 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024090300146720000",
    "name": "Sole Mer du Nord",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Sole-Mer-du-Nord/p/F2024090300146720000",
@@ -2185,7 +2193,7 @@
    "name": "Demi-homard Beurre aux herbes",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Homard-langoustines-et-crabe/Demi-homard-Beurre-aux-herbes/p/F2025082000161990000",
    "reason": "format-incoherent",
-   "detail": "22,50 € pour 0.27 kg = 83,33 €/kg, mais l'enseigne affiche 74,99 €/kg → publié sans format"
+   "detail": "21,00 € pour 0.27 kg = 77,78 €/kg, mais l'enseigne affiche 69,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2385,7 +2393,7 @@
    "name": "Rôti Façon provençale",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Produits-de-fin-d-annee/Roti-Facon-provencale/p/F2026061100337570000",
    "reason": "format-incoherent",
-   "detail": "12,74 € pour 0.75 kg = 16,99 €/kg, mais l'enseigne affiche 14,99 €/kg → publié sans format"
+   "detail": "8,28 € pour 0.75 kg = 11,04 €/kg, mais l'enseigne affiche 9,74 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
