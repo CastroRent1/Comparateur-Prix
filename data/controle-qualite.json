@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-27T22:49:11.809Z",
- "checked": 12118,
- "rejectedCount": 593,
+ "generatedAt": "2026-12-28T09:07:23.722Z",
+ "checked": 12115,
+ "rejectedCount": 591,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1405,14 +1405,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024020900131070000",
-   "name": "Black Angus Entrecôte",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Black-Angus-Entrecote/p/F2024020900131070000",
-   "reason": "format-incoherent",
-   "detail": "14,62 € pour 0.28 kg = 52,21 €/kg, mais l'enseigne affiche 58,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024020900131080000",
    "name": "Contrefilet Limousin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Contrefilet-Limousin/p/F2024020900131080000",
@@ -1774,7 +1766,7 @@
   {
    "chainId": "delhaize",
    "productKey": "F2024080100144080000",
-   "name": "Filet Americain Boeuf Bio",
+   "name": "Filet Americain Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Americain-Boeuf-Bio/p/F2024080100144080000",
    "reason": "format-incoherent",
    "detail": "5,25 € pour 0.225 kg = 23,33 €/kg, mais l'enseigne affiche 20,99 €/kg → publié sans format"
@@ -1922,6 +1914,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
    "reason": "format-incoherent",
    "detail": "11,61 € pour 0.387 kg = 30,00 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024091600147330000",
+   "name": "Osso Bucco Veau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Osso-Bucco-Veau/p/F2024091600147330000",
+   "reason": "format-incoherent",
+   "detail": "5,52 € pour 0.2 kg = 27,60 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3965,14 +3965,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2023041400695800000",
-   "name": "Chocolat Prestige Tube T8",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Chocolats-saisonniers/Chocolats-de-Noel-and-Nouvel-An/Chocolat-Prestige-Tube-T8/p/S2023041400695800000",
-   "reason": "format-incoherent",
-   "detail": "4,19 € pour 0.083 kg = 50,48 €/kg, mais l'enseigne affiche 25,24 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2023071300714160000",
    "name": "Thé Russian Earl Grey 20C",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Russian-Earl-Grey-20C/p/S2023071300714160000",
@@ -4181,14 +4173,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025120300909300000",
-   "name": "Infusion Chamomile Vanilla Honey BIO",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Infusion-Chamomile-Vanilla-Honey-BIO/p/S2025120300909300000",
-   "reason": "format-incoherent",
-   "detail": "6,29 € pour 0.032 kg = 196,56 €/kg, mais l'enseigne affiche 185,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2026012300926830000",
    "name": "Tisane Camomille dorée",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Tisane-Camomille-doree/p/S2026012300926830000",
@@ -4297,7 +4281,7 @@
    "name": "Lipton Ice tea Citron",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Lipton-Ice-tea-Citron/p/S2026083100989670000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 2,13 €/l (sodas/the-glace/l)"
+   "detail": "15,89 €/l contre une médiane de 2,18 €/l (sodas/the-glace/l)"
   },
   {
    "chainId": "delhaize",
