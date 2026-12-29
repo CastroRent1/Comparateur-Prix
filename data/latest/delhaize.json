@@ -1,17 +1,17 @@
 {
  "chainId": "delhaize",
- "updatedAt": "2026-12-29T09:24:49.486Z",
+ "updatedAt": "2026-12-29T16:44:09.036Z",
  "lastRun": {
-  "urlsFound": 9559,
-  "pagesFetched": 3165,
-  "productsFound": 3165,
+  "urlsFound": 0,
+  "pagesFetched": 0,
+  "productsFound": 0,
   "pagesWithoutProduct": 0,
   "skippedDisallowed": 0,
-  "errors": 1,
+  "errors": 0,
   "blocked": false,
-  "complete": true,
-  "shard": "0/3",
-  "at": "2026-12-29T09:24:49.486Z"
+  "complete": false,
+  "shard": "1/3",
+  "at": "2026-12-29T16:44:09.036Z"
  },
  "offers": [
   {
@@ -5269,25 +5269,6 @@
    "observedAt": "2026-12-29T08:05:12.514Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Yaourts-et-alternatives-vegetales/Pour-la-sante/Yaourt-Nature-0-m-g-Probiotiques/p/F2008040900121500000",
    "category": "Pour la santé"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2008040900263420000",
-   "name": "Dos d'églefin",
-   "brand": "Delhaize",
-   "size": {
-    "amount": 0.16,
-    "unit": "kg"
-   },
-   "sizeText": "160g",
-   "price": 7.74,
-   "shownUnitPrice": {
-    "value": 35.19,
-    "unit": "kg"
-   },
-   "observedAt": "2026-12-15T13:26:47.314Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Dos-d-eglefin/p/F2008040900263420000",
-   "category": "Poissons blancs"
   },
   {
    "chainId": "delhaize",
@@ -16407,21 +16388,6 @@
    "observedAt": "2026-12-29T01:38:05.030Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Charcuterie-gamme-authentique/Jambons-crus-et-fumes/Coppa/p/F2016070500544200000",
    "category": "Jambons crus et fumés"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2016070500583400000",
-   "name": "Boudins Blanc marrons",
-   "brand": "Delhaize",
-   "size": {
-    "amount": 0.23,
-    "unit": "kg"
-   },
-   "sizeText": "230g",
-   "price": 15.99,
-   "observedAt": "2026-12-15T14:47:10.563Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Boudins/Boudins-Blanc-marrons/p/F2016070500583400000",
-   "category": "Boudins"
   },
   {
    "chainId": "delhaize",
@@ -36761,21 +36727,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2023010900114810000",
-   "name": "Huîtres Premium selection 6pc",
-   "brand": "World of Oysters",
-   "size": {
-    "amount": 0.48,
-    "unit": "kg"
-   },
-   "sizeText": "480 g",
-   "price": 12.99,
-   "observedAt": "2026-12-15T13:31:24.102Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Huitres/Huitres-Premium-selection-6pc/p/F2023010900114810000",
-   "category": "Huîtres"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2023011100114890000",
    "name": "Crudités avec betterave",
    "brand": "Delhaize",
@@ -48363,24 +48314,6 @@
    },
    "observedAt": "2026-12-16T06:10:34.817Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Huitres/Huitres-Fine-de-France-12pc/p/F2024122000151180000",
-   "category": "Huîtres"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024122000151210000",
-   "name": "Huîtres Plates Europ. 12PC",
-   "brand": "World of Oysters",
-   "size": {
-    "amount": 1.2,
-    "unit": "kg"
-   },
-   "price": 21.99,
-   "shownUnitPrice": {
-    "value": 18.33,
-    "unit": "kg"
-   },
-   "observedAt": "2026-12-15T13:50:22.604Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Fruits-de-mer-et-crustaces/Huitres/Huitres-Plates-Europ-12PC/p/F2024122000151210000",
    "category": "Huîtres"
   },
   {
@@ -95490,21 +95423,6 @@
    "observedAt": "2026-12-29T01:05:35.527Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-blanches/Pates-Puntalette-n-73/p/S2016050303648380000",
    "category": "Pâtes blanches"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2016050603648830000",
-   "name": "Mini pains Saucisse",
-   "brand": "Delhaize",
-   "size": {
-    "amount": 0.32,
-    "unit": "kg"
-   },
-   "sizeText": "320g",
-   "price": 4.55,
-   "observedAt": "2026-12-15T13:12:29.750Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Autres-snacks/Mini-pains-Saucisse/p/S2016050603648830000",
-   "category": "Autres snacks"
   },
   {
    "chainId": "delhaize",
@@ -142645,25 +142563,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2024041700764120000",
-   "name": "Partymix Noël",
-   "brand": "Vahiné",
-   "size": {
-    "amount": 0.052,
-    "unit": "kg"
-   },
-   "sizeText": "52 g",
-   "price": 3.29,
-   "shownUnitPrice": {
-    "value": 63.27,
-    "unit": "kg"
-   },
-   "observedAt": "2026-12-15T14:57:19.304Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Partymix-Noel/p/S2024041700764120000",
-   "category": "Ingrédients desserts"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2024041700764190000",
    "name": "Giftbox Lait",
    "brand": "Lindt",
@@ -144842,24 +144741,6 @@
    "observedAt": "2026-12-29T02:09:12.708Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Regime-specifique/Sans-gluten/Soft-Cookies-Double-chocolade/p/S2024052100769500000",
    "category": "Sans gluten"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2024052200769300000",
-   "name": "Noix raisin",
-   "brand": "Delhaize",
-   "size": {
-    "amount": 0.2,
-    "unit": "kg"
-   },
-   "price": 2.05,
-   "shownUnitPrice": {
-    "value": 10.25,
-    "unit": "kg"
-   },
-   "observedAt": "2026-12-15T14:35:38.976Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Noix-et-fruits-secs/Noix/Mix/Noix-raisin/p/S2024052200769300000",
-   "category": "Mix"
   },
   {
    "chainId": "delhaize",
@@ -169455,21 +169336,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2026021900937730000",
-   "name": "Amuse Cuillère Naturel",
-   "brand": "Taste of Inspirations",
-   "size": {
-    "amount": 0.042,
-    "unit": "kg"
-   },
-   "sizeText": "42g",
-   "price": 2.99,
-   "observedAt": "2026-12-15T13:00:11.485Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Biscuits-aperitif-et-toasts/Toasts-et-bruschettas/Amuse-Cuillere-Naturel/p/S2026021900937730000",
-   "category": "Toasts et bruschettas"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2026021900937740000",
    "name": "Amuse Cup Betterave rouge",
    "brand": "Taste of Inspirations",
@@ -172414,24 +172280,6 @@
    "observedAt": "2026-12-28T20:07:20.938Z",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Immunity-Gingembre-citron-vert/p/S2026033000950810000",
    "category": "Autres"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2026033000950830000",
-   "name": "Pandoro Traditionnel",
-   "brand": "Maina Panettoni",
-   "size": {
-    "amount": 1,
-    "unit": "kg"
-   },
-   "price": 12.69,
-   "shownUnitPrice": {
-    "value": 12.69,
-    "unit": "kg"
-   },
-   "observedAt": "2026-12-15T13:44:54.904Z",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Biscuits-saisonniers/Pandoro-Traditionnel/p/S2026033000950830000",
-   "category": "Biscuits saisonniers"
   },
   {
    "chainId": "delhaize",
