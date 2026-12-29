@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T02:39:35.547Z",
- "checked": 12114,
- "rejectedCount": 592,
+ "generatedAt": "2026-12-29T09:25:11.342Z",
+ "checked": 12117,
+ "rejectedCount": 594,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1842,6 +1842,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Tomme-de-montagne-Au-lait-cru-de-vache/p/F2024081900145460000",
    "reason": "format-incoherent",
    "detail": "4,51 € pour 0.138 kg = 32,68 €/kg, mais l'enseigne affiche 24,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024081900145530000",
+   "name": "Manchego",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
+   "reason": "format-incoherent",
+   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4181,6 +4189,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2025120300909300000",
+   "name": "Infusion Chamomile Vanilla Honey BIO",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Infusion-Chamomile-Vanilla-Honey-BIO/p/S2025120300909300000",
+   "reason": "format-incoherent",
+   "detail": "6,29 € pour 0.032 kg = 196,56 €/kg, mais l'enseigne affiche 185,00 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2026012300926830000",
    "name": "Tisane Camomille dorée",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Tisane-Camomille-doree/p/S2026012300926830000",
@@ -4681,7 +4697,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,78 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
