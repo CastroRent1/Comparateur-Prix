@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T16:44:36.546Z",
- "checked": 12117,
- "rejectedCount": 594,
+ "generatedAt": "2026-12-30T00:37:02.495Z",
+ "checked": 12132,
+ "rejectedCount": 596,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -146,6 +146,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Filets-de-hareng-Vinaigre/p/F1998060400221700000",
    "reason": "format-incoherent",
    "detail": "3,69 € pour 0.35 kg = 10,54 €/kg, mais l'enseigne affiche 20,50 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F1998060500226100000",
+   "name": "Rollmops Vinaigre",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Preparations/Hareng/Rollmops-Vinaigre/p/F1998060500226100000",
+   "reason": "format-incoherent",
+   "detail": "3,79 € pour 0.35 kg = 10,83 €/kg, mais l'enseigne affiche 21,06 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2237,14 +2245,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2026030400248780000",
-   "name": "Dos de cabillaud",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Dos-de-cabillaud/p/F2026030400248780000",
-   "reason": "format-incoherent",
-   "detail": "6,15 € pour 0.1 kg = 61,50 €/kg, mais l'enseigne affiche 40,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2026031600250790000",
    "name": "Anneaux de calamars",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Preparations-de-poisson-frais/Anneaux-de-calamars/p/F2026031600250790000",
@@ -2466,6 +2466,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-Volaille/p/F2026071500340270000",
    "reason": "format-incoherent",
    "detail": "10,63 € pour 0.504 kg = 21,09 €/kg, mais l'enseigne affiche 18,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026071700340520000",
+   "name": "Poulet Sweet & Sour",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Cuisine-du-monde/Poulet-Sweet-and-Sour/p/F2026071700340520000",
+   "reason": "format-incoherent",
+   "detail": "5,49 € pour 0.35 kg = 15,69 €/kg, mais l'enseigne affiche 7,84 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3749,6 +3757,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2019080600288180000",
+   "name": "Chocolat blanc Bonbon Noisette",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Billes-chocolatees/Chocolat-blanc-Bonbon-Noisette/p/S2019080600288180000",
+   "reason": "format-incoherent",
+   "detail": "4,09 € pour 0.2 kg = 20,45 €/kg, mais l'enseigne affiche 18,40 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2019100100310480000",
    "name": "Haricots verts Extra fins Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fins-Bio/p/S2019100100310480000",
@@ -3945,7 +3961,7 @@
    "name": "Asperges Blanches Pointes",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Asperges-en-conserve/Asperges-blanches-en-conserve/Asperges-Blanches-Pointes/p/S2022080400644130000",
    "reason": "format-incoherent",
-   "detail": "3,59 € pour 0.185 kg = 19,41 €/kg, mais l'enseigne affiche 21,76 €/kg → publié sans format"
+   "detail": "3,59 € pour 0.185 kg = 19,41 €/kg, mais l'enseigne affiche 32,64 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4449,7 +4465,7 @@
    "name": "Bombe dessert, 2 pcs",
    "sourceUrl": "https://www.aldi.be/fr/product/bombe-dessert-2-pcs-3015210.html",
    "reason": "prix-aberrant",
-   "detail": "37,42 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "37,42 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4457,7 +4473,7 @@
    "name": "Mousse Chocolat ancien",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Mousses/Mousse-Chocolat-ancien/p/F2013051600146400000",
    "reason": "prix-aberrant",
-   "detail": "31,90 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "31,90 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4465,7 +4481,7 @@
    "name": "Dessert Mousse Chocolat noir",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Desserts/Dessert-Mousse-Chocolat-noir/p/F2025061800158810000",
    "reason": "prix-aberrant",
-   "detail": "36,27 €/kg contre une médiane de 7,38 €/kg (yaourts/desserts/kg)"
+   "detail": "36,27 €/kg contre une médiane de 7,41 €/kg (yaourts/desserts/kg)"
   },
   {
    "chainId": "aldi",
