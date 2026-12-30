@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30T00:37:02.495Z",
- "checked": 12132,
- "rejectedCount": 596,
+ "generatedAt": "2026-12-30T08:55:44.343Z",
+ "checked": 12135,
+ "rejectedCount": 597,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -114,6 +114,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Dos-de-cabillaud/p/F1993091300231900000",
    "reason": "format-incoherent",
    "detail": "13,00 € pour 0.15 kg = 86,67 €/kg, mais l'enseigne affiche 39,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F1995051100237200000",
+   "name": "Filet de poitrine Pintadeau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Pintade/Decoupe-de-pintade/Filet-de-poitrine-Pintadeau/p/F1995051100237200000",
+   "reason": "format-incoherent",
+   "detail": "7,16 € pour 0.18 kg = 39,78 €/kg, mais l'enseigne affiche 34,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
