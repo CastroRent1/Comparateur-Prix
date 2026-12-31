@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30T18:44:32.953Z",
- "checked": 12154,
- "rejectedCount": 603,
+ "generatedAt": "2026-12-31T00:14:33.351Z",
+ "checked": 12158,
+ "rejectedCount": 605,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -209,7 +209,7 @@
    "name": "Calamars Frit",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poisson-panes/Calamars-Frit/p/F2001082800227400000",
    "reason": "format-incoherent",
-   "detail": "5,39 € pour 0.22 kg = 24,50 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
+   "detail": "3,33 € pour 0.22 kg = 15,14 €/kg, mais l'enseigne affiche 13,59 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2461,6 +2461,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2026071500339940000",
+   "name": "Gratin dauphinois Lard",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Composants-du-repas/Puree-et-gratin/Gratin-dauphinois-Lard/p/F2026071500339940000",
+   "reason": "format-incoherent",
+   "detail": "6,99 € pour 0.4 kg = 17,47 €/kg, mais l'enseigne affiche 11,36 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2026071500340080000",
    "name": "Médaillon de filet Porc Mini",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Medaillon-de-filet-Porc-Mini/p/F2026071500340080000",
@@ -3981,6 +3989,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2021071900569040000",
+   "name": "Pois chiches Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Pois-chiches-en-conserve/Pois-chiches-Bio/p/S2021071900569040000",
+   "reason": "format-incoherent",
+   "detail": "2,25 € pour 0.15 kg = 15,00 €/kg, mais l'enseigne affiche 17,31 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2022020400603780000",
    "name": "Pizza Salami",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Pizzas/Style-italien/Pizza-Salami/p/S2022020400603780000",
@@ -4497,7 +4513,7 @@
    "name": "Huile Avocado",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Avocado/p/S2024061900774890000",
    "reason": "prix-aberrant",
-   "detail": "20,76 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "20,76 €/l contre une médiane de 5,09 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4505,7 +4521,7 @@
    "name": "Huile Cocos",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Cocos/p/S2024070300777470000",
    "reason": "prix-aberrant",
-   "detail": "27,92 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "27,92 €/l contre une médiane de 5,09 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "delhaize",
@@ -4513,7 +4529,7 @@
    "name": "Huile Bébé",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Huiles-et-vinaigres/Autres-huiles/Huile-Bebe/p/S2024090400788620000",
    "reason": "prix-aberrant",
-   "detail": "27,96 €/l contre une médiane de 5,12 €/l (huiles-sauces/huile/l)"
+   "detail": "27,96 €/l contre une médiane de 5,09 €/l (huiles-sauces/huile/l)"
   },
   {
    "chainId": "aldi",
