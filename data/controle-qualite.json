@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T09:41:35.426Z",
- "checked": 12139,
- "rejectedCount": 604,
+ "generatedAt": "2026-12-31T18:30:21.241Z",
+ "checked": 12143,
+ "rejectedCount": 605,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -4274,6 +4274,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Africain/Moambe-Praise-Palm-Cream/p/S2025062700875590000",
    "reason": "format-incoherent",
    "detail": "5,19 € pour 0.73 kg = 7,11 €/kg, mais l'enseigne affiche 6,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2025121500913300000",
+   "name": "Pistaches Eclats torréfiées",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Pistaches-Eclats-torrefiees/p/S2025121500913300000",
+   "reason": "format-incoherent",
+   "detail": "5,69 € pour 0.05 kg = 113,80 €/kg, mais l'enseigne affiche 45,52 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
