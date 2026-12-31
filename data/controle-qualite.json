@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T00:14:33.351Z",
- "checked": 12158,
- "rejectedCount": 605,
+ "generatedAt": "2026-12-31T09:41:35.426Z",
+ "checked": 12139,
+ "rejectedCount": 604,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -10,14 +10,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Autres-poissons/Truite-Ardennes/p/F1981081100228000000",
    "reason": "format-incoherent",
    "detail": "6,16 € pour 0.18 kg = 34,22 €/kg, mais l'enseigne affiche 15,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F1981081100228900000",
-   "name": "Filet de sébaste",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Filet-de-sebaste/p/F1981081100228900000",
-   "reason": "format-incoherent",
-   "detail": "5,72 € pour 0.1 kg = 57,20 €/kg, mais l'enseigne affiche 25,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -965,6 +957,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2019051400037830000",
+   "name": "Tete pressee tomates tranches",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Tete-pressee-tomates-tranches/p/F2019051400037830000",
+   "reason": "format-incoherent",
+   "detail": "2,68 € pour 0.13 kg = 20,62 €/kg, mais l'enseigne affiche 17,89 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2019051400037840000",
    "name": "Salami de dinde",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Salami-de-dinde/p/F2019051400037840000",
@@ -1453,6 +1453,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024020900131070000",
+   "name": "Black Angus Entrecôte",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Black-Angus-Entrecote/p/F2024020900131070000",
+   "reason": "format-incoherent",
+   "detail": "14,62 € pour 0.28 kg = 52,21 €/kg, mais l'enseigne affiche 58,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024020900131080000",
    "name": "Contrefilet Limousin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Contrefilet-Limousin/p/F2024020900131080000",
@@ -1806,7 +1814,7 @@
   {
    "chainId": "delhaize",
    "productKey": "F2024080100144080000",
-   "name": "Filet Americain Bio",
+   "name": "Filet Americain Boeuf Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Americain-Boeuf-Bio/p/F2024080100144080000",
    "reason": "format-incoherent",
    "detail": "5,25 € pour 0.225 kg = 23,33 €/kg, mais l'enseigne affiche 20,99 €/kg → publié sans format"
@@ -1881,15 +1889,7 @@
    "name": "Manchego",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Fromages-de-brebis-et-de-chevre/Manchego/p/F2024081900145530000",
    "reason": "format-incoherent",
-   "detail": "5,00 € pour 0.109 kg = 45,87 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024082000145680000",
-   "name": "Filet de plie",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-plie/p/F2024082000145680000",
-   "reason": "format-incoherent",
-   "detail": "6,93 € pour 0.14 kg = 49,50 €/kg, mais l'enseigne affiche 31,49 €/kg → publié sans format"
+   "detail": "5,00 € pour 0.094 kg = 53,19 €/kg, mais l'enseigne affiche 34,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1946,14 +1946,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
    "reason": "format-incoherent",
    "detail": "11,61 € pour 0.4 kg = 29,02 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024091600147330000",
-   "name": "Osso Bucco Veau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Osso-Bucco-Veau/p/F2024091600147330000",
-   "reason": "format-incoherent",
-   "detail": "5,52 € pour 0.2 kg = 27,60 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4025,7 +4017,7 @@
    "name": "Céleris Coeurs",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Autres-legumes-en-conserve/Celeri-en-conserve/Celeris-Coeurs/p/S2022120200662960000",
    "reason": "format-incoherent",
-   "detail": "4,99 € pour 0.66 kg = 7,56 €/kg, mais l'enseigne affiche 14,26 €/kg → publié sans format"
+   "detail": "4,99 € pour 0.66 kg = 7,56 €/kg, mais l'enseigne affiche 11,88 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4157,14 +4149,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2024050300353700000",
-   "name": "Safran Poudre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Epices/Epices/Moulues/Safran-Poudre/p/S2024050300353700000",
-   "reason": "format-incoherent",
-   "detail": "3,29 € pour 0.0006 kg = 5483,33 €/kg, mais l'enseigne affiche 54,83 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2024053000771380000",
    "name": "Café Gold Pads",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Dosettes-compatibles-Senseo/Cafe-Gold-Pads/p/S2024053000771380000",
@@ -4229,6 +4213,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2024120500809860000",
+   "name": "Haricots Noirs",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Noirs/p/S2024120500809860000",
+   "reason": "format-incoherent",
+   "detail": "1,65 € pour 0.38 kg = 4,34 €/kg, mais l'enseigne affiche 7,17 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2025012200820660000",
    "name": "Croquettes Crevettes",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Croquettes/Croquettes-Crevettes/p/S2025012200820660000",
@@ -4261,6 +4253,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2025051500863420099",
+   "name": "Haricots Rouges 0% Sel",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Rouges-0-Sel/p/S2025051500863420099",
+   "reason": "format-incoherent",
+   "detail": "2,15 € pour 0.09 kg = 23,89 €/kg, mais l'enseigne affiche 13,44 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2025051900104600000",
    "name": "Thé Noir Yellow Label 25S",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Noir-Yellow-Label-25S/p/S2025051900104600000",
@@ -4274,14 +4274,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Africain/Moambe-Praise-Palm-Cream/p/S2025062700875590000",
    "reason": "format-incoherent",
    "detail": "5,19 € pour 0.73 kg = 7,11 €/kg, mais l'enseigne affiche 6,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2025120300909300000",
-   "name": "Infusion Chamomile Vanilla Honey BIO",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Infusion-Chamomile-Vanilla-Honey-BIO/p/S2025120300909300000",
-   "reason": "format-incoherent",
-   "detail": "6,29 € pour 0.032 kg = 196,56 €/kg, mais l'enseigne affiche 185,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4449,7 +4441,7 @@
    "name": "Eau minérale naturelle Pétillante",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-petillante/Eau-minerale-naturelle-Petillante/p/S2024030900757440099",
    "reason": "prix-aberrant",
-   "detail": "4,93 €/l contre une médiane de 0,98 €/l (eau/petillante/l)"
+   "detail": "4,93 €/l contre une médiane de 0,99 €/l (eau/petillante/l)"
   },
   {
    "chainId": "delhaize",
