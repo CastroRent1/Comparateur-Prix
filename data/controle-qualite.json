@@ -1,7 +1,7 @@
 {
- "generatedAt": "2027-01-01T00:09:09.221Z",
- "checked": 12113,
- "rejectedCount": 604,
+ "generatedAt": "2027-01-01T09:51:02.471Z",
+ "checked": 12072,
+ "rejectedCount": 602,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -354,14 +354,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Pintade/Pintade-entiere/Pintadeau/p/F2009082700263810000",
    "reason": "format-incoherent",
    "detail": "13,74 € pour 1 kg = 13,74 €/kg, mais l'enseigne affiche 12,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2009090200596310000",
-   "name": "Cuisses Canard Confit",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Volaille/Canard/Preparations-de-canard/Cuisses-Canard-Confit/p/F2009090200596310000",
-   "reason": "format-incoherent",
-   "detail": "5,99 € pour 0.23 kg = 26,04 €/kg, mais l'enseigne affiche 23,96 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -957,14 +949,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2019051400037830000",
-   "name": "Tete pressee tomates tranches",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Tete-pressee-tomates-tranches/p/F2019051400037830000",
-   "reason": "format-incoherent",
-   "detail": "2,68 € pour 0.13 kg = 20,62 €/kg, mais l'enseigne affiche 17,89 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2019051400037840000",
    "name": "Salami de dinde",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Salami-de-dinde/p/F2019051400037840000",
@@ -1453,22 +1437,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024020900131060000",
-   "name": "Butcher Burger Angus Mini",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Butcher-Burger-Angus-Mini/p/F2024020900131060000",
-   "reason": "format-incoherent",
-   "detail": "7,89 € pour 0.3 kg = 26,30 €/kg, mais l'enseigne affiche 21,92 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024020900131070000",
-   "name": "Black Angus Entrecôte",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Black-Angus-Entrecote/p/F2024020900131070000",
-   "reason": "format-incoherent",
-   "detail": "14,62 € pour 0.28 kg = 52,21 €/kg, mais l'enseigne affiche 58,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024020900131080000",
    "name": "Contrefilet Limousin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Contrefilet-Limousin/p/F2024020900131080000",
@@ -1677,14 +1645,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024061200137230000",
-   "name": "Chipolata Maxi Pack",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Saucisses/Chipolata-Maxi-Pack-Porc/p/F2024061200137230000",
-   "reason": "format-incoherent",
-   "detail": "8,59 € pour 0.18 kg = 47,72 €/kg, mais l'enseigne affiche 8,95 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024061200137250000",
    "name": "Pain de viande Ardennais",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Composants-du-repas/Proteines/Pain-de-viande-Ardennais/p/F2024061200137250000",
@@ -1730,6 +1690,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Tournedos-Boeuf/p/F2024072500142250000",
    "reason": "format-incoherent",
    "detail": "8,40 € pour 0.18 kg = 46,67 €/kg, mais l'enseigne affiche 27,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024072500142570000",
+   "name": "Filet Pur Boeuf Belge",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Filet-Pur-Boeuf-Belge/p/F2024072500142570000",
+   "reason": "format-incoherent",
+   "detail": "13,50 € pour 0.198 kg = 68,18 €/kg, mais l'enseigne affiche 44,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1917,14 +1885,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024090300146740000",
-   "name": "Loup de mer Islande",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-blancs/Loup-de-mer-Islande/p/F2024090300146740000",
-   "reason": "format-incoherent",
-   "detail": "7,15 € pour 0.13 kg = 55,00 €/kg, mais l'enseigne affiche 32,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024090300146830000",
    "name": "Filet de sole limande Sans peau",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-sole-limande-Sans-peau/p/F2024090300146830000",
@@ -1946,6 +1906,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Roti-Veau/p/F2024091600147290000",
    "reason": "format-incoherent",
    "detail": "11,61 € pour 0.4 kg = 29,02 €/kg, mais l'enseigne affiche 23,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2024091600147330000",
+   "name": "Osso Bucco Veau",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Veau/Osso-Bucco-Veau/p/F2024091600147330000",
+   "reason": "format-incoherent",
+   "detail": "5,52 € pour 0.2 kg = 27,60 €/kg, mais l'enseigne affiche 22,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2377,7 +2345,7 @@
    "name": "Biche Rôti",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Biche-Roti/p/F2026060800337260000",
    "reason": "format-incoherent",
-   "detail": "22,19 € pour 0.48 kg = 46,23 €/kg, mais l'enseigne affiche 36,99 €/kg → publié sans format"
+   "detail": "22,79 € pour 0.48 kg = 47,48 €/kg, mais l'enseigne affiche 37,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2397,6 +2365,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2026061100337550000",
+   "name": "Apero Party platter",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Plats-aperitifs/Apero-Party-platter/p/F2026061100337550000",
+   "reason": "format-incoherent",
+   "detail": "2,19 € pour 0.51 kg = 4,29 €/kg, mais l'enseigne affiche 10,95 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2026061100337570000",
    "name": "Rôti Façon provençale",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Produits-de-fin-d-annee/Roti-Facon-provencale/p/F2026061100337570000",
@@ -2410,6 +2386,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Sauces-et-fonds/Faisan-Filet-Style-Asian/p/F2026061500337740000",
    "reason": "format-incoherent",
    "detail": "11,60 € pour 0.25 kg = 46,40 €/kg, mais l'enseigne affiche 39,99 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2026070800339150000",
+   "name": "Apéro Bruschetta dip",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Dips-et-tapenades/Dips/Apero-Bruschetta-dip/p/F2026070800339150000",
+   "reason": "format-incoherent",
+   "detail": "2,19 € pour 0.13 kg = 16,85 €/kg, mais l'enseigne affiche 10,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3433,7 +3417,7 @@
    "name": "Haricots verts Extra fin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fin/p/S2015081000384620000",
    "reason": "format-incoherent",
-   "detail": "2,55 € pour 0.66 kg = 3,86 €/kg, mais l'enseigne affiche 7,50 €/kg → publié sans format"
+   "detail": "2,55 € pour 0.66 kg = 3,86 €/kg, mais l'enseigne affiche 7,39 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4009,7 +3993,7 @@
    "name": "Céleris Coeurs",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Autres-legumes-en-conserve/Celeri-en-conserve/Celeris-Coeurs/p/S2022120200662960000",
    "reason": "format-incoherent",
-   "detail": "4,99 € pour 0.66 kg = 7,56 €/kg, mais l'enseigne affiche 11,88 €/kg → publié sans format"
+   "detail": "4,99 € pour 0.66 kg = 7,56 €/kg, mais l'enseigne affiche 14,26 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4245,14 +4229,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2025051500863420099",
-   "name": "Haricots Rouges 0% Sel",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Rouges-0-Sel/p/S2025051500863420099",
-   "reason": "format-incoherent",
-   "detail": "2,15 € pour 0.09 kg = 23,89 €/kg, mais l'enseigne affiche 13,44 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025051900104600000",
    "name": "Thé Noir Yellow Label 25S",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Thes/The-Noir-Yellow-Label-25S/p/S2025051900104600000",
@@ -4266,6 +4242,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Africain/Moambe-Praise-Palm-Cream/p/S2025062700875590000",
    "reason": "format-incoherent",
    "detail": "5,19 € pour 0.73 kg = 7,11 €/kg, mais l'enseigne affiche 6,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2025120300909300000",
+   "name": "Infusion Chamomile Vanilla Honey BIO",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Infusion-Chamomile-Vanilla-Honey-BIO/p/S2025120300909300000",
+   "reason": "format-incoherent",
+   "detail": "6,29 € pour 0.032 kg = 196,56 €/kg, mais l'enseigne affiche 185,00 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4409,7 +4393,7 @@
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
    "reason": "prix-aberrant",
-   "detail": "11,08 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "11,08 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4417,7 +4401,7 @@
    "name": "Sirop Pepsi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi/p/S2026081800986780000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4425,7 +4409,7 @@
    "name": "Sirop Pepsi Lime Zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4433,7 +4417,7 @@
    "name": "Sirop Pepsi zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-zero/p/S2026081900987320000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,70 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4777,7 +4761,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
