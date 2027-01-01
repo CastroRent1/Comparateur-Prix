@@ -1,7 +1,7 @@
 {
- "generatedAt": "2027-01-01T09:51:02.471Z",
- "checked": 12072,
- "rejectedCount": 602,
+ "generatedAt": "2027-01-01T19:00:47.111Z",
+ "checked": 12080,
+ "rejectedCount": 601,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -629,14 +629,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2017042800538900000",
-   "name": "Secreto Iberico",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Secreto-Iberico/p/F2017042800538900000",
-   "reason": "format-incoherent",
-   "detail": "11,76 € pour 3.36 kg = 3,50 €/kg, mais l'enseigne affiche 41,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2017060600000850000",
    "name": "Boîte de repas Soupe de potiron",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Boites-repas/Boites-repas-pour-soupes/Boite-de-repas-Soupe-de-potiron/p/F2017060600000850000",
@@ -706,14 +698,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Alternatives-vegetales-et-sans-lactose/Fromages-sans-lactose/Mozzarella-Sans-lactose/p/F2018020800012270000",
    "reason": "format-incoherent",
    "detail": "2,75 € pour 0.2 kg = 13,75 €/kg, mais l'enseigne affiche 22,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2018031200013970000",
-   "name": "Mortadella Bologna Tranches",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Viandes-cuites/Viande-cuite-gamme-authentique/Mortadella-Bologna-Tranches/p/F2018031200013970000",
-   "reason": "format-incoherent",
-   "detail": "6,09 € pour 0.16 kg = 38,06 €/kg, mais l'enseigne affiche 30,45 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3717,6 +3701,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2019043000247770000",
+   "name": "Fèves Soja",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Autres-legumineuses-en-conserve/Feves-Soja/p/S2019043000247770000",
+   "reason": "format-incoherent",
+   "detail": "3,29 € pour 0.16 kg = 20,56 €/kg, mais l'enseigne affiche 25,31 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2019043000247930000",
    "name": "Maïs Crispy Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Mais-en-conserve/Mais-nature-en-conserve/Mais-Crispy-Bio/p/S2019043000247930000",
@@ -4053,6 +4045,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2023102600728460000",
+   "name": "Pois chiches",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Pois-chiches-en-conserve/Pois-chiches/p/S2023102600728460000",
+   "reason": "format-incoherent",
+   "detail": "1,79 € pour 0.38 kg = 4,71 €/kg, mais l'enseigne affiche 7,78 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2023102600728520000",
    "name": "Asperges Blanches",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Asperges-en-conserve/Asperges-blanches-en-conserve/Asperges-Blanches/p/S2023102600728520000",
@@ -4250,14 +4250,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Thes/Infusion-Chamomile-Vanilla-Honey-BIO/p/S2025120300909300000",
    "reason": "format-incoherent",
    "detail": "6,29 € pour 0.032 kg = 196,56 €/kg, mais l'enseigne affiche 185,00 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2025121500913300000",
-   "name": "Pistaches Eclats torréfiées",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Ingredients-desserts/Pistaches-Eclats-torrefiees/p/S2025121500913300000",
-   "reason": "format-incoherent",
-   "detail": "5,69 € pour 0.05 kg = 113,80 €/kg, mais l'enseigne affiche 45,52 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
