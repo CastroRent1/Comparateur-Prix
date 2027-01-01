@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T18:30:21.241Z",
- "checked": 12143,
- "rejectedCount": 605,
+ "generatedAt": "2027-01-01T00:09:09.221Z",
+ "checked": 12113,
+ "rejectedCount": 604,
  "rejected": [
   {
    "chainId": "delhaize",
@@ -1077,6 +1077,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2020030900053760000",
+   "name": "Clementines",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Mandarines-and-Clementines/Clementines/p/F2020030900053760000",
+   "reason": "format-incoherent",
+   "detail": "8,95 € pour 1.499 kg = 5,97 €/kg, mais l'enseigne affiche 5,37 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2020060800060060000",
    "name": "Filet de poulet BIO",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Filet-de-poulet-BIO/p/F2020060800060060000",
@@ -1733,14 +1741,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2024072500142830000",
-   "name": "Chateaubriand Boeuf Belge",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Chateaubriand-Boeuf/p/F2024072500142830000",
-   "reason": "format-incoherent",
-   "detail": "7,95 € pour 0.18 kg = 44,17 €/kg, mais l'enseigne affiche 26,49 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2024072600142860000",
    "name": "Rumsteak Boeuf Belge",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Rumsteak-Boeuf/p/F2024072600142860000",
@@ -2353,7 +2353,7 @@
    "name": "Biche Civet",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Biche-Civet/p/F2026060800337220000",
    "reason": "format-incoherent",
-   "detail": "13,50 € pour 0.4 kg = 33,75 €/kg, mais l'enseigne affiche 26,99 €/kg → publié sans format"
+   "detail": "14,50 € pour 0.4 kg = 36,25 €/kg, mais l'enseigne affiche 28,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3797,14 +3797,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2019080600288180000",
-   "name": "Chocolat blanc Bonbon Noisette",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Chocolats/Billes-chocolatees/Chocolat-blanc-Bonbon-Noisette/p/S2019080600288180000",
-   "reason": "format-incoherent",
-   "detail": "4,09 € pour 0.2 kg = 20,45 €/kg, mais l'enseigne affiche 18,40 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2019100100310480000",
    "name": "Haricots verts Extra fins Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Haricots-en-conserve/Haricots-fins-en-conserve/Haricots-verts-Extra-fins-Bio/p/S2019100100310480000",
@@ -4449,7 +4441,7 @@
    "name": "Eau minérale naturelle Pétillante",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-petillante/Eau-minerale-naturelle-Petillante/p/S2024030900757440099",
    "reason": "prix-aberrant",
-   "detail": "4,93 €/l contre une médiane de 0,99 €/l (eau/petillante/l)"
+   "detail": "4,93 €/l contre une médiane de 0,98 €/l (eau/petillante/l)"
   },
   {
    "chainId": "delhaize",
@@ -4785,7 +4777,7 @@
    "name": "Risotto Champignons",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Riz/Riz-long-grain/Risotto-Champignons/p/S2026022300938710000",
    "reason": "prix-aberrant",
-   "detail": "33,95 €/kg contre une médiane de 6,68 €/kg (pates-riz/riz/kg)"
+   "detail": "33,95 €/kg contre une médiane de 6,58 €/kg (pates-riz/riz/kg)"
   },
   {
    "chainId": "delhaize",
