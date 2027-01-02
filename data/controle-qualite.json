@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T19:00:47.111Z",
+ "generatedAt": "2027-01-02T00:24:40.421Z",
  "checked": 12080,
  "rejectedCount": 601,
  "rejected": [
@@ -306,6 +306,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Porc/Filet-pur-Ardennais/p/F2008092500508110000",
    "reason": "format-incoherent",
    "detail": "9,51 € pour 0.42 kg = 22,64 €/kg, mais l'enseigne affiche 18,29 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2009042100245500000",
+   "name": "Dos de cabillaud Pané",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poisson-panes/Dos-de-cabillaud-Pane/p/F2009042100245500000",
+   "reason": "format-incoherent",
+   "detail": "8,12 € pour 0.2 kg = 40,60 €/kg, mais l'enseigne affiche 28,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1045,14 +1053,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2020030900053760000",
-   "name": "Clementines",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Mandarines-and-Clementines/Clementines/p/F2020030900053760000",
-   "reason": "format-incoherent",
-   "detail": "8,95 € pour 1.499 kg = 5,97 €/kg, mais l'enseigne affiche 5,37 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2020060800060060000",
    "name": "Filet de poulet BIO",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Filet-de-poulet-BIO/p/F2020060800060060000",
@@ -1242,6 +1242,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pains-preemballes/Viennoiseries/Pains-au-lait-et-brioches/Brioches-Pepites-de-chocolat/p/F2022031800097360000",
    "reason": "format-incoherent",
    "detail": "2,45 € pour 0.225 kg = 10,89 €/kg, mais l'enseigne affiche 11,67 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "F2022032500097670000",
+   "name": "Escargots de Bourgogne",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Escargots-de-Bourgogne/p/F2022032500097670000",
+   "reason": "format-incoherent",
+   "detail": "7,39 € pour 0.12 kg = 61,58 €/kg, mais l'enseigne affiche 108,68 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -1746,14 +1754,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Hachis-Boeuf-Epice-Bio/p/F2024073100143840000",
    "reason": "format-incoherent",
    "detail": "7,70 € pour 0.225 kg = 34,22 €/kg, mais l'enseigne affiche 21,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024080100143950000",
-   "name": "Steak Maître d'hotel Boeuf",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Steak-Maitre-d-hotel-Boeuf/p/F2024080100143950000",
-   "reason": "format-incoherent",
-   "detail": "5,35 € pour 0.18 kg = 29,72 €/kg, mais l'enseigne affiche 25,49 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2309,14 +2309,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2026060800337240000",
-   "name": "Filet Lièvre",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Filet-Lievre/p/F2026060800337240000",
-   "reason": "format-incoherent",
-   "detail": "15,00 € pour 0.2 kg = 75,00 €/kg, mais l'enseigne affiche 59,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2026060800337250000",
    "name": "Perdreaux Filet",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Gibier/Perdreaux-Filet/p/F2026060800337250000",
@@ -2421,14 +2413,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "F2026071500339940000",
-   "name": "Gratin dauphinois Lard",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Composants-du-repas/Puree-et-gratin/Gratin-dauphinois-Lard/p/F2026071500339940000",
-   "reason": "format-incoherent",
-   "detail": "6,99 € pour 0.4 kg = 17,47 €/kg, mais l'enseigne affiche 11,36 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "F2026071500340080000",
    "name": "Médaillon de filet Porc Mini",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Medaillon-de-filet-Porc-Mini/p/F2026071500340080000",
@@ -2450,14 +2434,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Fondue-gourmet-et-grill/Plateau-Volaille/p/F2026071500340270000",
    "reason": "format-incoherent",
    "detail": "10,63 € pour 0.504 kg = 21,09 €/kg, mais l'enseigne affiche 18,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026071700340520000",
-   "name": "Poulet Sweet & Sour",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-manger/Cuisine-du-monde/Poulet-Sweet-and-Sour/p/F2026071700340520000",
-   "reason": "format-incoherent",
-   "detail": "5,49 € pour 0.35 kg = 15,69 €/kg, mais l'enseigne affiche 7,84 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2829,6 +2805,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2001111400270200000",
+   "name": "Broccoli Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Legumes-soupes-et-epices-surgeles/Legumes-nature-surgeles/Choux-surgeles/Broccoli-Bio/p/S2001111400270200000",
+   "reason": "format-incoherent",
+   "detail": "1,47 € pour 0.45 kg = 3,27 €/kg, mais l'enseigne affiche 3,68 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2002040800112140000",
    "name": "Pois-Carottes Sans sel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Melange-de-pois-et-carottes-en-conserve/Pois-Carottes-Sans-sel/p/S2002040800112140000",
@@ -3058,14 +3042,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Plats-prepares-en-conserve/Choucroute-en-conserve/Choucroute-Nature/p/S2009050600140720000",
    "reason": "format-incoherent",
    "detail": "1,49 € pour 0.55 kg = 2,71 €/kg, mais l'enseigne affiche 3,01 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2009081400095000000",
-   "name": "Abricots Demi Sirop léger Boîte",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Fruits-et-compotes-en-conserve/Fruits-en-conserve/Abricots-en-conserve/Abricots-Demi-Sirop-leger-Boite/p/S2009081400095000000",
-   "reason": "format-incoherent",
-   "detail": "5,39 € pour 0.825 kg = 6,53 €/kg, mais l'enseigne affiche 11,23 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3893,6 +3869,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2020112600472740000",
+   "name": "Saucisses Wiener",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisses-Wiener/p/S2020112600472740000",
+   "reason": "format-incoherent",
+   "detail": "1,69 € pour 0.4 kg = 4,22 €/kg, mais l'enseigne affiche 9,39 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2020120400474700000",
    "name": "Saucisses Apero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Viandes-en-conserve/Saucisses-Apero/p/S2020120400474700000",
@@ -3946,6 +3930,14 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Cuisine-du-monde/Asiatique/Thailande/Litchis-Entiers/p/S2021053100548190000",
    "reason": "format-incoherent",
    "detail": "2,29 € pour 0.565 kg = 4,05 €/kg, mais l'enseigne affiche 9,16 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2021071900568860000",
+   "name": "Lentilles Bio",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Lentilles-en-conserve/Lentilles-Bio/p/S2021071900568860000",
+   "reason": "format-incoherent",
+   "detail": "2,25 € pour 0.16 kg = 14,06 €/kg, mais l'enseigne affiche 17,31 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4325,6 +4317,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2026041600957240000",
+   "name": "Petits pois Festini",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Pois-et-carottes-en-conserve/Pois-en-conserve/Petits-pois-Festini/p/S2026041600957240000",
+   "reason": "format-incoherent",
+   "detail": "3,35 € pour 0.4 kg = 8,38 €/kg, mais l'enseigne affiche 11,96 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2026062400975480000",
    "name": "Glace aux fruits Orange Passion Stick",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Sticks/Glace-aux-fruits-Orange-Passion-Stick/p/S2026062400975480000",
@@ -4385,7 +4385,7 @@
    "name": "Sirop Cerises - Cola Sans sucre",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Grenadine/Sirop-Cerises-Cola-Sans-sucre/p/S2024041300762810000",
    "reason": "prix-aberrant",
-   "detail": "11,08 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
+   "detail": "11,08 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4393,7 +4393,7 @@
    "name": "Sirop Pepsi",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi/p/S2026081800986780000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4401,7 +4401,7 @@
    "name": "Sirop Pepsi Lime Zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-Lime-Zero/p/S2026081900987300000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4409,7 +4409,7 @@
    "name": "Sirop Pepsi zero",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Sirops/Autres/Sirop-Pepsi-zero/p/S2026081900987320000",
    "reason": "prix-aberrant",
-   "detail": "15,89 €/l contre une médiane de 1,75 €/l (sodas/cola/l)"
+   "detail": "15,89 €/l contre une médiane de 1,77 €/l (sodas/cola/l)"
   },
   {
    "chainId": "delhaize",
@@ -4441,7 +4441,7 @@
    "name": "Farine d'amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-d-amande-Bio/p/S2019081300291530000",
    "reason": "prix-aberrant",
-   "detail": "38,75 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+   "detail": "38,75 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4449,7 +4449,7 @@
    "name": "Farine de noisette Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-de-noisette-Bio/p/S2021021600511080000",
    "reason": "prix-aberrant",
-   "detail": "27,45 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+   "detail": "27,45 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4457,7 +4457,7 @@
    "name": "Farine Châtaigne Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Chataigne-Bio/p/S2022120700664190000",
    "reason": "prix-aberrant",
-   "detail": "20,50 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+   "detail": "20,50 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4465,7 +4465,7 @@
    "name": "Farine Amande Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Amande-Bio/p/S2026082100988160000",
    "reason": "prix-aberrant",
-   "detail": "31,96 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+   "detail": "31,96 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
@@ -4473,7 +4473,7 @@
    "name": "Farine Châtagine Bio",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Preparations-desserts/Farines/Farine-Chatagine-Bio/p/S2026091400992000000",
    "reason": "prix-aberrant",
-   "detail": "19,98 €/kg contre une médiane de 2,55 €/kg (farine-sucre/farine/kg)"
+   "detail": "19,98 €/kg contre une médiane de 2,48 €/kg (farine-sucre/farine/kg)"
   },
   {
    "chainId": "delhaize",
