@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02T00:24:40.421Z",
- "checked": 12080,
+ "generatedAt": "2027-01-02T08:59:28.186Z",
+ "checked": 12049,
  "rejectedCount": 601,
  "rejected": [
   {
@@ -941,6 +941,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2019051400037830000",
+   "name": "Tete pressee tomates tranches",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Tete-pressee-tomates-tranches/p/F2019051400037830000",
+   "reason": "format-incoherent",
+   "detail": "2,68 € pour 0.13 kg = 20,62 €/kg, mais l'enseigne affiche 17,89 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2019051400037840000",
    "name": "Salami de dinde",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Autre-charcuterie/Salami-de-dinde/p/F2019051400037840000",
@@ -1429,6 +1437,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "F2024020900131070000",
+   "name": "Black Angus Entrecôte",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Black-Angus-Entrecote/p/F2024020900131070000",
+   "reason": "format-incoherent",
+   "detail": "14,62 € pour 0.28 kg = 52,21 €/kg, mais l'enseigne affiche 58,49 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "F2024020900131080000",
    "name": "Contrefilet Limousin",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Boeuf/Contrefilet-Limousin/p/F2024020900131080000",
@@ -1866,14 +1882,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromages-de-dessert/Autres-fromages-de-dessert/Maredsous/p/F2024082200145920000",
    "reason": "format-incoherent",
    "detail": "7,20 € pour 0.18 kg = 40,00 €/kg, mais l'enseigne affiche 29,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2024090300146830000",
-   "name": "Filet de sole limande Sans peau",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Poissonnerie/Poissons-frais/Poissons-plats/Filet-de-sole-limande-Sans-peau/p/F2024090300146830000",
-   "reason": "format-incoherent",
-   "detail": "10,62 € pour 0.13 kg = 81,69 €/kg, mais l'enseigne affiche 58,99 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -2362,14 +2370,6 @@
    "sourceUrl": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Viande-fraiche/Sauces-et-fonds/Faisan-Filet-Style-Asian/p/F2026061500337740000",
    "reason": "format-incoherent",
    "detail": "11,60 € pour 0.25 kg = 46,40 €/kg, mais l'enseigne affiche 39,99 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "F2026070800339150000",
-   "name": "Apéro Bruschetta dip",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Dips-et-tapenades/Dips/Apero-Bruschetta-dip/p/F2026070800339150000",
-   "reason": "format-incoherent",
-   "detail": "2,19 € pour 0.13 kg = 16,85 €/kg, mais l'enseigne affiche 10,95 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -3957,6 +3957,14 @@
   },
   {
    "chainId": "delhaize",
+   "productKey": "S2022051900627800000",
+   "name": "Maïs Haricots Poivrons",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Mais-en-conserve/Mix-de-mais-en-conserve/Mais-Haricots-Poivrons/p/S2022051900627800000",
+   "reason": "format-incoherent",
+   "detail": "3,29 € pour 0.3 kg = 10,97 €/kg, mais l'enseigne affiche 12,42 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
    "productKey": "S2022062500634090000",
    "name": "Cornichon L'Original",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Epicerie-salee/Condiments/Cornichons/Cornichon-L-Original/p/S2022062500634090000",
@@ -3977,7 +3985,7 @@
    "name": "Céleris Coeurs",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Autres-legumes-en-conserve/Celeri-en-conserve/Celeris-Coeurs/p/S2022120200662960000",
    "reason": "format-incoherent",
-   "detail": "4,99 € pour 0.66 kg = 7,56 €/kg, mais l'enseigne affiche 14,26 €/kg → publié sans format"
+   "detail": "4,99 € pour 0.66 kg = 7,56 €/kg, mais l'enseigne affiche 11,88 €/kg → publié sans format"
   },
   {
    "chainId": "delhaize",
@@ -4173,22 +4181,6 @@
   },
   {
    "chainId": "delhaize",
-   "productKey": "S2024112100803670000",
-   "name": "Haricot Noir",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricot-Noir/p/S2024112100803670000",
-   "reason": "format-incoherent",
-   "detail": "0,95 € pour 0.4 kg = 2,37 €/kg, mais l'enseigne affiche 3,58 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
-   "productKey": "S2024120500809860000",
-   "name": "Haricots Noirs",
-   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Noirs/p/S2024120500809860000",
-   "reason": "format-incoherent",
-   "detail": "1,65 € pour 0.38 kg = 4,34 €/kg, mais l'enseigne affiche 7,17 €/kg → publié sans format"
-  },
-  {
-   "chainId": "delhaize",
    "productKey": "S2025012200820660000",
    "name": "Croquettes Crevettes",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Surgeles/Plats-prepares-et-aperitifs/Snacks-and-Entrees/Croquettes/Croquettes-Crevettes/p/S2025012200820660000",
@@ -4216,6 +4208,14 @@
    "productKey": "S2025050700860770099",
    "name": "Lentilles Beluga 0% Sel",
    "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Lentilles-en-conserve/Lentilles-Beluga-0-Sel/p/S2025050700860770099",
+   "reason": "format-incoherent",
+   "detail": "2,15 € pour 0.09 kg = 23,89 €/kg, mais l'enseigne affiche 13,44 €/kg → publié sans format"
+  },
+  {
+   "chainId": "delhaize",
+   "productKey": "S2025051500863420099",
+   "name": "Haricots Rouges 0% Sel",
+   "sourceUrl": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Lentilles-haricots-et-autres-legumineuses-en-conserve/Haricots-en-conserve/Haricots-Rouges-0-Sel/p/S2025051500863420099",
    "reason": "format-incoherent",
    "detail": "2,15 € pour 0.09 kg = 23,89 €/kg, mais l'enseigne affiche 13,44 €/kg → publié sans format"
   },
